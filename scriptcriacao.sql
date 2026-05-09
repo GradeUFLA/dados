@@ -16,6 +16,7 @@ CREATE TABLE IF NOT EXISTS gradeufla.curso (
   nome VARCHAR(100) NOT NULL,
   codigo VARCHAR(20) UNIQUE,
   creditos_totais INT DEFAULT 0 CHECK (creditos_totais >= 0)
+  matriz_curricular VARCHAR(6) NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS gradeufla.disciplina (
