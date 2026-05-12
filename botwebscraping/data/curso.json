@@ -1,0 +1,107 @@
+[
+    {
+        "id": "68",
+        "nome": "Bacharelado Interdisciplinar em Inovação, Ciência e Tecnologia (BICT) (Bacharelado)",
+        "codigo": "GCT039",
+        "creditos_totais": 2665.0,
+        "num_semestres": "6"
+    },
+    {
+        "id": "68",
+        "nome": "Bacharelado Interdisciplinar em Inovação, Ciência e Tecnologia (BICT) (Bacharelado)",
+        "codigo": "GCT039",
+        "creditos_totais": 2665.0,
+        "num_semestres": "6"
+    },
+    {
+        "id": "71",
+        "nome": "Engenharia de Produção (Bacharelado)",
+        "codigo": "GCT040",
+        "creditos_totais": 3992.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": "72",
+        "nome": "Engenharia de Software (Bacharelado)",
+        "codigo": "GCT041",
+        "creditos_totais": 4340.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": "73",
+        "nome": "Engenharia Elétrica (Bacharelado)",
+        "codigo": "GCT042",
+        "creditos_totais": 3960.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": "1",
+        "nome": "Agronomia (Bacharelado)",
+        "codigo": "G001",
+        "creditos_totais": 3995.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": "1",
+        "nome": "Agronomia (Bacharelado)",
+        "codigo": "G001",
+        "creditos_totais": 4810.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": "1",
+        "nome": "Agronomia (Bacharelado)",
+        "codigo": "G001",
+        "creditos_totais": 5140.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": "1",
+        "nome": "Agronomia (Bacharelado)",
+        "codigo": "G001",
+        "creditos_totais": 3944.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": "1",
+        "nome": "Agronomia (Bacharelado)",
+        "codigo": "G001",
+        "creditos_totais": 3842.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": "1",
+        "nome": "Agronomia (Bacharelado)",
+        "codigo": "G001",
+        "creditos_totais": 3876.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": "1",
+        "nome": "Agronomia (Bacharelado)",
+        "codigo": "G001",
+        "creditos_totais": 4216.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": "1",
+        "nome": "Agronomia (Bacharelado)",
+        "codigo": "G001",
+        "creditos_totais": 4318.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": "1",
+        "nome": "Agronomia (Bacharelado)",
+        "codigo": "G001",
+        "creditos_totais": 4352.0,
+        "num_semestres": "9"
+    },
+    {
+        "id": "1",
+        "nome": "Agronomia (Bacharelado)",
+        "codigo": "G001",
+        "creditos_totais": 4595.0,
+        "num_semestres": "9"
+    }
+]
