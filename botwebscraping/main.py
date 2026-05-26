@@ -24,12 +24,20 @@ url_inicial = "https://sig.ufla.br/modulos/publico/matrizes_curriculares/index.p
 dados_cursos = []
 dados_matrizes = []
 disciplinas_unicas = {}
+dados_relacoes = []
+dados_pre_requisitos = []
+
+id_matriz_curricular_contador = 1
+id_disciplina_contador = 1
+id_relacao_contador = 1
+id_pre_requisito_contador = 1
+
 
 try:
     navegador.get(url_inicial)
     cursos = obter_lista_cursos(navegador, wait)
     total_cursos = len(cursos)
-    print(f"=== Iniciando extração de {total_cursos} cursos ===\n")
+    print(f"Iniciando extração de {total_cursos} cursos \n")
 
     for i, curso in enumerate(cursos[:5], start=1): #limitado em 5 para teste, so apagar para pegar todos os cursos
         #controle de erros por curso, se um falhar, o bot pula para o prox
@@ -40,7 +48,7 @@ try:
             matrizes = selecionar_curso_e_listar_matrizes(navegador, wait, curso["id"])
 
             if not matrizes:
-                print(f"    ! Nenhuma matriz encontrada para este curso.")
+                print(f"! Nenhuma matriz encontrada para este curso.")
                 continue
 
             for matriz in matrizes:
@@ -49,17 +57,63 @@ try:
 
                 #espera a matriz abrir
                 wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, f"a[href*='cod_matriz_curricular={matriz['cod_matriz']}'][href*='op=fechar']")))
-                import random
-
+                
                 time.sleep(random.uniform(0.5, 1.5))
 
-                #extracao das disciplinas
+                #id matriz
+                matriz_id = id_matriz_curricular_contador
+
+                #geracao da disciplina_matriz
                 lista_discip = extrair_disciplinas_da_matriz(navegador.page_source)
+
+                # 1ª passada: cria/atualiza disciplinas e relações disciplina_matriz desta matriz
+                relacao_por_codigo = {}  # codigo_disciplina -> id da linha disciplina_matriz
+                buffer_requisitos = []   # guarda requisitos brutos p/ resolver na 2ª passada
+
                 for d in lista_discip:
                     if d["codigo"] not in disciplinas_unicas:
-                        disciplinas_unicas[d["codigo"]] = d
+                        # salva sem o campo "requisitos" e sem "semestre" (são por matriz)
+                        disciplinas_unicas[d["codigo"]] = {
+                            "id": id_disciplina_contador,
+                            "codigo": d["codigo"],
+                            "nome": d["nome"],
+                            "creditos": d["creditos"],
+                            "tipo": d["tipo"],
+                        }
+                        id_disciplina_contador += 1
 
-                #extracao da matriz/curso 
+                    id_disciplina_vinculada = disciplinas_unicas[d["codigo"]]["id"]
+
+                    dados_relacoes.append({
+                        "id": id_relacao_contador,
+                        "disciplina_id": id_disciplina_vinculada,
+                        "matriz_id": matriz_id,
+                        "progresso_necessario": 0.0,
+                        "semestre_sugerido": d.get("semestre"),
+                        "subgrupo": None,
+                    })
+                    relacao_por_codigo[d["codigo"]] = id_relacao_contador
+                    buffer_requisitos.append((id_relacao_contador, d["requisitos"]))
+                    id_relacao_contador += 1
+
+                # 2ª passada: agora que conhecemos todas as relacoes desta matriz,
+                # resolvemos os codigos de requisito para ids de disciplina_matriz
+                for id_rel, reqs in buffer_requisitos:
+                    for tipo_req, codigos in reqs.items():
+                        for cod_req in codigos:
+                            id_rel_req = relacao_por_codigo.get(cod_req)
+                            if id_rel_req is None:
+                                # requisito aponta para disciplina que não está nesta matriz
+                                # (acontece com disciplinas antigas/eletivas de outro curso)
+                                continue
+                            dados_pre_requisitos.append({
+                                "matriz_disciplina_id": id_rel,
+                                "requisito_matriz_disciplina_id": id_rel_req,
+                            })
+                            id_pre_requisito_contador += 1
+
+
+                #extracao matriz/curso
                 soup = BeautifulSoup(navegador.page_source, "html.parser")
                 link_fechar = soup.select_one(f"a[href*='cod_matriz_curricular={matriz['cod_matriz']}'][href*='op=fechar']")
                 li_atual = link_fechar.find_parent("li") if link_fechar else None
@@ -80,11 +134,15 @@ try:
                         "num_semestres": num_semestres,
                     })
 
-                    dados_matrizes.append({
-                        "codigo": matriz["codigo_matriz"],
-                        "ano": matriz["codigo_matriz"][:4] if matriz["codigo_matriz"] else None,
-                        "id_curso": curso["id"]
-                    })
+                #adiciona a matriz mesmo que o bloco acima falhe, garantindo consistência
+                dados_matrizes.append({
+                    "id": matriz_id,
+                    "codigo": matriz["codigo_matriz"],
+                    "ano": matriz["codigo_matriz"][:4] if matriz["codigo_matriz"] else None,
+                    "curso_id": curso["id"]
+                })
+                
+                id_matriz_curricular_contador += 1
             
             print(f"    ✓ Sucesso!")
 
@@ -96,7 +154,6 @@ finally:
     navegador.quit()
 
 #salvar em json
-print("\n=== Finalizando e salvando arquivos ===")
 pasta_data = "data"
 if not os.path.exists(pasta_data): os.makedirs(pasta_data)
 
@@ -109,6 +166,12 @@ try:
 
     with open(os.path.join(pasta_data, "disciplinas.json"), "w", encoding="utf-8") as f:
         json.dump(list(disciplinas_unicas.values()), f, ensure_ascii=False, indent=4)
+
+    with open(os.path.join(pasta_data, "disciplina_matriz.json"), "w", encoding="utf-8") as f:
+        json.dump(dados_relacoes, f, ensure_ascii=False, indent=4)
+
+    with open(os.path.join(pasta_data, "pre_requisito.json"), "w", encoding="utf-8") as f:
+        json.dump(dados_pre_requisitos, f, ensure_ascii=False, indent=4)
 
     print(f"Deu certo!")
 except Exception as e:

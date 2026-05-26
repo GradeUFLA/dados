@@ -1,77 +1,92 @@
 [
     {
+        "id": 1,
         "codigo": "202201",
         "ano": "2022",
-        "id_curso": "68"
+        "curso_id": "68"
     },
     {
+        "id": 2,
         "codigo": "202302",
         "ano": "2023",
-        "id_curso": "68"
+        "curso_id": "68"
     },
     {
+        "id": 3,
         "codigo": "202501",
         "ano": "2025",
-        "id_curso": "71"
+        "curso_id": "71"
     },
     {
+        "id": 4,
         "codigo": "202501",
         "ano": "2025",
-        "id_curso": "72"
+        "curso_id": "72"
     },
     {
+        "id": 5,
         "codigo": "202501",
         "ano": "2025",
-        "id_curso": "73"
+        "curso_id": "73"
     },
     {
+        "id": 6,
         "codigo": "190801",
         "ano": "1908",
-        "id_curso": "1"
+        "curso_id": "1"
     },
     {
+        "id": 7,
         "codigo": "197601",
         "ano": "1976",
-        "id_curso": "1"
+        "curso_id": "1"
     },
     {
+        "id": 8,
         "codigo": "198502",
         "ano": "1985",
-        "id_curso": "1"
+        "curso_id": "1"
     },
     {
+        "id": 9,
         "codigo": "200502",
         "ano": "2005",
-        "id_curso": "1"
+        "curso_id": "1"
     },
     {
+        "id": 10,
         "codigo": "200804",
         "ano": "2008",
-        "id_curso": "1"
+        "curso_id": "1"
     },
     {
+        "id": 11,
         "codigo": "200807",
         "ano": "2008",
-        "id_curso": "1"
+        "curso_id": "1"
     },
     {
+        "id": 12,
         "codigo": "200902",
         "ano": "2009",
-        "id_curso": "1"
+        "curso_id": "1"
     },
     {
+        "id": 13,
         "codigo": "201302",
         "ano": "2013",
-        "id_curso": "1"
+        "curso_id": "1"
     },
     {
+        "id": 14,
         "codigo": "201901",
         "ano": "2019",
-        "id_curso": "1"
+        "curso_id": "1"
     },
     {
+        "id": 15,
         "codigo": "202301",
         "ano": "2023",
-        "id_curso": "1"
+        "curso_id": "1"
     }
 ]
