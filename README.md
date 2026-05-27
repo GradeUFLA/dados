@@ -1,4 +1,4 @@
-#GradeUFLA Scraper
+## GradeUFLA Scraper
 
 Bot de web scraping desenvolvido para extrair dados de cursos, matrizes curriculares, disciplinas e turmas do **SIG-UFLA**.
 O scraper automatiza a navegação no portal público do SIG-UFLA e extrai:
