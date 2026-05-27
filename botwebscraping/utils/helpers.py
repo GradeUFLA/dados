@@ -41,3 +41,20 @@ def extrair_creditos_totais(fieldset2):
             except ValueError:
                 pass
     return total
+
+def converter_horas_para_creditos(carga_horaria):
+    """
+    Converte a carga horária bruta de uma disciplina em número de créditos.
+    
+    Args:
+        carga_horaria (float/int): A carga horária total da disciplina (ex: 72).
+        horas_por_credito (float): Fator de conversão da instituição (Padrão: 18h).
+        
+    Returns:
+        float: O número de créditos correspondente arredondado para 2 casas decimais.
+    """
+    if not carga_horaria:
+        return 0.0
+    
+    creditos = float(carga_horaria) / 15
+    return round(creditos, 2)

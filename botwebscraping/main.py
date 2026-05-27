@@ -8,7 +8,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from bs4 import BeautifulSoup
 
-from utils.helpers import extrair_valor_por_label, extrair_creditos_totais
+from utils.helpers import extrair_valor_por_label, extrair_creditos_totais, converter_horas_para_creditos
 from scraper.cursos import obter_lista_cursos
 from scraper.matrizes import selecionar_curso_e_listar_matrizes
 from scraper.disciplinas import extrair_disciplinas_da_matriz
@@ -20,6 +20,7 @@ def iniciar_driver():
 
 navegador, wait = iniciar_driver()
 url_inicial = "https://sig.ufla.br/modulos/publico/matrizes_curriculares/index.php"
+tempo_inicio = time.time()
 
 dados_cursos = []
 dados_matrizes = []
@@ -88,30 +89,39 @@ try:
                         "id": id_relacao_contador,
                         "disciplina_id": id_disciplina_vinculada,
                         "matriz_id": matriz_id,
-                        "progresso_necessario": 0.0,
+                        "progresso_necessario": d.get("progresso_necessario"),
                         "semestre_sugerido": d.get("semestre"),
-                        "subgrupo": None,
+                        "subgrupo": d.get("subgrupo"),
                     })
                     relacao_por_codigo[d["codigo"]] = id_relacao_contador
                     buffer_requisitos.append((id_relacao_contador, d["requisitos"]))
                     id_relacao_contador += 1
 
-                # 2ª passada: agora que conhecemos todas as relacoes desta matriz,
-                # resolvemos os codigos de requisito para ids de disciplina_matriz
+                #dicionario para converter o tipo na inicial 
+                traducao_tipo = {
+                    "forte": "F",
+                    "minimo": "M",
+                    "corequisito": "C"
+                    }
+
+                # 2ª passada: resolver os codigos de requisito para ids de disciplina_matriz
                 for id_rel, reqs in buffer_requisitos:
                     for tipo_req, codigos in reqs.items():
                         for cod_req in codigos:
                             id_rel_req = relacao_por_codigo.get(cod_req)
                             if id_rel_req is None:
-                                # requisito aponta para disciplina que não está nesta matriz
-                                # (acontece com disciplinas antigas/eletivas de outro curso)
                                 continue
+                            #recupera as iniciais
+                            #se por acaso vier algo diferente, usa a própria string como fallback
+                            tipo_abreviado = traducao_tipo.get(tipo_req, tipo_req)
+                                    
                             dados_pre_requisitos.append({
+                                "id": id_pre_requisito_contador,
                                 "matriz_disciplina_id": id_rel,
                                 "requisito_matriz_disciplina_id": id_rel_req,
-                            })
+                                "tipo": tipo_abreviado,
+                                })
                             id_pre_requisito_contador += 1
-
 
                 #extracao matriz/curso
                 soup = BeautifulSoup(navegador.page_source, "html.parser")
@@ -124,7 +134,7 @@ try:
 
                     codigo_curso_real = extrair_valor_por_label(f1, "Código")
                     num_semestres = extrair_valor_por_label(f1, "Quantidade de Períodos")
-                    creditos = extrair_creditos_totais(f2)
+                    creditos = converter_horas_para_creditos(extrair_creditos_totais(f2))
 
                     dados_cursos.append({
                         "id": curso["id"],
@@ -173,6 +183,26 @@ try:
     with open(os.path.join(pasta_data, "pre_requisito.json"), "w", encoding="utf-8") as f:
         json.dump(dados_pre_requisitos, f, ensure_ascii=False, indent=4)
 
-    print(f"Deu certo!")
+    with open(os.path.join(pasta_data, "pre_requisito.json"), "w", encoding="utf-8") as f:
+        json.dump(dados_pre_requisitos, f, ensure_ascii=False, indent=4)
+
+    print(f"Deu certo! Arquivos salvos.")
+    
+    #calculo de tempo de execução do bot
+    tempo_fim = time.time()
+    tempo_total_segundos = tempo_fim - tempo_inicio
+    
+    #converte segundos totais para min e seg
+    minutos = int(tempo_total_segundos // 60)
+    segundos = int(tempo_total_segundos % 60)
+    
+    print("\n" + "="*40)
+    print("       RELATÓRIO DE EXECUÇÃO")
+    print("="*40)
+    print(f"Tempo total: {minutos} min e {segundos} seg")
+    print(f"Cursos processados com sucesso: {len(dados_cursos)}")
+    print(f"Total de disciplinas únicas: {len(disciplinas_unicas)}")
+    print("="*40 + "\n")
+
 except Exception as e:
     print(f"Erro ao salvar arquivos JSON: {e}")
