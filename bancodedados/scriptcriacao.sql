@@ -8,6 +8,10 @@ DO $$ BEGIN
     IF NOT EXISTS (SELECT 1 FROM pg_type WHERE typname = 'dia_semana' AND typnamespace = (SELECT oid FROM pg_namespace WHERE nspname = 'gradeufla')) THEN
         CREATE TYPE gradeufla.dia_semana AS ENUM ('DOMINGO', 'SEGUNDA', 'TERCA', 'QUARTA', 'QUINTA', 'SEXTA', 'SABADO');
     END IF;
+
+    IF NOT EXISTS (SELECT 1 FROM pg_type WHERE typname = 'tipo_requisito' AND typnamespace = (SELECT oid FROM pg_namespace WHERE nspname = 'gradeufla')) THEN
+        CREATE TYPE gradeufla.tipo_requisito AS ENUM ('F', 'M', 'C');
+    END IF;
 END $$;
 
 -- 1. curso
@@ -59,6 +63,7 @@ CREATE TABLE IF NOT EXISTS gradeufla.disciplina_matriz (
 CREATE TABLE IF NOT EXISTS gradeufla.pre_requisito (
   disciplina_matriz_id INT NOT NULL,
   disciplina_matriz_requisito_id INT NOT NULL,
+  tipo gradeufla.tipo_requisito NOT NULL,
   PRIMARY KEY (disciplina_matriz_id, disciplina_matriz_requisito_id),
   CONSTRAINT fk_prereq_principal FOREIGN KEY (disciplina_matriz_id)
     REFERENCES gradeufla.disciplina_matriz (id) ON DELETE CASCADE ON UPDATE CASCADE,
