@@ -1,1 +1,82 @@
-# dados
+#GradeUFLA Scraper
+
+Bot de web scraping desenvolvido para extrair dados de cursos, matrizes curriculares, disciplinas e turmas do **SIG-UFLA**.
+O scraper automatiza a navegação no portal público do SIG-UFLA e extrai:
+
+- **Cursos**: lista completa de cursos da universidade
+- **Matrizes Curriculares**: todas as matrizes (ativas e inativas) de cada curso
+- **Disciplinas**: código, nome, créditos, tipo (obrigatória/eletiva/optativa), semestre sugerido e subgrupo
+- **Pré-requisitos**: relacionamento entre disciplinas (requisito forte, mínimo e co-requisito)
+- **Turmas**: lista das turmas das disciplinas e seus professores
+- **Horário**: Data hora e local das aulas.
+
+Os dados são salvos em arquivos JSON estruturados, com suporte a **checkpoint** para retomar a execução de onde parou.
+
+---
+
+## Estrutura do Projeto
+
+```
+botwebscraping/
+├── main.py                   # Ponto de entrada principal
+├── scraper/                  # Módulos de scraping
+│   ├── disciplinas.py        # Extração de disciplinas e seus relacionamentos com matrizses e pré-requisitos
+│   ├── cursos.py             # Extração de cursos
+│   └── matrizes.py           # Extração de matrizes
+│
+├── utils/                    # Utilitários
+│   └── helpers.py            # Funções auxiliares (regex, parsers, etc.)
+│
+└── data/                     # Saída de dados (criado automaticamente)
+    ├── curso.json
+    ├── disciplina.json
+    ├── disciplina_matriz.json
+    ├── matrize_curricular.json
+    ├── pre_requisito.json
+    └── checkpoint.json
+```
+
+---
+
+## Pré-requisitos
+
+- **Python 3.10+**
+- **Google Chrome** instalado
+- **ChromeDriver** compatível com sua versão do Chrome
+
+---
+
+## Como rodar o bot
+
+1. **Clone o repositório** (ou copie os arquivos para uma pasta):
+
+```bash
+git clone <LINK> botwebscraping
+cd botwebscraping
+```
+
+2. **Crie um ambiente virtual** (recomendado):
+
+```bash
+python3 -m venv venv
+
+# Linux/Mac:
+source venv/bin/activate
+
+# Windows:
+venv\Scripts\activate
+```
+
+3. **Instale as dependências**:
+
+Execute o comando abaixo no terminal para instalar todas as dependências necessárias:
+
+```bash
+pip install "selenium>=4.15.0" "beautifulsoup4>=4.12.0"
+```
+
+4. **Execute o comando no terminal**:
+
+```bash
+python main.py
+```
