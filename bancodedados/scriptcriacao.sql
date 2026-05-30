@@ -78,6 +78,7 @@ CREATE TABLE IF NOT EXISTS gradeufla.turma (
   professor VARCHAR(100),
   vagas INT CHECK (vagas >= 0),
   periodo_letivo VARCHAR(10) NOT NULL,
+  codigo_turma VARCHAR(6) NOT NULL,
   disciplina_matriz_id INT NOT NULL,
   CONSTRAINT fk_turma_disciplina_matriz FOREIGN KEY (disciplina_matriz_id)
     REFERENCES gradeufla.disciplina_matriz (id) ON DELETE CASCADE ON UPDATE CASCADE
