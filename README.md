@@ -10,7 +10,7 @@ O scraper automatiza a navegação no portal público do SIG-UFLA e extrai:
 - **Turmas**: lista das turmas das disciplinas e seus professores
 - **Horário**: Data hora e local das aulas.
 
-Os dados são salvos em arquivos JSON estruturados, com suporte a **checkpoint** para retomar a execução de onde parou.
+Os dados são salvos em arquivos JSON estruturados.
 
 ---
 
@@ -18,11 +18,14 @@ Os dados são salvos em arquivos JSON estruturados, com suporte a **checkpoint**
 
 ```
 botwebscraping/
-├── main.py                   # Ponto de entrada principal
+├── main.py                   # Ponto de entrada principal para curso, disciplina e matriz
+├── main_horario.py           # Ponto de entrada principal para horario e turma
 ├── scraper/                  # Módulos de scraping
-│   ├── disciplinas.py        # Extração de disciplinas e seus relacionamentos com matrizses e pré-requisitos
+│   ├── disciplinas.py        # Extração de disciplinas e seus relacionamentos com matrizes e pré-requisitos
 │   ├── cursos.py             # Extração de cursos
-│   └── matrizes.py           # Extração de matrizes
+│   ├── horarios.py           # Extração de horarios
+│   ├── matrizes.py           # Extração de matrizes
+│   └── turmas.py             # Extração de turmas
 │
 ├── utils/                    # Utilitários
 │   └── helpers.py            # Funções auxiliares (regex, parsers, etc.)
@@ -31,9 +34,10 @@ botwebscraping/
     ├── curso.json
     ├── disciplina.json
     ├── disciplina_matriz.json
+    ├── horario.json
     ├── matrize_curricular.json
     ├── pre_requisito.json
-    └── checkpoint.json
+    └── turma.json
 ```
 
 ---
