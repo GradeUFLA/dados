@@ -1,107 +1,1378 @@
 [
     {
-        "id": "68",
+        "id": 1,
+        "id_sig": "68",
         "nome": "Bacharelado Interdisciplinar em Inovação, Ciência e Tecnologia (BICT) (Bacharelado)",
         "codigo": "GCT039",
         "creditos_totais": 177.67,
         "num_semestres": "6"
     },
     {
-        "id": "68",
+        "id": 2,
+        "id_sig": "68",
         "nome": "Bacharelado Interdisciplinar em Inovação, Ciência e Tecnologia (BICT) (Bacharelado)",
         "codigo": "GCT039",
         "creditos_totais": 177.67,
         "num_semestres": "6"
     },
     {
-        "id": "71",
+        "id": 3,
+        "id_sig": "71",
         "nome": "Engenharia de Produção (Bacharelado)",
         "codigo": "GCT040",
         "creditos_totais": 266.13,
         "num_semestres": "10"
     },
     {
-        "id": "72",
+        "id": 4,
+        "id_sig": "72",
         "nome": "Engenharia de Software (Bacharelado)",
         "codigo": "GCT041",
         "creditos_totais": 289.33,
         "num_semestres": "10"
     },
     {
-        "id": "73",
+        "id": 5,
+        "id_sig": "73",
         "nome": "Engenharia Elétrica (Bacharelado)",
         "codigo": "GCT042",
         "creditos_totais": 264.0,
         "num_semestres": "10"
     },
     {
-        "id": "1",
+        "id": 6,
+        "id_sig": "1",
         "nome": "Agronomia (Bacharelado)",
         "codigo": "G001",
         "creditos_totais": 266.33,
         "num_semestres": "10"
     },
     {
-        "id": "1",
+        "id": 7,
+        "id_sig": "1",
         "nome": "Agronomia (Bacharelado)",
         "codigo": "G001",
         "creditos_totais": 320.67,
         "num_semestres": "10"
     },
     {
-        "id": "1",
+        "id": 8,
+        "id_sig": "1",
         "nome": "Agronomia (Bacharelado)",
         "codigo": "G001",
         "creditos_totais": 342.67,
         "num_semestres": "10"
     },
     {
-        "id": "1",
+        "id": 9,
+        "id_sig": "1",
         "nome": "Agronomia (Bacharelado)",
         "codigo": "G001",
         "creditos_totais": 262.93,
         "num_semestres": "10"
     },
     {
-        "id": "1",
+        "id": 10,
+        "id_sig": "1",
         "nome": "Agronomia (Bacharelado)",
         "codigo": "G001",
         "creditos_totais": 256.13,
         "num_semestres": "10"
     },
     {
-        "id": "1",
+        "id": 11,
+        "id_sig": "1",
         "nome": "Agronomia (Bacharelado)",
         "codigo": "G001",
         "creditos_totais": 258.4,
         "num_semestres": "10"
     },
     {
-        "id": "1",
+        "id": 12,
+        "id_sig": "1",
         "nome": "Agronomia (Bacharelado)",
         "codigo": "G001",
         "creditos_totais": 281.07,
         "num_semestres": "10"
     },
     {
-        "id": "1",
+        "id": 13,
+        "id_sig": "1",
         "nome": "Agronomia (Bacharelado)",
         "codigo": "G001",
         "creditos_totais": 287.87,
         "num_semestres": "10"
     },
     {
-        "id": "1",
+        "id": 14,
+        "id_sig": "1",
         "nome": "Agronomia (Bacharelado)",
         "codigo": "G001",
         "creditos_totais": 290.13,
         "num_semestres": "9"
     },
     {
-        "id": "1",
+        "id": 15,
+        "id_sig": "1",
         "nome": "Agronomia (Bacharelado)",
         "codigo": "G001",
         "creditos_totais": 306.33,
         "num_semestres": "9"
+    },
+    {
+        "id": 16,
+        "id_sig": "2",
+        "nome": "Zootecnia (Bacharelado)",
+        "codigo": "G002",
+        "creditos_totais": 274.27,
+        "num_semestres": "10"
+    },
+    {
+        "id": 17,
+        "id_sig": "2",
+        "nome": "Zootecnia (Bacharelado)",
+        "codigo": "G002",
+        "creditos_totais": 289.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 18,
+        "id_sig": "2",
+        "nome": "Zootecnia (Bacharelado)",
+        "codigo": "G002",
+        "creditos_totais": 291.27,
+        "num_semestres": "10"
+    },
+    {
+        "id": 19,
+        "id_sig": "2",
+        "nome": "Zootecnia (Bacharelado)",
+        "codigo": "G002",
+        "creditos_totais": 289.53,
+        "num_semestres": "10"
+    },
+    {
+        "id": 20,
+        "id_sig": "2",
+        "nome": "Zootecnia (Bacharelado)",
+        "codigo": "G002",
+        "creditos_totais": 277.67,
+        "num_semestres": "10"
+    },
+    {
+        "id": 21,
+        "id_sig": "2",
+        "nome": "Zootecnia (Bacharelado)",
+        "codigo": "G002",
+        "creditos_totais": 295.4,
+        "num_semestres": "10"
+    },
+    {
+        "id": 22,
+        "id_sig": "3",
+        "nome": "Engenharia Agrícola (Bacharelado)",
+        "codigo": "G003",
+        "creditos_totais": 249.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 23,
+        "id_sig": "3",
+        "nome": "Engenharia Agrícola (Bacharelado)",
+        "codigo": "G003",
+        "creditos_totais": 318.47,
+        "num_semestres": "10"
+    },
+    {
+        "id": 24,
+        "id_sig": "3",
+        "nome": "Engenharia Agrícola (Bacharelado)",
+        "codigo": "G003",
+        "creditos_totais": 318.47,
+        "num_semestres": "10"
+    },
+    {
+        "id": 25,
+        "id_sig": "3",
+        "nome": "Engenharia Agrícola (Bacharelado)",
+        "codigo": "G003",
+        "creditos_totais": 294.07,
+        "num_semestres": "10"
+    },
+    {
+        "id": 26,
+        "id_sig": "5",
+        "nome": "Engenharia Florestal (Bacharelado)",
+        "codigo": "G005",
+        "creditos_totais": 294.67,
+        "num_semestres": "10"
+    },
+    {
+        "id": 27,
+        "id_sig": "5",
+        "nome": "Engenharia Florestal (Bacharelado)",
+        "codigo": "G005",
+        "creditos_totais": 295.8,
+        "num_semestres": "10"
+    },
+    {
+        "id": 28,
+        "id_sig": "5",
+        "nome": "Engenharia Florestal (Bacharelado)",
+        "codigo": "G005",
+        "creditos_totais": 294.67,
+        "num_semestres": "10"
+    },
+    {
+        "id": 29,
+        "id_sig": "5",
+        "nome": "Engenharia Florestal (Bacharelado)",
+        "codigo": "G005",
+        "creditos_totais": 302.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 30,
+        "id_sig": "5",
+        "nome": "Engenharia Florestal (Bacharelado)",
+        "codigo": "G005",
+        "creditos_totais": 313.67,
+        "num_semestres": "10"
+    },
+    {
+        "id": 31,
+        "id_sig": "7",
+        "nome": "Medicina Veterinária (Bacharelado)",
+        "codigo": "G007",
+        "creditos_totais": 319.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 32,
+        "id_sig": "7",
+        "nome": "Medicina Veterinária (Bacharelado)",
+        "codigo": "G007",
+        "creditos_totais": 321.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 33,
+        "id_sig": "7",
+        "nome": "Medicina Veterinária (Bacharelado)",
+        "codigo": "G007",
+        "creditos_totais": 321.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 34,
+        "id_sig": "7",
+        "nome": "Medicina Veterinária (Bacharelado)",
+        "codigo": "G007",
+        "creditos_totais": 341.4,
+        "num_semestres": "10"
+    },
+    {
+        "id": 35,
+        "id_sig": "9",
+        "nome": "Administração (Bacharelado)",
+        "codigo": "G009",
+        "creditos_totais": 223.27,
+        "num_semestres": "8"
+    },
+    {
+        "id": 36,
+        "id_sig": "9",
+        "nome": "Administração (Bacharelado)",
+        "codigo": "G009",
+        "creditos_totais": 222.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 37,
+        "id_sig": "9",
+        "nome": "Administração (Bacharelado)",
+        "codigo": "G009",
+        "creditos_totais": 222.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 38,
+        "id_sig": "9",
+        "nome": "Administração (Bacharelado)",
+        "codigo": "G009",
+        "creditos_totais": 219.73,
+        "num_semestres": "8"
+    },
+    {
+        "id": 39,
+        "id_sig": "10",
+        "nome": "Ciência da Computação (Bacharelado)",
+        "codigo": "G010",
+        "creditos_totais": 228.93,
+        "num_semestres": "8"
+    },
+    {
+        "id": 40,
+        "id_sig": "10",
+        "nome": "Ciência da Computação (Bacharelado)",
+        "codigo": "G010",
+        "creditos_totais": 231.2,
+        "num_semestres": "8"
+    },
+    {
+        "id": 41,
+        "id_sig": "10",
+        "nome": "Ciência da Computação (Bacharelado)",
+        "codigo": "G010",
+        "creditos_totais": 241.0,
+        "num_semestres": "8"
+    },
+    {
+        "id": 42,
+        "id_sig": "10",
+        "nome": "Ciência da Computação (Bacharelado)",
+        "codigo": "G010",
+        "creditos_totais": 218.2,
+        "num_semestres": "8"
+    },
+    {
+        "id": 43,
+        "id_sig": "11",
+        "nome": "Engenharia de Alimentos (Bacharelado)",
+        "codigo": "G011",
+        "creditos_totais": 293.53,
+        "num_semestres": "10"
+    },
+    {
+        "id": 44,
+        "id_sig": "11",
+        "nome": "Engenharia de Alimentos (Bacharelado)",
+        "codigo": "G011",
+        "creditos_totais": 285.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 45,
+        "id_sig": "11",
+        "nome": "Engenharia de Alimentos (Bacharelado)",
+        "codigo": "G011",
+        "creditos_totais": 298.07,
+        "num_semestres": "10"
+    },
+    {
+        "id": 46,
+        "id_sig": "11",
+        "nome": "Engenharia de Alimentos (Bacharelado)",
+        "codigo": "G011",
+        "creditos_totais": 298.07,
+        "num_semestres": "10"
+    },
+    {
+        "id": 47,
+        "id_sig": "11",
+        "nome": "Engenharia de Alimentos (Bacharelado)",
+        "codigo": "G011",
+        "creditos_totais": 277.53,
+        "num_semestres": "10"
+    },
+    {
+        "id": 48,
+        "id_sig": "11",
+        "nome": "Engenharia de Alimentos (Bacharelado)",
+        "codigo": "G011",
+        "creditos_totais": 281.33,
+        "num_semestres": "10"
+    },
+    {
+        "id": 49,
+        "id_sig": "12",
+        "nome": "Ciências Biológicas (Bacharelado)",
+        "codigo": "G012",
+        "creditos_totais": 235.73,
+        "num_semestres": "8"
+    },
+    {
+        "id": 50,
+        "id_sig": "12",
+        "nome": "Ciências Biológicas (Bacharelado)",
+        "codigo": "G012",
+        "creditos_totais": 223.27,
+        "num_semestres": "8"
+    },
+    {
+        "id": 51,
+        "id_sig": "12",
+        "nome": "Ciências Biológicas (Bacharelado)",
+        "codigo": "G012",
+        "creditos_totais": 243.73,
+        "num_semestres": "9"
+    },
+    {
+        "id": 52,
+        "id_sig": "12",
+        "nome": "Ciências Biológicas (Bacharelado)",
+        "codigo": "G012",
+        "creditos_totais": 232.67,
+        "num_semestres": "9"
+    },
+    {
+        "id": 53,
+        "id_sig": "13",
+        "nome": "Química (Licenciatura Plena)",
+        "codigo": "G013",
+        "creditos_totais": 224.4,
+        "num_semestres": "8"
+    },
+    {
+        "id": 54,
+        "id_sig": "13",
+        "nome": "Química (Licenciatura Plena)",
+        "codigo": "G013",
+        "creditos_totais": 228.93,
+        "num_semestres": "8"
+    },
+    {
+        "id": 55,
+        "id_sig": "13",
+        "nome": "Química (Licenciatura Plena)",
+        "codigo": "G013",
+        "creditos_totais": 240.47,
+        "num_semestres": "8"
+    },
+    {
+        "id": 56,
+        "id_sig": "13",
+        "nome": "Química (Licenciatura Plena)",
+        "codigo": "G013",
+        "creditos_totais": 251.93,
+        "num_semestres": "8"
+    },
+    {
+        "id": 57,
+        "id_sig": "13",
+        "nome": "Química (Licenciatura Plena)",
+        "codigo": "G013",
+        "creditos_totais": 256.47,
+        "num_semestres": "8"
+    },
+    {
+        "id": 58,
+        "id_sig": "14",
+        "nome": "Sistemas de Informação (Bacharelado)",
+        "codigo": "G014",
+        "creditos_totais": 230.07,
+        "num_semestres": "8"
+    },
+    {
+        "id": 59,
+        "id_sig": "14",
+        "nome": "Sistemas de Informação (Bacharelado)",
+        "codigo": "G014",
+        "creditos_totais": 236.87,
+        "num_semestres": "8"
+    },
+    {
+        "id": 60,
+        "id_sig": "14",
+        "nome": "Sistemas de Informação (Bacharelado)",
+        "codigo": "G014",
+        "creditos_totais": 227.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 61,
+        "id_sig": "14",
+        "nome": "Sistemas de Informação (Bacharelado)",
+        "codigo": "G014",
+        "creditos_totais": 204.47,
+        "num_semestres": "8"
+    },
+    {
+        "id": 62,
+        "id_sig": "15",
+        "nome": "Matemática (Licenciatura Plena)",
+        "codigo": "G015",
+        "creditos_totais": 201.73,
+        "num_semestres": "9"
+    },
+    {
+        "id": 63,
+        "id_sig": "15",
+        "nome": "Matemática (Licenciatura Plena)",
+        "codigo": "G015",
+        "creditos_totais": 209.67,
+        "num_semestres": "8"
+    },
+    {
+        "id": 64,
+        "id_sig": "15",
+        "nome": "Matemática (Licenciatura Plena)",
+        "codigo": "G015",
+        "creditos_totais": 211.93,
+        "num_semestres": "8"
+    },
+    {
+        "id": 65,
+        "id_sig": "15",
+        "nome": "Matemática (Licenciatura Plena)",
+        "codigo": "G015",
+        "creditos_totais": 234.8,
+        "num_semestres": "8"
+    },
+    {
+        "id": 66,
+        "id_sig": "15",
+        "nome": "Matemática (Licenciatura Plena)",
+        "codigo": "G015",
+        "creditos_totais": 246.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 67,
+        "id_sig": "15",
+        "nome": "Matemática (Licenciatura Plena)",
+        "codigo": "G015",
+        "creditos_totais": 246.87,
+        "num_semestres": "8"
+    },
+    {
+        "id": 68,
+        "id_sig": "18",
+        "nome": "Física (Licenciatura Plena)",
+        "codigo": "G018",
+        "creditos_totais": 234.6,
+        "num_semestres": "9"
+    },
+    {
+        "id": 69,
+        "id_sig": "18",
+        "nome": "Física (Licenciatura Plena)",
+        "codigo": "G018",
+        "creditos_totais": 223.53,
+        "num_semestres": "8"
+    },
+    {
+        "id": 70,
+        "id_sig": "18",
+        "nome": "Física (Licenciatura Plena)",
+        "codigo": "G018",
+        "creditos_totais": 234.8,
+        "num_semestres": "8"
+    },
+    {
+        "id": 71,
+        "id_sig": "18",
+        "nome": "Física (Licenciatura Plena)",
+        "codigo": "G018",
+        "creditos_totais": 233.73,
+        "num_semestres": "8"
+    },
+    {
+        "id": 72,
+        "id_sig": "18",
+        "nome": "Física (Licenciatura Plena)",
+        "codigo": "G018",
+        "creditos_totais": 245.87,
+        "num_semestres": "8"
+    },
+    {
+        "id": 73,
+        "id_sig": "19",
+        "nome": "Engenharia Ambiental e Sanitária (Bacharelado)",
+        "codigo": "G019",
+        "creditos_totais": 296.93,
+        "num_semestres": "10"
+    },
+    {
+        "id": 74,
+        "id_sig": "19",
+        "nome": "Engenharia Ambiental e Sanitária (Bacharelado)",
+        "codigo": "G019",
+        "creditos_totais": 292.4,
+        "num_semestres": "10"
+    },
+    {
+        "id": 75,
+        "id_sig": "19",
+        "nome": "Engenharia Ambiental e Sanitária (Bacharelado)",
+        "codigo": "G019",
+        "creditos_totais": 293.53,
+        "num_semestres": "10"
+    },
+    {
+        "id": 76,
+        "id_sig": "19",
+        "nome": "Engenharia Ambiental e Sanitária (Bacharelado)",
+        "codigo": "G019",
+        "creditos_totais": 276.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 77,
+        "id_sig": "20",
+        "nome": "Ciências Biológicas (Licenciatura Plena)",
+        "codigo": "G020",
+        "creditos_totais": 228.93,
+        "num_semestres": "8"
+    },
+    {
+        "id": 78,
+        "id_sig": "20",
+        "nome": "Ciências Biológicas (Licenciatura Plena)",
+        "codigo": "G020",
+        "creditos_totais": 234.6,
+        "num_semestres": "8"
+    },
+    {
+        "id": 79,
+        "id_sig": "20",
+        "nome": "Ciências Biológicas (Licenciatura Plena)",
+        "codigo": "G020",
+        "creditos_totais": 239.13,
+        "num_semestres": "9"
+    },
+    {
+        "id": 80,
+        "id_sig": "20",
+        "nome": "Ciências Biológicas (Licenciatura Plena)",
+        "codigo": "G020",
+        "creditos_totais": 243.67,
+        "num_semestres": "9"
+    },
+    {
+        "id": 81,
+        "id_sig": "20",
+        "nome": "Ciências Biológicas (Licenciatura Plena)",
+        "codigo": "G020",
+        "creditos_totais": 253.13,
+        "num_semestres": "9"
+    },
+    {
+        "id": 82,
+        "id_sig": "21",
+        "nome": "Química (Bacharelado)",
+        "codigo": "G021",
+        "creditos_totais": 245.93,
+        "num_semestres": "9"
+    },
+    {
+        "id": 83,
+        "id_sig": "21",
+        "nome": "Química (Bacharelado)",
+        "codigo": "G021",
+        "creditos_totais": 188.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 84,
+        "id_sig": "21",
+        "nome": "Química (Bacharelado)",
+        "codigo": "G021",
+        "creditos_totais": 194.27,
+        "num_semestres": "8"
+    },
+    {
+        "id": 85,
+        "id_sig": "22",
+        "nome": "Engenharia de Controle e Automação (Bacharelado)",
+        "codigo": "G022",
+        "creditos_totais": 285.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 86,
+        "id_sig": "22",
+        "nome": "Engenharia de Controle e Automação (Bacharelado)",
+        "codigo": "G022",
+        "creditos_totais": 285.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 87,
+        "id_sig": "22",
+        "nome": "Engenharia de Controle e Automação (Bacharelado)",
+        "codigo": "G022",
+        "creditos_totais": 281.07,
+        "num_semestres": "10"
+    },
+    {
+        "id": 88,
+        "id_sig": "22",
+        "nome": "Engenharia de Controle e Automação (Bacharelado)",
+        "codigo": "G022",
+        "creditos_totais": 295.73,
+        "num_semestres": "10"
+    },
+    {
+        "id": 89,
+        "id_sig": "23",
+        "nome": "Nutrição (Bacharelado)",
+        "codigo": "G023",
+        "creditos_totais": 265.2,
+        "num_semestres": "9"
+    },
+    {
+        "id": 90,
+        "id_sig": "23",
+        "nome": "Nutrição (Bacharelado)",
+        "codigo": "G023",
+        "creditos_totais": 249.4,
+        "num_semestres": "9"
+    },
+    {
+        "id": 91,
+        "id_sig": "23",
+        "nome": "Nutrição (Bacharelado)",
+        "codigo": "G023",
+        "creditos_totais": 228.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 92,
+        "id_sig": "29",
+        "nome": "Administração Pública (Bacharelado)",
+        "codigo": "GD002",
+        "creditos_totais": 192.67,
+        "num_semestres": "8"
+    },
+    {
+        "id": 93,
+        "id_sig": "29",
+        "nome": "Administração Pública (Bacharelado)",
+        "codigo": "GD002",
+        "creditos_totais": 206.67,
+        "num_semestres": "8"
+    },
+    {
+        "id": 94,
+        "id_sig": "33",
+        "nome": "Filosofia (Licenciatura Plena)",
+        "codigo": "G024",
+        "creditos_totais": 222.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 95,
+        "id_sig": "33",
+        "nome": "Filosofia (Licenciatura Plena)",
+        "codigo": "G024",
+        "creditos_totais": 221.0,
+        "num_semestres": "8"
+    },
+    {
+        "id": 96,
+        "id_sig": "33",
+        "nome": "Filosofia (Licenciatura Plena)",
+        "codigo": "G024",
+        "creditos_totais": 232.6,
+        "num_semestres": "8"
+    },
+    {
+        "id": 97,
+        "id_sig": "33",
+        "nome": "Filosofia (Licenciatura Plena)",
+        "codigo": "G024",
+        "creditos_totais": 239.27,
+        "num_semestres": "8"
+    },
+    {
+        "id": 98,
+        "id_sig": "34",
+        "nome": "Letras (Licenciatura Plena)",
+        "codigo": "G025",
+        "creditos_totais": 248.2,
+        "num_semestres": "8"
+    },
+    {
+        "id": 99,
+        "id_sig": "34",
+        "nome": "Letras (Licenciatura Plena)",
+        "codigo": "G025",
+        "creditos_totais": 255.0,
+        "num_semestres": "8"
+    },
+    {
+        "id": 100,
+        "id_sig": "34",
+        "nome": "Letras (Licenciatura Plena)",
+        "codigo": "G025",
+        "creditos_totais": 297.13,
+        "num_semestres": "10"
+    },
+    {
+        "id": 101,
+        "id_sig": "35",
+        "nome": "Administração Pública (Bacharelado)",
+        "codigo": "G026",
+        "creditos_totais": 203.2,
+        "num_semestres": "9"
+    },
+    {
+        "id": 102,
+        "id_sig": "35",
+        "nome": "Administração Pública (Bacharelado)",
+        "codigo": "G026",
+        "creditos_totais": 206.27,
+        "num_semestres": "9"
+    },
+    {
+        "id": 103,
+        "id_sig": "35",
+        "nome": "Administração Pública (Bacharelado)",
+        "codigo": "G026",
+        "creditos_totais": 206.27,
+        "num_semestres": "9"
+    },
+    {
+        "id": 104,
+        "id_sig": "35",
+        "nome": "Administração Pública (Bacharelado)",
+        "codigo": "G026",
+        "creditos_totais": 225.53,
+        "num_semestres": "9"
+    },
+    {
+        "id": 105,
+        "id_sig": "35",
+        "nome": "Administração Pública (Bacharelado)",
+        "codigo": "G026",
+        "creditos_totais": 225.27,
+        "num_semestres": "9"
+    },
+    {
+        "id": 106,
+        "id_sig": "38",
+        "nome": "Letras/Português (Licenciatura Plena)",
+        "codigo": "GD004",
+        "creditos_totais": 190.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 107,
+        "id_sig": "38",
+        "nome": "Letras/Português (Licenciatura Plena)",
+        "codigo": "GD004",
+        "creditos_totais": 212.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 108,
+        "id_sig": "38",
+        "nome": "Letras/Português (Licenciatura Plena)",
+        "codigo": "GD004",
+        "creditos_totais": 215.6,
+        "num_semestres": "8"
+    },
+    {
+        "id": 109,
+        "id_sig": "40",
+        "nome": "Direito (Bacharelado)",
+        "codigo": "G027",
+        "creditos_totais": 265.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 110,
+        "id_sig": "40",
+        "nome": "Direito (Bacharelado)",
+        "codigo": "G027",
+        "creditos_totais": 263.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 111,
+        "id_sig": "40",
+        "nome": "Direito (Bacharelado)",
+        "codigo": "G027",
+        "creditos_totais": 266.13,
+        "num_semestres": "10"
+    },
+    {
+        "id": 112,
+        "id_sig": "40",
+        "nome": "Direito (Bacharelado)",
+        "codigo": "G027",
+        "creditos_totais": 263.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 113,
+        "id_sig": "40",
+        "nome": "Direito (Bacharelado)",
+        "codigo": "G027",
+        "creditos_totais": 280.33,
+        "num_semestres": "10"
+    },
+    {
+        "id": 114,
+        "id_sig": "43",
+        "nome": "Pedagogia (Licenciatura Plena)",
+        "codigo": "GD006",
+        "creditos_totais": 246.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 115,
+        "id_sig": "43",
+        "nome": "Pedagogia (Licenciatura Plena)",
+        "codigo": "GD006",
+        "creditos_totais": 249.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 116,
+        "id_sig": "43",
+        "nome": "Pedagogia (Licenciatura Plena)",
+        "codigo": "GD006",
+        "creditos_totais": 244.4,
+        "num_semestres": "9"
+    },
+    {
+        "id": 117,
+        "id_sig": "45",
+        "nome": "Educação Física (Licenciatura Plena)",
+        "codigo": "G028",
+        "creditos_totais": 227.8,
+        "num_semestres": "8"
+    },
+    {
+        "id": 118,
+        "id_sig": "45",
+        "nome": "Educação Física (Licenciatura Plena)",
+        "codigo": "G028",
+        "creditos_totais": 236.87,
+        "num_semestres": "8"
+    },
+    {
+        "id": 119,
+        "id_sig": "45",
+        "nome": "Educação Física (Licenciatura Plena)",
+        "codigo": "G028",
+        "creditos_totais": 227.47,
+        "num_semestres": "8"
+    },
+    {
+        "id": 120,
+        "id_sig": "47",
+        "nome": "Educação Física (Bacharelado)",
+        "codigo": "G029",
+        "creditos_totais": 226.27,
+        "num_semestres": "8"
+    },
+    {
+        "id": 121,
+        "id_sig": "47",
+        "nome": "Educação Física (Bacharelado)",
+        "codigo": "G029",
+        "creditos_totais": 235.73,
+        "num_semestres": "8"
+    },
+    {
+        "id": 122,
+        "id_sig": "47",
+        "nome": "Educação Física (Bacharelado)",
+        "codigo": "G029",
+        "creditos_totais": 231.67,
+        "num_semestres": "8"
+    },
+    {
+        "id": 123,
+        "id_sig": "51",
+        "nome": "Engenharia Civil (Bacharelado)",
+        "codigo": "G031",
+        "creditos_totais": 307.13,
+        "num_semestres": "10"
+    },
+    {
+        "id": 124,
+        "id_sig": "51",
+        "nome": "Engenharia Civil (Bacharelado)",
+        "codigo": "G031",
+        "creditos_totais": 307.13,
+        "num_semestres": "10"
+    },
+    {
+        "id": 125,
+        "id_sig": "53",
+        "nome": "Engenharia Mecânica (Bacharelado)",
+        "codigo": "G032",
+        "creditos_totais": 283.33,
+        "num_semestres": "10"
+    },
+    {
+        "id": 126,
+        "id_sig": "53",
+        "nome": "Engenharia Mecânica (Bacharelado)",
+        "codigo": "G032",
+        "creditos_totais": 289.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 127,
+        "id_sig": "55",
+        "nome": "Engenharia Química (Bacharelado)",
+        "codigo": "G033",
+        "creditos_totais": 291.27,
+        "num_semestres": "10"
+    },
+    {
+        "id": 128,
+        "id_sig": "55",
+        "nome": "Engenharia Química (Bacharelado)",
+        "codigo": "G033",
+        "creditos_totais": 291.27,
+        "num_semestres": "10"
+    },
+    {
+        "id": 129,
+        "id_sig": "56",
+        "nome": "Engenharia de Materiais (Bacharelado)",
+        "codigo": "G034",
+        "creditos_totais": 285.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 130,
+        "id_sig": "56",
+        "nome": "Engenharia de Materiais (Bacharelado)",
+        "codigo": "G034",
+        "creditos_totais": 285.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 131,
+        "id_sig": "57",
+        "nome": "Medicina (Bacharelado)",
+        "codigo": "G035",
+        "creditos_totais": 514.47,
+        "num_semestres": "12"
+    },
+    {
+        "id": 132,
+        "id_sig": "57",
+        "nome": "Medicina (Bacharelado)",
+        "codigo": "G035",
+        "creditos_totais": 514.47,
+        "num_semestres": "12"
+    },
+    {
+        "id": 133,
+        "id_sig": "57",
+        "nome": "Medicina (Bacharelado)",
+        "codigo": "G035",
+        "creditos_totais": 511.07,
+        "num_semestres": "12"
+    },
+    {
+        "id": 134,
+        "id_sig": "57",
+        "nome": "Medicina (Bacharelado)",
+        "codigo": "G035",
+        "creditos_totais": 500.07,
+        "num_semestres": "12"
+    },
+    {
+        "id": 135,
+        "id_sig": "59",
+        "nome": "Pedagogia (Licenciatura Plena)",
+        "codigo": "G036",
+        "creditos_totais": 253.87,
+        "num_semestres": "9"
+    },
+    {
+        "id": 136,
+        "id_sig": "59",
+        "nome": "Pedagogia (Licenciatura Plena)",
+        "codigo": "G036",
+        "creditos_totais": 251.07,
+        "num_semestres": "9"
+    },
+    {
+        "id": 137,
+        "id_sig": "59",
+        "nome": "Pedagogia (Licenciatura Plena)",
+        "codigo": "G036",
+        "creditos_totais": 250.0,
+        "num_semestres": "9"
+    },
+    {
+        "id": 138,
+        "id_sig": "59",
+        "nome": "Pedagogia (Licenciatura Plena)",
+        "codigo": "G036",
+        "creditos_totais": 229.13,
+        "num_semestres": "9"
+    },
+    {
+        "id": 139,
+        "id_sig": "63",
+        "nome": "Engenharia Física (Bacharelado)",
+        "codigo": "G037",
+        "creditos_totais": 282.2,
+        "num_semestres": "10"
+    },
+    {
+        "id": 140,
+        "id_sig": "66",
+        "nome": "Curso Componentes de Temas Transversais (CTT) (Graduação)",
+        "codigo": "G038",
+        "creditos_totais": 34.0,
+        "num_semestres": "2"
+    },
+    {
+        "id": 141,
+        "id_sig": "80",
+        "nome": "Educação Física (Licenciatura Plena)",
+        "codigo": "G044",
+        "creditos_totais": 227.47,
+        "num_semestres": "8"
+    },
+    {
+        "id": 142,
+        "id_sig": "81",
+        "nome": "Educação Física (Bacharelado)",
+        "codigo": "G045",
+        "creditos_totais": 231.67,
+        "num_semestres": "8"
+    },
+    {
+        "id": 143,
+        "id_sig": "82",
+        "nome": "Bacharelado Interdisciplinar em Inovação, Ciência e Tecnologia (BICT) (Bacharelado)",
+        "codigo": "G046",
+        "creditos_totais": 188.33,
+        "num_semestres": "6"
+    },
+    {
+        "id": 144,
+        "id_sig": "82",
+        "nome": "Bacharelado Interdisciplinar em Inovação, Ciência e Tecnologia (BICT) (Bacharelado)",
+        "codigo": "G046",
+        "creditos_totais": 188.33,
+        "num_semestres": "6"
+    },
+    {
+        "id": 145,
+        "id_sig": "83",
+        "nome": "Engenharia Agrícola (Bacharelado)",
+        "codigo": "G047",
+        "creditos_totais": 295.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 146,
+        "id_sig": "84",
+        "nome": "Engenharia Física (Bacharelado)",
+        "codigo": "G048",
+        "creditos_totais": 267.33,
+        "num_semestres": "10"
+    },
+    {
+        "id": 147,
+        "id_sig": "85",
+        "nome": "Engenharia Civil (Bacharelado)",
+        "codigo": "G050",
+        "creditos_totais": 289.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 148,
+        "id_sig": "86",
+        "nome": "Engenharia Mecânica (Bacharelado)",
+        "codigo": "G051",
+        "creditos_totais": 279.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 149,
+        "id_sig": "87",
+        "nome": "Engenharia Física (Bacharelado)",
+        "codigo": "G049",
+        "creditos_totais": 266.4,
+        "num_semestres": "10"
+    },
+    {
+        "id": 150,
+        "id_sig": "88",
+        "nome": "Engenharia Química (Bacharelado)",
+        "codigo": "G052",
+        "creditos_totais": 277.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 151,
+        "id_sig": "89",
+        "nome": "Engenharia de Materiais (Bacharelado)",
+        "codigo": "G053",
+        "creditos_totais": 271.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 152,
+        "id_sig": "90",
+        "nome": "Engenharia de Materiais (Bacharelado)",
+        "codigo": "G054",
+        "creditos_totais": 270.93,
+        "num_semestres": "10"
+    },
+    {
+        "id": 153,
+        "id_sig": "93",
+        "nome": "Letras Português e suas Literaturas (Licenciatura Plena)",
+        "codigo": "G056",
+        "creditos_totais": 249.0,
+        "num_semestres": "8"
+    },
+    {
+        "id": 154,
+        "id_sig": "94",
+        "nome": "Letras Português, Inglês e suas Literaturas (Licenciatura Plena)",
+        "codigo": "G057",
+        "creditos_totais": 310.4,
+        "num_semestres": "10"
+    },
+    {
+        "id": 155,
+        "id_sig": "95",
+        "nome": "Estatística (Bacharelado)",
+        "codigo": "G058",
+        "creditos_totais": 204.2,
+        "num_semestres": "8"
+    },
+    {
+        "id": 156,
+        "id_sig": "95",
+        "nome": "Estatística (Bacharelado)",
+        "codigo": "G058",
+        "creditos_totais": 220.73,
+        "num_semestres": "8"
+    },
+    {
+        "id": 157,
+        "id_sig": "96",
+        "nome": "Engenharia Civil (Bacharelado)",
+        "codigo": "G059",
+        "creditos_totais": 288.07,
+        "num_semestres": "10"
+    },
+    {
+        "id": 158,
+        "id_sig": "97",
+        "nome": "Engenharia Mecânica (Bacharelado)",
+        "codigo": "G060",
+        "creditos_totais": 278.07,
+        "num_semestres": "10"
+    },
+    {
+        "id": 159,
+        "id_sig": "98",
+        "nome": "Engenharia Química (Bacharelado)",
+        "codigo": "G061",
+        "creditos_totais": 276.67,
+        "num_semestres": "10"
+    },
+    {
+        "id": 160,
+        "id_sig": "99",
+        "nome": "Gestão do Agronegócio (Bacharelado)",
+        "codigo": "G062",
+        "creditos_totais": 228.47,
+        "num_semestres": "6"
+    },
+    {
+        "id": 161,
+        "id_sig": "100",
+        "nome": "Jogos Digitais (Tecnológico)",
+        "codigo": "G063",
+        "creditos_totais": 163.2,
+        "num_semestres": "5"
+    },
+    {
+        "id": 162,
+        "id_sig": "101",
+        "nome": "Segurança Cibernética (Tecnológico)",
+        "codigo": "G064",
+        "creditos_totais": 163.2,
+        "num_semestres": "5"
+    },
+    {
+        "id": 163,
+        "id_sig": "102",
+        "nome": "Engenharia Financeira e Inovação Digital (Tecnológico)",
+        "codigo": "G065",
+        "creditos_totais": 186.0,
+        "num_semestres": "6"
+    },
+    {
+        "id": 164,
+        "id_sig": "103",
+        "nome": "Comunicação Integrada e Mídias Digitais (Tecnológico)",
+        "codigo": "G066",
+        "creditos_totais": 125.6,
+        "num_semestres": "6"
+    },
+    {
+        "id": 165,
+        "id_sig": "104",
+        "nome": "Enfermagem (Bacharelado)",
+        "codigo": "G067",
+        "creditos_totais": 264.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 166,
+        "id_sig": "105",
+        "nome": "Ciências Sociais (Bacharelado)",
+        "codigo": "G068",
+        "creditos_totais": 198.47,
+        "num_semestres": "8"
+    },
+    {
+        "id": 167,
+        "id_sig": "106",
+        "nome": "Automação Industrial (Tecnológico)",
+        "codigo": "G069",
+        "creditos_totais": 197.13,
+        "num_semestres": "6"
+    },
+    {
+        "id": 168,
+        "id_sig": "107",
+        "nome": "Sistemas para Internet (Tecnológico)",
+        "codigo": "G070",
+        "creditos_totais": 172.33,
+        "num_semestres": "5"
+    },
+    {
+        "id": 169,
+        "id_sig": "108",
+        "nome": "Viticultura e Enologia (Tecnológico)",
+        "codigo": "G071",
+        "creditos_totais": 172.33,
+        "num_semestres": "6"
+    },
+    {
+        "id": 170,
+        "id_sig": "109",
+        "nome": "Inteligência Artificial (Tecnológico)",
+        "codigo": "G073",
+        "creditos_totais": 155.93,
+        "num_semestres": "5"
+    },
+    {
+        "id": 171,
+        "id_sig": "110",
+        "nome": "Terapia Ocupacional (Bacharelado)",
+        "codigo": "G074",
+        "creditos_totais": 227.33,
+        "num_semestres": "9"
+    },
+    {
+        "id": 172,
+        "id_sig": "111",
+        "nome": "Fonoaudiologia (Bacharelado)",
+        "codigo": "G072",
+        "creditos_totais": 238.93,
+        "num_semestres": "10"
     }
 ]

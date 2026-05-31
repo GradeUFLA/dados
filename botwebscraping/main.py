@@ -7,7 +7,6 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from bs4 import BeautifulSoup
-
 from utils.helpers import extrair_valor_por_label, extrair_creditos_totais, converter_horas_para_creditos
 from scraper.cursos import obter_lista_cursos
 from scraper.matrizes import selecionar_curso_e_listar_matrizes
@@ -28,6 +27,7 @@ disciplinas_unicas = {}
 dados_relacoes = []
 dados_pre_requisitos = []
 
+id_curso_contador = 1
 id_matriz_curricular_contador = 1
 id_disciplina_contador = 1
 id_relacao_contador = 1
@@ -40,10 +40,9 @@ try:
     total_cursos = len(cursos)
     print(f"Iniciando extração de {total_cursos} cursos \n")
 
-    for i, curso in enumerate(cursos[:5], start=1): #limitado em 5 para teste, so apagar para pegar todos os cursos
-        #controle de erros por curso, se um falhar, o bot pula para o prox
+    for i, curso in enumerate(cursos, start=1): #limitado em 5 para teste
         try:
-            print(f"[{i}/{total_cursos}] Processando: {curso['nome']} (ID: {curso['id']})...")
+            print(f"[{i}/{total_cursos}] Processando: {curso['nome']} (ID SIG: {curso['id']})...")
             
             navegador.get(url_inicial)
             matrizes = selecionar_curso_e_listar_matrizes(navegador, wait, curso["id"])
@@ -61,19 +60,19 @@ try:
                 
                 time.sleep(random.uniform(0.5, 1.5))
 
-                #id matriz
+                curso_id_atual = id_curso_contador
+                id_curso_contador += 1
                 matriz_id = id_matriz_curricular_contador
 
                 #geracao da disciplina_matriz
                 lista_discip = extrair_disciplinas_da_matriz(navegador.page_source)
 
-                # 1ª passada: cria/atualiza disciplinas e relações disciplina_matriz desta matriz
-                relacao_por_codigo = {}  # codigo_disciplina -> id da linha disciplina_matriz
-                buffer_requisitos = []   # guarda requisitos brutos p/ resolver na 2ª passada
+                #1ª passada: cria/atualiza disciplinas e relações disciplina_matriz desta matriz
+                relacao_por_codigo = {}  
+                buffer_requisitos = []   
 
                 for d in lista_discip:
                     if d["codigo"] not in disciplinas_unicas:
-                        # salva sem o campo "requisitos" e sem "semestre" (são por matriz)
                         disciplinas_unicas[d["codigo"]] = {
                             "id": id_disciplina_contador,
                             "codigo": d["codigo"],
@@ -97,22 +96,19 @@ try:
                     buffer_requisitos.append((id_relacao_contador, d["requisitos"]))
                     id_relacao_contador += 1
 
-                #dicionario para converter o tipo na inicial 
                 traducao_tipo = {
                     "forte": "F",
                     "minimo": "M",
                     "corequisito": "C"
-                    }
+                }
 
-                # 2ª passada: resolver os codigos de requisito para ids de disciplina_matriz
+                #2ª passada: resolve os codigos de requisito para ids de disciplina_matriz
                 for id_rel, reqs in buffer_requisitos:
                     for tipo_req, codigos in reqs.items():
                         for cod_req in codigos:
                             id_rel_req = relacao_por_codigo.get(cod_req)
                             if id_rel_req is None:
                                 continue
-                            #recupera as iniciais
-                            #se por acaso vier algo diferente, usa a própria string como fallback
                             tipo_abreviado = traducao_tipo.get(tipo_req, tipo_req)
                                     
                             dados_pre_requisitos.append({
@@ -120,7 +116,7 @@ try:
                                 "matriz_disciplina_id": id_rel,
                                 "requisito_matriz_disciplina_id": id_rel_req,
                                 "tipo": tipo_abreviado,
-                                })
+                            })
                             id_pre_requisito_contador += 1
 
                 #extracao matriz/curso
@@ -137,19 +133,19 @@ try:
                     creditos = converter_horas_para_creditos(extrair_creditos_totais(f2))
 
                     dados_cursos.append({
-                        "id": curso["id"],
+                        "id": curso_id_atual,
+                        "id_sig": curso["id"], 
                         "nome": curso["nome"],
                         "codigo": codigo_curso_real,
                         "creditos_totais": creditos,
                         "num_semestres": num_semestres,
                     })
 
-                #adiciona a matriz mesmo que o bloco acima falhe, garantindo consistência
                 dados_matrizes.append({
                     "id": matriz_id,
                     "codigo": matriz["codigo_matriz"],
                     "ano": matriz["codigo_matriz"][:4] if matriz["codigo_matriz"] else None,
-                    "curso_id": curso["id"]
+                    "curso_id": curso_id_atual
                 })
                 
                 id_matriz_curricular_contador += 1
@@ -183,16 +179,12 @@ try:
     with open(os.path.join(pasta_data, "pre_requisito.json"), "w", encoding="utf-8") as f:
         json.dump(dados_pre_requisitos, f, ensure_ascii=False, indent=4)
 
-    with open(os.path.join(pasta_data, "pre_requisito.json"), "w", encoding="utf-8") as f:
-        json.dump(dados_pre_requisitos, f, ensure_ascii=False, indent=4)
-
     print(f"Deu certo! Arquivos salvos.")
     
-    #calculo de tempo de execução do bot
+    #calculo de tempo de execução
     tempo_fim = time.time()
     tempo_total_segundos = tempo_fim - tempo_inicio
     
-    #converte segundos totais para min e seg
     minutos = int(tempo_total_segundos // 60)
     segundos = int(tempo_total_segundos % 60)
     
