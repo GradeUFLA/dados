@@ -82,5 +82,9 @@ pip install "selenium>=4.15.0" "beautifulsoup4>=4.12.0"
 4. **Execute o comando no terminal**:
 
 ```bash
+# Para extrair disciplina, curso e matriz (demora cerca de 5min atualmente)
 python main.py
+
+# Para extrair turma e horario (demora cerca de 2hrs atualmente)
+python main_horario.py
 ```
