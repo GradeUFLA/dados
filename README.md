@@ -21,6 +21,7 @@ botwebscraping/
 ├── main.py                   # Ponto de entrada principal para curso, disciplina e matriz
 ├── main_horario.py           # Ponto de entrada principal para horario e turma
 ├── importar_pg.py            # Script para popular o banco de dados postgres
+├── poc.py                    # Script para extrair dados de uma matriz curricular do SIG e inserir no banco PostgreSQL, validando o modelo de dados (PoC)
 ├── scraper/                  # Módulos de scraping
 │   ├── disciplinas.py        # Extração de disciplinas e seus relacionamentos com matrizes e pré-requisitos
 │   ├── cursos.py             # Extração de cursos
