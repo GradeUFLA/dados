@@ -200,7 +200,7 @@ try:
                     "id": turma_id_atual,
                     "professor": nome_professor,
                     "periodo_letivo": periodo["texto"],
-                    "nome_turma": nome_turma,
+                    "codigo_turma": nome_turma,
                     "disciplina_matriz_id": dm["id"],
                 })
 
@@ -214,7 +214,7 @@ try:
                 cache_turmas_por_disciplina[codigo_disciplina].append({
                     "professor": nome_professor,
                     "periodo_letivo": periodo["texto"],
-                    "nome_turma": nome_turma,
+                    "codigo_turma": nome_turma,
                     "horarios": horarios_turma  #guarda os objetos brutos de horário para clonagem posterior
                 })
 
