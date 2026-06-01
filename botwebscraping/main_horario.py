@@ -7,14 +7,24 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import Select
+from selenium.webdriver.chrome.options import Options
 from bs4 import BeautifulSoup
-
 from scraper.turmas import extrair_nome_turma, extrair_nome_professor, normalizar_url
 from scraper.horarios import extrair_horarios
 
+#args para rodar headless e economizar tempo
+chrome_options = Options()
+chrome_options.add_argument("--headless=new")
+chrome_options.add_argument("--no-sandbox")
+chrome_options.add_argument("--disable-dev-shm-usage")
+chrome_options.add_argument("--disable-gpu") #opcional, mas bom para evitar bugs antigos
+prefs = {"profile.managed_default_content_settings.images": 2} #desativa completamente o carregamento de imagens para economizar banda e tempo
+chrome_options.add_experimental_option("prefs", prefs)
+chrome_options.add_argument("--disable-extensions") #desativa recursos pesados do chrome que nao usaremos no Scraping
+chrome_options.add_argument("--blink-settings=imagesEnabled=false")
 
 def iniciar_driver():
-    navegador = webdriver.Chrome()
+    navegador = webdriver.Chrome(options=chrome_options)
     navegador.maximize_window()
     return navegador, WebDriverWait(navegador, 15)
 
@@ -44,7 +54,7 @@ disciplinas_consultadas = set()
 cache_turmas_por_disciplina = {}
 
 try:
-    for idx_dm, dm in enumerate(lista_disciplina_matriz, start=1):
+    for idx_dm, dm in enumerate(lista_disciplina_matriz[:5], start=1):
         id_busca_disciplina = dm["disciplina_id"]
         codigo_disciplina = mapa_id_para_codigo.get(id_busca_disciplina)
 
@@ -52,12 +62,12 @@ try:
             print(f"Aviso: Código não encontrado para disciplina_id {id_busca_disciplina}")
             continue
 
-        print("\n--------------------------------------------------")
+        print("\n==================================================")
         print(f"Processando Relação Disciplina-Matriz [{idx_dm}")
         print(f"Código Disciplina: {codigo_disciplina} | ID Relação: {dm['id']}")
-        print("--------------------------------------------------")
+        print("==================================================")
 
-        #se ja foi buscada, reaproveita o cache corriginfo a fk
+        #se ja foi buscada, reaproveita o cache corrigindo a fk
         if codigo_disciplina in disciplinas_consultadas:
             print(f"   -> [Cache] {codigo_disciplina} já foi consultada no SIG. Replicando dados para esta matriz...")
             
@@ -73,7 +83,7 @@ try:
                     "disciplina_matriz_id": dm["id"],
                 })
                 
-                #eecreia os registros de horário apontando para a nova turma gerada
+                #recreia os registros de horário apontando para a nova turma gerada
                 for h in oferta_cache["horarios"]:
                     dados_horarios.append({
                         "id": id_horario_contador,

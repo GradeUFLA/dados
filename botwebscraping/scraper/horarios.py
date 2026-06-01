@@ -1,8 +1,8 @@
 from datetime import datetime, timedelta
 
 DIAS_MAP = {
-    "dom": "Domingo", "seg": "Segunda", "ter": "Terça", "qua": "Quarta",
-    "qui": "Quinta", "sex": "Sexta", "sáb": "Sábado", "sab": "Sábado",
+    "dom": "Domingo", "seg": "Segunda", "ter": "Terca", "qua": "Quarta",
+    "qui": "Quinta", "sex": "Sexta", "sáb": "Sabado", "sab": "Sabado",
 }
 
 

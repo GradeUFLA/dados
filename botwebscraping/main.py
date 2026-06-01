@@ -6,14 +6,26 @@ from selenium import webdriver
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
+from selenium.webdriver.chrome.options import Options
 from bs4 import BeautifulSoup
 from utils.helpers import extrair_valor_por_label, extrair_creditos_totais, converter_horas_para_creditos
 from scraper.cursos import obter_lista_cursos
 from scraper.matrizes import selecionar_curso_e_listar_matrizes
 from scraper.disciplinas import extrair_disciplinas_da_matriz
 
+#args para rodar headless
+chrome_options = Options()
+chrome_options.add_argument("--headless=new")
+chrome_options.add_argument("--no-sandbox")
+chrome_options.add_argument("--disable-dev-shm-usage")
+chrome_options.add_argument("--disable-gpu") #opcional, mas bom para evitar bugs antigos
+prefs = {"profile.managed_default_content_settings.images": 2} #desativa completamente o carregamento de imagens para economizar banda e tempo
+chrome_options.add_experimental_option("prefs", prefs)
+chrome_options.add_argument("--disable-extensions") #desativa recursos pesados do chrome que nao usaremos no Scraping
+chrome_options.add_argument("--blink-settings=imagesEnabled=false")
+
 def iniciar_driver():
-    navegador = webdriver.Chrome()
+    navegador = webdriver.Chrome(options=chrome_options)
     navegador.maximize_window()
     return navegador, WebDriverWait(navegador, 15)
 
@@ -38,11 +50,11 @@ try:
     navegador.get(url_inicial)
     cursos = obter_lista_cursos(navegador, wait)
     total_cursos = len(cursos)
-    print(f"Iniciando extração de {total_cursos} cursos \n")
+    print(f"Iniciando extração de cursos \n")
 
-    for i, curso in enumerate(cursos, start=1): #limitado em 5 para teste
+    for i, curso in enumerate(cursos[:5], start=1): #limitado em 5 para teste
         try:
-            print(f"[{i}/{total_cursos}] Processando: {curso['nome']} (ID SIG: {curso['id']})...")
+            print(f"Processando: {curso['nome']} (ID SIG: {curso['id']})...")
             
             navegador.get(url_inicial)
             matrizes = selecionar_curso_e_listar_matrizes(navegador, wait, curso["id"])
@@ -115,7 +127,7 @@ try:
                                 "id": id_pre_requisito_contador,
                                 "matriz_disciplina_id": id_rel,
                                 "requisito_matriz_disciplina_id": id_rel_req,
-                                "tipo": tipo_abreviado,
+                                "tipo_requisito": tipo_abreviado,
                             })
                             id_pre_requisito_contador += 1
 
