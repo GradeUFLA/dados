@@ -10,9 +10,9 @@ def popular_postgres():
     #configure aqui os dados do seu servidor do pgAdmin4
     conexao = psycopg2.connect(
         host="localhost",
-        database="seudatabase",
+        database="gradeufla",
         user="postgres",
-        password="suasenha",
+        password="gradeufla2026",
         port="5432",
         options="-c search_path=gradeufla"
     )

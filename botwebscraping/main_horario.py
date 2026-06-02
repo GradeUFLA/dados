@@ -2,266 +2,260 @@ import os
 import json
 import time
 import random
-from selenium import webdriver
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.common.by import By
-from selenium.webdriver.support import expected_conditions as EC
-from selenium.webdriver.support.ui import Select
-from selenium.webdriver.chrome.options import Options
+import threading
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor, as_completed
+import requests
 from bs4 import BeautifulSoup
 from scraper.turmas import extrair_nome_turma, extrair_nome_professor, normalizar_url
 from scraper.horarios import extrair_horarios
 
-#args para rodar headless e economizar tempo
-chrome_options = Options()
-chrome_options.add_argument("--headless=new")
-chrome_options.add_argument("--no-sandbox")
-chrome_options.add_argument("--disable-dev-shm-usage")
-chrome_options.add_argument("--disable-gpu") #opcional, mas bom para evitar bugs antigos
-prefs = {"profile.managed_default_content_settings.images": 2} #desativa completamente o carregamento de imagens para economizar banda e tempo
-chrome_options.add_experimental_option("prefs", prefs)
-chrome_options.add_argument("--disable-extensions") #desativa recursos pesados do chrome que nao usaremos no Scraping
-chrome_options.add_argument("--blink-settings=imagesEnabled=false")
 
-def iniciar_driver():
-    navegador = webdriver.Chrome(options=chrome_options)
-    navegador.maximize_window()
-    return navegador, WebDriverWait(navegador, 15)
+URL_HORARIOS = "https://sig.ufla.br/modulos/publico/horario_disciplina/horario_disciplina.php"
+PASTA_DATA = "data"
+MAX_WORKERS = 4         
+PAUSA_REQ = 0.6          #pausa base entre requisições
+CHECKPOINT_CADA = 100    #salva progresso a cada N códigos processados
+TIMEOUT_HTTP = 30
+MAX_RETRIES = 5
+BACKOFF_INICIAL = 1.5  
+BACKOFF_FATOR = 2.0
+
+CHECKPOINT_PATH = os.path.join(PASTA_DATA, "_checkpoint_ofertas.json")
+
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+    )
+}
 
 
-tempo_inicio = time.time()
+def pausa():
+    time.sleep(PAUSA_REQ + random.uniform(0, 0.5))
 
-#carrega os dados dos arquivos json anteriores
-with open("data/disciplinas.json", "r", encoding="utf-8") as f:
+
+def requisicao_com_retry(sessao, metodo, url, **kwargs):
+    kwargs.setdefault("timeout", TIMEOUT_HTTP)
+    delay = BACKOFF_INICIAL
+    for tentativa in range(1, MAX_RETRIES + 1):
+        try:
+            resp = sessao.request(metodo, url, **kwargs)
+            resp.raise_for_status()
+            return resp
+        except requests.exceptions.RequestException as e:
+            if tentativa == MAX_RETRIES:
+                print(f"   FALHA definitiva ({metodo} {url}): {e}")
+                return None
+            espera = delay + random.uniform(0, 1.0)
+            time.sleep(espera)
+            delay *= BACKOFF_FATOR
+    return None
+
+
+#carregar dados e pre agrupar
+with open(os.path.join(PASTA_DATA, "disciplinas.json"), "r", encoding="utf-8") as f:
     lista_disciplinas = json.load(f)
 
-with open("data/disciplina_matriz.json", "r", encoding="utf-8") as f:
+with open(os.path.join(PASTA_DATA, "disciplina_matriz.json"), "r", encoding="utf-8") as f:
     lista_disciplina_matriz = json.load(f)
 
-#mapa para descobrir o codigo da disciplina a partir do disciplina_id
 mapa_id_para_codigo = {d["id"]: d["codigo"] for d in lista_disciplinas}
 
-navegador, wait = iniciar_driver()
-url_horarios = "https://sig.ufla.br/modulos/publico/horario_disciplina/horario_disciplina.php"
+#código -> lista de disciplina_matriz que apontam para ele
+codigo_para_dms = defaultdict(list)
+for dm in lista_disciplina_matriz:
+    codigo = mapa_id_para_codigo.get(dm["disciplina_id"])
+    if codigo:
+        codigo_para_dms[codigo].append(dm)
 
-dados_turmas = []
-dados_horarios = []
-id_turma_contador = 1
-id_horario_contador = 1
+codigos_unicos = sorted(codigo_para_dms.keys())
+print(f"Disciplinas-matriz: {len(lista_disciplina_matriz)} | Códigos únicos a consultar: {len(codigos_unicos)}")
 
-#cache para evita buscas repetidas no sig
-disciplinas_consultadas = set()
-cache_turmas_por_disciplina = {}
 
-try:
-    for idx_dm, dm in enumerate(lista_disciplina_matriz[:5], start=1):
-        id_busca_disciplina = dm["disciplina_id"]
-        codigo_disciplina = mapa_id_para_codigo.get(id_busca_disciplina)
+#descobrir periodos letivos
+def carregar_periodos(sessao):
+    resp = requisicao_com_retry(sessao, "GET", URL_HORARIOS)
+    if resp is None:
+        return []
+    soup = BeautifulSoup(resp.text, "html.parser")
+    select = soup.find(id="cod_periodo_letivo")
+    periodos = []
+    if select:
+        for opt in select.find_all("option"):
+            value = (opt.get("value") or "").strip()
+            texto = opt.get_text(strip=True)
+            if value and texto:
+                periodos.append({"value": value, "texto": texto})
+    return periodos
 
-        if not codigo_disciplina:
-            print(f"Aviso: Código não encontrado para disciplina_id {id_busca_disciplina}")
+
+#processar 1 codigo
+def processar_codigo(codigo, periodos):
+    """Retorna lista de ofertas SEM ids (ids são atribuídos no fim, item 3)."""
+    sessao = requests.Session()
+    sessao.headers.update(HEADERS)
+    ofertas = []
+
+    for periodo in periodos:
+        resp = requisicao_com_retry(
+            sessao, "POST", URL_HORARIOS,
+            data={
+                "codigo_disciplina": codigo,
+                "cod_periodo_letivo": periodo["value"],
+                "enviar": "Consultar",
+            },
+        )
+        pausa()
+        if resp is None:
+            print(f"   [{codigo}] período {periodo['texto']} pulado (sem resposta).")
             continue
 
-        print("\n==================================================")
-        print(f"Processando Relação Disciplina-Matriz [{idx_dm}")
-        print(f"Código Disciplina: {codigo_disciplina} | ID Relação: {dm['id']}")
-        print("==================================================")
+        soup_busca = BeautifulSoup(resp.text, "html.parser")
+        if "Nenhuma oferta de disciplina" in soup_busca.get_text(" ", strip=True):
+            continue
 
-        #se ja foi buscada, reaproveita o cache corrigindo a fk
-        if codigo_disciplina in disciplinas_consultadas:
-            print(f"   -> [Cache] {codigo_disciplina} já foi consultada no SIG. Replicando dados para esta matriz...")
-            
-            for oferta_cache in cache_turmas_por_disciplina[codigo_disciplina]:
-                turma_id_atual = id_turma_contador
-                
-                #slva a turma herdando tudo do cache, alterando apenas o id relacional da vez
-                dados_turmas.append({
-                    "id": turma_id_atual,
-                    "professor": oferta_cache["professor"],
-                    "periodo_letivo": oferta_cache["periodo_letivo"],
-                    "nome_turma": oferta_cache["nome_turma"],
-                    "disciplina_matriz_id": dm["id"],
-                })
-                
-                #recreia os registros de horário apontando para a nova turma gerada
-                for h in oferta_cache["horarios"]:
-                    dados_horarios.append({
-                        "id": id_horario_contador,
-                        "turma_id": turma_id_atual,
+        #coletar links de oferta
+        links = []
+        for link in soup_busca.select("a[href*='cod_oferta_disciplina'][href*='op=abrir']"):
+            href = link.get("href")
+            if not href or "ajuda" in (link.get("class") or []):
+                continue
+            titulo = link.get("title") or link.get_text(" ", strip=True)
+            if not titulo:
+                continue
+            links.append({
+                "url": normalizar_url(URL_HORARIOS, href),
+                "codigo_turma": extrair_nome_turma(link),
+            })
+
+        #visitar cada oferta (GET) e extrair professor + horários
+        for oferta in links:
+            r_det = requisicao_com_retry(sessao, "GET", oferta["url"])
+            pausa()
+            if r_det is None:
+                print(f"   [{codigo}] oferta {oferta['codigo_turma']} pulada (sem resposta).")
+                continue
+            try:
+                soup_det = BeautifulSoup(r_det.text, "html.parser")
+
+                nome_professor = extrair_nome_professor(soup_det)
+                #turma_id provisório = 0; ids reais são gerados depois
+                registros, _ = extrair_horarios(soup_det, 0, 1)
+                horarios = [
+                    {
                         "dia": h["dia"],
                         "hora_inicio": h["hora_inicio"],
                         "hora_fim": h["hora_fim"],
-                        "sala": h["sala"]
-                    })
-                    id_horario_contador += 1
-                    
-                id_turma_contador += 1
-            continue
+                        "sala": h["sala"],
+                    }
+                    for h in registros
+                ]
 
-        #se nao foi buscada, armazena na cache
-        disciplinas_consultadas.add(codigo_disciplina)
-        cache_turmas_por_disciplina[codigo_disciplina] = []
-
-        navegador.get(url_horarios)
-
-        select_elemento = wait.until(
-            EC.presence_of_element_located((By.ID, "cod_periodo_letivo"))
-        )
-        objeto_select = Select(select_elemento)
-
-        opcoes_periodo = []
-        for opcao in objeto_select.options:
-            value = opcao.get_attribute("value")
-            texto = opcao.text.strip()
-            if value and texto:
-                opcoes_periodo.append({"value": value, "texto": texto})
-
-        for i, periodo in enumerate(opcoes_periodo, start=1):
-            print(f" Período [{i}/{len(opcoes_periodo)}]: {periodo['texto']}...")
-
-            navegador.get(url_horarios)
-
-            input_codigo = wait.until(
-                EC.presence_of_element_located((By.ID, "codigo_disciplina"))
-            )
-            input_codigo.clear()
-            input_codigo.send_keys(codigo_disciplina)
-
-            select_elemento = wait.until(
-                EC.presence_of_element_located((By.ID, "cod_periodo_letivo"))
-            )
-            objeto_select = Select(select_elemento)
-            objeto_select.select_by_value(periodo["value"])
-
-            time.sleep(random.uniform(0.3, 0.7))
-
-            botao_consultar = wait.until(
-                EC.element_to_be_clickable((By.ID, "enviar"))
-            )
-            botao_consultar.click()
-
-            wait.until(EC.presence_of_element_located((By.TAG_NAME, "body")))
-            time.sleep(random.uniform(0.5, 1.0))
-
-            soup_busca = BeautifulSoup(navegador.page_source, "html.parser")
-            texto_pagina = soup_busca.get_text(" ", strip=True)
-
-            if "Nenhuma oferta de disciplina" in texto_pagina:
-                print("   -> Nenhuma turma encontrada.")
-                continue
-
-            links_ofertas = []
-            for link in soup_busca.select("a[href*='cod_oferta_disciplina'][href*='op=abrir']"):
-                href = link.get("href")
-                if not href:
-                    continue
-                classes = link.get("class") or []
-                if "ajuda" in classes:
-                    continue
-                titulo = link.get("title") or link.get_text(" ", strip=True)
-                if not titulo:
-                    continue
-                links_ofertas.append({
-                    "url": normalizar_url(url_horarios, href),
-                    "nome_turma": extrair_nome_turma(link),
-                })
-
-            if not links_ofertas:
-                print("   -> Nenhum link de oferta encontrado.")
-                continue
-
-            for oferta in links_ofertas:
-                url_oferta = oferta["url"]
-                nome_turma = oferta["nome_turma"]
-
-                navegador.get(url_oferta)
-
-                try:
-                    wait.until(
-                        lambda driver: (
-                            "Docente Principal:" in driver.page_source
-                            or "Turma:" in driver.page_source
-                            or "horario_oferta" in driver.page_source
-                            or "class=\"horario\"" in driver.page_source
-                        )
-                    )
-                except Exception:
-                    pass
-
-                time.sleep(random.uniform(0.5, 1.0))
-
-                soup_detalhes = BeautifulSoup(navegador.page_source, "html.parser")
-                nome_professor = extrair_nome_professor(soup_detalhes)
-
-                turma_id_atual = id_turma_contador
-
-                #salvando na lista final
-                dados_turmas.append({
-                    "id": turma_id_atual,
+                ofertas.append({
                     "professor": nome_professor,
                     "periodo_letivo": periodo["texto"],
-                    "codigo_turma": nome_turma,
-                    "disciplina_matriz_id": dm["id"],
+                    "codigo_turma": oferta["codigo_turma"],
+                    "horarios": horarios,
                 })
+            except Exception as e:
+                print(f"   [{codigo}] erro parse oferta {oferta['codigo_turma']}: {e}")
+                continue
 
-                #extrai os horarios reais
-                horarios_turma, id_horario_contador = extrair_horarios(
-                    soup_detalhes, turma_id_atual, id_horario_contador
-                )
-                dados_horarios.extend(horarios_turma)
+    return codigo, ofertas
 
-                #salva uma copia estruturada no cache interno associada a este codigo de disciplina
-                cache_turmas_por_disciplina[codigo_disciplina].append({
-                    "professor": nome_professor,
-                    "periodo_letivo": periodo["texto"],
-                    "codigo_turma": nome_turma,
-                    "horarios": horarios_turma  #guarda os objetos brutos de horário para clonagem posterior
-                })
 
-                print(
-                    f"   -> Turma {nome_turma} extraída do SIG. "
-                    f"Professor: {nome_professor} | "
-                    f"Horários: {len(horarios_turma)}"
-                )
+#resumo via checkpoint
+cache_por_codigo = {}
+if os.path.exists(CHECKPOINT_PATH):
+    with open(CHECKPOINT_PATH, "r", encoding="utf-8") as f:
+        cache_por_codigo = json.load(f)
+    print(f"Checkpoint encontrado: {len(cache_por_codigo)} códigos já processados.")
 
-                id_turma_contador += 1
+codigos_pendentes = [c for c in codigos_unicos if c not in cache_por_codigo]
+print(f"Pendentes nesta execução: {len(codigos_pendentes)}")
 
-except Exception as e:
-    print(f"Ocorreu um erro durante a extração: {e}")
+lock = threading.Lock()
 
-finally:
-    navegador.quit()
 
-#salva em json
-pasta_data = "data"
-if not os.path.exists(pasta_data):
-    os.makedirs(pasta_data)
+def salvar_checkpoint():
+    os.makedirs(PASTA_DATA, exist_ok=True)
+    tmp = CHECKPOINT_PATH + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(cache_por_codigo, f, ensure_ascii=False)
+    os.replace(tmp, CHECKPOINT_PATH)
 
-try:
-    caminho_turma = os.path.join(pasta_data, "turma.json")
-    with open(caminho_turma, "w", encoding="utf-8") as f:
-        json.dump(dados_turmas, f, ensure_ascii=False, indent=4)
-    print(f"\nArquivo {caminho_turma} gravado com {len(dados_turmas)} registros.")
 
-    caminho_horario = os.path.join(pasta_data, "horario.json")
-    with open(caminho_horario, "w", encoding="utf-8") as f:
-        json.dump(dados_horarios, f, ensure_ascii=False, indent=4)
-    print(f"Arquivo {caminho_horario} gravado com {len(dados_horarios)} registros.")
+#execucao paralela
+tempo_inicio = time.time()
 
-except Exception as e:
-    print(f"Erro ao salvar arquivo JSON: {e}")
+sessao_init = requests.Session()
+sessao_init.headers.update(HEADERS)
+periodos = carregar_periodos(sessao_init)
+print(f"Períodos letivos: {len(periodos)}")
 
-#calculo de tempo
-tempo_fim = time.time()
-tempo_total_segundos = tempo_fim - tempo_inicio
+processados = 0
+with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+    futuros = {
+        executor.submit(processar_codigo, codigo, periodos): codigo
+        for codigo in codigos_pendentes
+    }
+    for futuro in as_completed(futuros):
+        codigo = futuros[futuro]
+        try:
+            cod, ofertas = futuro.result()
+        except Exception as e:
+            print(f"Falha no código {codigo}: {e}")
+            cod, ofertas = codigo, []
 
-minutos = int(tempo_total_segundos // 60)
-segundos = int(tempo_total_segundos % 60)
+        with lock:
+            cache_por_codigo[cod] = ofertas
+            processados += 1
+            print(f"[{processados}/{len(codigos_pendentes)}] {cod}: {len(ofertas)} oferta(s)")
+            if processados % CHECKPOINT_CADA == 0:
+                salvar_checkpoint()
+                print(f"   -> checkpoint salvo ({len(cache_por_codigo)} códigos)")
 
-print("\n" + "="*40)
-print("       RELATÓRIO DE EXECUÇÃO")
-print("="*40)
-print(f"Tempo total: {minutos} min e {segundos} seg")
-print(f"Total de turmas salvas: {len(dados_turmas)}")
-print(f"Total de registros de horários: {len(dados_horarios)}")
-print("="*40 + "\n")
+salvar_checkpoint()
+
+
+#fanout + atribuicao de ids
+dados_turmas = []
+dados_horarios = []
+id_turma = 1
+id_horario = 1
+
+for dm in lista_disciplina_matriz:
+    codigo = mapa_id_para_codigo.get(dm["disciplina_id"])
+    if not codigo:
+        continue
+    for oferta in cache_por_codigo.get(codigo, []):
+        turma_id_atual = id_turma
+        dados_turmas.append({
+            "id": turma_id_atual,
+            "professor": oferta["professor"],
+            "periodo_letivo": oferta["periodo_letivo"],
+            "codigo_turma": oferta["codigo_turma"],
+            "disciplina_matriz_id": dm["id"],
+        })
+        for h in oferta["horarios"]:
+            dados_horarios.append({
+                "id": id_horario,
+                "turma_id": turma_id_atual,
+                "dia": h["dia"],
+                "hora_inicio": h["hora_inicio"],
+                "hora_fim": h["hora_fim"],
+                "sala": h["sala"],
+            })
+            id_horario += 1
+        id_turma += 1
+
+os.makedirs(PASTA_DATA, exist_ok=True)
+with open(os.path.join(PASTA_DATA, "turma.json"), "w", encoding="utf-8") as f:
+    json.dump(dados_turmas, f, ensure_ascii=False, indent=4)
+with open(os.path.join(PASTA_DATA, "horario.json"), "w", encoding="utf-8") as f:
+    json.dump(dados_horarios, f, ensure_ascii=False, indent=4)
+
+tempo_total = time.time() - tempo_inicio
+print(f"\nturma.json: {len(dados_turmas)} | horario.json: {len(dados_horarios)}")
+print(f"Tempo: {int(tempo_total // 60)} min {int(tempo_total % 60)} seg")
