@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "id_sig": "68",
+        "nome": "Bacharelado Interdisciplinar em Inovação, Ciência e Tecnologia (BICT) (Bacharelado)",
+        "codigo": "GCT039"
+    },
+    {
+        "id": 2,
+        "id_sig": "71",
+        "nome": "Engenharia de Produção (Bacharelado)",
+        "codigo": "GCT040"
+    },
+    {
+        "id": 3,
+        "id_sig": "72",
+        "nome": "Engenharia de Software (Bacharelado)",
+        "codigo": "GCT041"
+    },
+    {
+        "id": 4,
+        "id_sig": "73",
+        "nome": "Engenharia Elétrica (Bacharelado)",
+        "codigo": "GCT042"
+    },
+    {
+        "id": 5,
+        "id_sig": "1",
+        "nome": "Agronomia (Bacharelado)",
+        "codigo": "G001"
+    }
+]
