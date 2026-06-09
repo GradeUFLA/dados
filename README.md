@@ -4,7 +4,7 @@
 ![Selenium](https://img.shields.io/badge/Selenium-4.x-green)
 ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4.x-orange)
 
-O **GradeUFLA Scraper** é um bot de web scraping desenvolvido para automatizar a navegação no portal público do **SIG (Sistema Integrado de Gestão da UFLA)**. Ele extrai dados estruturados de cursos, matrizes curriculares, disciplinas, turmas e horários, consolidando tudo em arquivos JSON.
+O **GradeUFLA Scraper** é um bot de web scraping desenvolvido para automatizar a navegação no portal público do **SIG (Sistema Integrado de Gestão da UFLA)**. Ele extrai dados estruturados de cursos, matrizes curriculares, disciplinas, turmas e horários, exportando os resultados em formato JSON.
 
 ---
 
@@ -26,7 +26,7 @@ O bot navega pelas páginas públicas e realiza o mapeamento completo de:
 ## Estrutura do Projeto
 
 ```text
-botwebscraping/
+gradeuflascraper/
 ├── main.py                # Pipeline principal (Cursos, Matrizes e Disciplinas)
 ├── main_horario.py        # Pipeline secundário (Turmas e Horários)
 ├── run.sh                 # Script automatizador de execução (Shell Script)
@@ -91,6 +91,7 @@ Com o ambiente virtual ativo (.venv), instale os pacotes necessários:
 python3 -m pip install beautifulsoup4 selenium requests
 ```
 4. **Conceder Permissão de Execução ao Script (Apenas Linux/macOS)**
+
 Caso seja a primeira vez que executa o projeto, pode ser que precise dar permissão para o script rodar:
 
 ```bash
