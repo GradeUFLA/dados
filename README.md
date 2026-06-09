@@ -64,7 +64,7 @@ gradeuflascraper/
 1. **Clone o repositório** (ou copie os arquivos para uma pasta):
 
 ```bash
-git clone <LINK_DO_REPOSITORIO> gradeuflascraper
+git clone <https://github.com/GradeUFLA/dados.git> gradeuflascraper
 cd gradeuflascraper
 ```
 
