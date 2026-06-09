@@ -1,54 +1,61 @@
-## GradeUFLA Scraper
+# GradeUFLA Scraper
 
-Bot de web scraping desenvolvido para extrair dados de cursos, matrizes curriculares, disciplinas e turmas do **SIG-UFLA**.
-O scraper automatiza a navegação no portal público do SIG-UFLA e extrai:
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![Selenium](https://img.shields.io/badge/Selenium-4.x-green)
+![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4.x-orange)
 
-- **Cursos**: lista completa de cursos da universidade
-- **Matrizes Curriculares**: todas as matrizes (ativas e inativas) de cada curso
-- **Disciplinas**: código, nome, créditos, tipo (obrigatória/eletiva/optativa), semestre sugerido e subgrupo
-- **Pré-requisitos**: relacionamento entre disciplinas (requisito forte, mínimo e co-requisito)
-- **Turmas**: lista das turmas das disciplinas e seus professores
-- **Horário**: Data hora e local das aulas.
+O **GradeUFLA Scraper** é um bot de web scraping desenvolvido para automatizar a navegação no portal público do **SIG (Sistema Integrado de Gestão da UFLA)**. Ele extrai dados estruturados de cursos, matrizes curriculares, disciplinas, turmas e horários, consolidando tudo em arquivos JSON.
 
-Os dados são salvos em arquivos JSON estruturados.
+---
+
+## Dados Extraídos
+
+O bot navega pelas páginas públicas e realiza o mapeamento completo de:
+
+* **Cursos:** Lista completa de todos os cursos oferecidos pela universidade.
+* **Matrizes Curriculares:** Todas as matrizes (ativas e inativas) vinculadas a cada curso.
+* **Disciplinas:** Código, nome, créditos, tipo (obrigatória/eletiva/optativa), período/semestre sugerido e subgrupo.
+* **Pré-requisitos:** O relacionamento lógico entre as disciplinas (requisito forte, mínimo e co-requisito).
+* **Turmas:** Identificação das turmas abertas por período letivo e seus respectivos professores.
+* **Horários:** Dias da semana, horários de início/fim e o local físico (sala/bloco) das aulas.
+
+> **Saída:** Ao final da execução, os dados coletados são salvos individualmente em formato JSON e uma cópia compactada (`.zip`) é gerada automaticamente.
 
 ---
 
 ## Estrutura do Projeto
 
-```
+```text
 botwebscraping/
-├── main.py                   # Ponto de entrada principal para curso, disciplina e matriz
-├── main_horario.py           # Ponto de entrada principal para horario e turma
-├── importar_pg.py            # Script para popular o banco de dados postgres
-├── poc.py                    # Script para extrair dados de uma matriz curricular do SIG e inserir no banco PostgreSQL, validando o modelo de dados (PoC)
-├── scraper/                  # Módulos de scraping
-│   ├── disciplinas.py        # Extração de disciplinas e seus relacionamentos com matrizes e pré-requisitos
-│   ├── cursos.py             # Extração de cursos
-│   ├── horarios.py           # Extração de horarios
-│   ├── matrizes.py           # Extração de matrizes
-│   └── turmas.py             # Extração de turmas
-│
-├── utils/                    # Utilitários
-│   └── helpers.py            # Funções auxiliares (regex, parsers, etc.)
-│
-└── data/                     # Saída de dados (criado automaticamente)
-    ├── curso.json
-    ├── disciplina.json
-    ├── disciplina_matriz.json
+├── main.py                # Pipeline principal (Cursos, Matrizes e Disciplinas)
+├── main_horario.py        # Pipeline secundário (Turmas e Horários)
+├── run.sh                 # Script automatizador de execução (Shell Script)
+├── scraper/               # Módulos principais de extração
+│   ├── cursos.py          # Raspagem de dados dos cursos
+│   ├── matrizes.py        # Raspagem de dados das matrizes curriculares
+│   ├── disciplinas.py     # Raspagem de disciplinas e pré-requisitos
+│   ├── turmas.py          # Raspagem de turmas de cada período
+│   └── horarios.py        # Raspagem de horários e salas das turmas
+├── utils/                 # Funções utilitárias
+│   └── helpers.py         # Auxiliares globais (regex, parsers de texto, etc.)
+└── data/                  # Diretório de saída (gerado automaticamente)
+    ├── curso.json
+    ├── matrize_curricular.json
+    ├── disciplina.json
+    ├── disciplina_matriz.json
+    ├── pre_requisito.json
+    ├── turma.json
     ├── horario.json
-    ├── matrize_curricular.json
-    ├── pre_requisito.json
-    └── turma.json
+    ├── _checkpoint_ofertas.json   # Log de progresso para evitar duplicidade
+    └── dados_sig_data_hora.zip    # Arquivos JSON consolidados e compactados
 ```
-
 ---
 
 ## Pré-requisitos
 
 - **Python 3.10+**
 - **Google Chrome** instalado
-- **ChromeDriver** compatível com sua versão do Chrome
+- **ChromeDriver** compatível com sua versão do Chrome (geralmente gerenciado de forma automática pelo Selenium nas versões mais recentes)
 
 ---
 
@@ -57,39 +64,41 @@ botwebscraping/
 1. **Clone o repositório** (ou copie os arquivos para uma pasta):
 
 ```bash
-git clone <LINK> botwebscraping
-cd botwebscraping
+git clone <LINK_DO_REPOSITORIO> gradeuflascraper
+cd gradeuflascraper
 ```
 
 2. **Crie um ambiente virtual** (recomendado):
 
 ```bash
-python3 -m venv venv
+python3 -m venv .venv
 
-# Linux/Mac:
-source venv/bin/activate
+# No Linux/macOS:
+source .venv/bin/activate
 
-# Windows:
-venv\Scripts\activate
+# No Windows (Prompt de Comando):
+.venv\Scripts\activate
+
+# No Windows (PowerShell):
+.venv\Scripts\Activate.ps1
 ```
 
 3. **Instale as dependências**:
 
-Execute o comando abaixo no terminal para instalar todas as dependências necessárias:
+Com o ambiente virtual ativo (.venv), instale os pacotes necessários:
 
 ```bash
-pip install "selenium>=4.15.0" "beautifulsoup4>=4.12.0" "psycopg2-binary" # Caso o pip esteja bloqueando o psycopg2, instale ele globalmente (fora da venv)
+python3 -m pip install beautifulsoup4 selenium requests
+```
+4. **Conceder Permissão de Execução ao Script (Apenas Linux/macOS)**
+Caso seja a primeira vez que executa o projeto, pode ser que precise dar permissão para o script rodar:
+
+```bash
+chmod +x run.sh
 ```
 
-4. **Execute o comando no terminal**:
+5. **Iniciar Extração**:
 
 ```bash
-# Para extrair disciplina, curso e matriz (demora cerca de 5min atualmente)
-python3 main.py
-
-# Para extrair turma e horario (demora cerca de 2hrs atualmente)
-python3 main_horario.py
-
-# Para povoar o banco de dados (FORA DA VENV), lembre-se de configurar suas credenciais no importar_pg.py
-python3 importar_pg.py            
+./run.sh           
 ```
