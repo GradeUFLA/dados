@@ -1,8 +1,8 @@
 from datetime import datetime, timedelta
 
 DIAS_MAP = {
-    "dom": "DOMINGO", "seg": "SEGUNDA", "ter": "TERCA", "qua": "QUARTA",
-    "qui": "QUINTA", "sex": "SEXTA", "sáb": "SABADO", "sab": "SABADO",
+"DOM": "DOMINGO", "SEG": "SEGUNDA", "TER": "TERCA", "QUA": "QUARTA",
+"QUI": "QUINTA", "SEX": "SEXTA", "SAB": "SABADO", "SÁB": "SABADO",
 }
 
 
@@ -36,8 +36,12 @@ def extrair_horarios(soup, turma_id, id_inicial=1):
     indice_dia = {}
     for i, th in enumerate(cols[1:], start=1):
         abbr = th.find("abbr")
-        texto = (abbr.get_text(strip=True) if abbr else th.get_text(strip=True)).lower()
-        indice_dia[i] = DIAS_MAP.get(texto, texto)
+        texto = (abbr.get_text(strip=True) if abbr else th.get_text(strip=True)).upper()
+        # Pega apenas as 3 primeiras letras limpas para evitar problemas com caracteres ocultos
+        prefixo = texto.replace(".", "").replace(" ", "")[:3]
+        
+        # Busca pelo prefixo de 3 letras. Se não achar, usa o texto original.
+        indice_dia[i] = DIAS_MAP.get(prefixo, texto)
 
     #coleta todas as celulas ocupadas
     tbody = tabela.find("tbody")

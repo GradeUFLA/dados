@@ -26,10 +26,21 @@ def selecionar_curso_e_listar_matrizes(navegador, wait, cod_curso):
     matrizes = []
     for link in links:
         href = link.get("href", "")
+        codigo_matriz = link.get("title", "").strip()
+        
+        #filtra apenas matrizes de 2010 pra frente
+        if len(codigo_matriz) >= 4:
+            try:
+                ano = int(codigo_matriz[:4])
+                if ano < 2010:
+                    continue
+            except ValueError:
+                pass  #se não for número, inclui mesmo assim
+        
         matrizes.append({
-            #faz o parse da URL para extrair o ID numérico da matriz curricular
             "cod_matriz": href.split("cod_matriz_curricular=")[1].split("&")[0],
             "nome_matriz": link.get_text(" ", strip=True),
-            "codigo_matriz": link.get("title", "").strip()
+            "codigo_matriz": codigo_matriz,
         })
+
     return matrizes

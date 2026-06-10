@@ -53,7 +53,7 @@ def requisicao_com_retry(sessao, metodo, url, **kwargs):
     return None
 
 
-# carregar dados e pre agrupar
+#carregar dados e pre agrupar
 with open(os.path.join(PASTA_DATA, "disciplinas.json"), "r", encoding="utf-8") as f:
     lista_disciplinas = json.load(f)
 
@@ -62,7 +62,7 @@ with open(os.path.join(PASTA_DATA, "disciplina_matriz.json"), "r", encoding="utf
 
 mapa_id_para_codigo = {d["id"]: d["codigo"] for d in lista_disciplinas}
 
-# código -> lista de disciplina_matriz que apontam para ele
+#código -> lista de disciplina_matriz que apontam para ele
 codigo_para_dms = defaultdict(list)
 for dm in lista_disciplina_matriz:
     codigo = mapa_id_para_codigo.get(dm["disciplina_id"])
@@ -73,7 +73,7 @@ codigos_unicos = sorted(codigo_para_dms.keys())
 print(f"Disciplinas-matriz: {len(lista_disciplina_matriz)} | Códigos únicos a consultar: {len(codigos_unicos)}")
 
 
-# descobrir periodos letivos
+#descobrir periodos letivos
 def carregar_periodos(sessao):
     resp = requisicao_com_retry(sessao, "GET", URL_HORARIOS)
     if resp is None:
@@ -90,7 +90,7 @@ def carregar_periodos(sessao):
     return periodos
 
 
-# processar 1 codigo
+#processar 1 codigo
 def processar_codigo(codigo, periodos):
     """Retorna lista de ofertas SEM ids (ids são atribuídos no fim, item 3)."""
     sessao = requests.Session()
@@ -115,7 +115,7 @@ def processar_codigo(codigo, periodos):
         if "Nenhuma oferta de disciplina" in soup_busca.get_text(" ", strip=True):
             continue
 
-        # coletar links de oferta
+        #coletar links de oferta
         links = []
         for link in soup_busca.select("a[href*='cod_oferta_disciplina'][href*='op=abrir']"):
             href = link.get("href")
@@ -129,7 +129,7 @@ def processar_codigo(codigo, periodos):
                 "codigo_turma": extrair_nome_turma(link),
             })
 
-        # visitar cada oferta (GET) e extrair professor + horários
+        #visitar cada oferta (GET) e extrair professor + horários
         for oferta in links:
             r_det = requisicao_com_retry(sessao, "GET", oferta["url"])
             pausa()
@@ -140,7 +140,7 @@ def processar_codigo(codigo, periodos):
                 soup_det = BeautifulSoup(r_det.text, "html.parser")
 
                 nome_professor = extrair_nome_professor(soup_det)
-                # turma_id provisório = 0; ids reais são gerados depois
+                #turma_id provisório = 0; ids reais são gerados depois
                 registros, _ = extrair_horarios(soup_det, 0, 1)
                 horarios = [
                     {
@@ -165,18 +165,15 @@ def processar_codigo(codigo, periodos):
     return codigo, ofertas
 
 
-# resumo via checkpoint
+#resumo via checkpoint
 cache_por_codigo = {}
 if os.path.exists(CHECKPOINT_PATH):
     with open(CHECKPOINT_PATH, "r", encoding="utf-8") as f:
         cache_por_codigo = json.load(f)
     print(f"Checkpoint encontrado: {len(cache_por_codigo)} códigos já processados.")
 
-# --- MUDANÇA PRINCIPAL AQUI ---
-# A lista de códigos pendentes agora é fatiada para conter, no máximo, os 5 primeiros itens
-codigos_pendentes = [c for c in codigos_unicos if c not in cache_por_codigo][:5]
+codigos_pendentes = [c for c in codigos_unicos if c not in cache_por_codigo]
 print(f"Pendentes nesta execução (MODO TESTE - limite de 5): {len(codigos_pendentes)}")
-# ------------------------------
 
 lock = threading.Lock()
 
@@ -189,7 +186,7 @@ def salvar_checkpoint():
     os.replace(tmp, CHECKPOINT_PATH)
 
 
-# execucao paralela
+#execucao paralela
 tempo_inicio = time.time()
 
 sessao_init = requests.Session()
@@ -219,11 +216,11 @@ with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
                 salvar_checkpoint()
                 print(f"   -> checkpoint salvo ({len(cache_por_codigo)} códigos)")
 
-# salva o checkpoint final independente da quantidade se o processo terminar
+#salva o checkpoint final independente da quantidade se o processo terminar
 salvar_checkpoint()
 
 
-# fanout + atribuicao de ids
+#fanout + atribuicao de ids
 dados_turmas = []
 dados_horarios = []
 id_turma = 1

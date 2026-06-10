@@ -53,7 +53,7 @@ try:
     total_cursos = len(cursos)
     print(f"Iniciando extração de cursos \n")
 
-    for i, curso in enumerate(cursos[:5], start=1):  # limitado em 5 para teste
+    for i, curso in enumerate(cursos, start=1):
         try:
             print(f"Processando: {curso['nome']} (ID SIG: {curso['id']})...")
             navegador.get(url_inicial)
@@ -63,10 +63,10 @@ try:
                 print(f"! Nenhuma matriz encontrada para este curso.")
                 continue
 
-            # cria o registro do curso UMA vez (sem creditos_totais/num_semestres)
+            #cria o registro do curso UMA vez (sem creditos_totais/num_semestres)
             curso_id_atual = id_curso_contador
             id_curso_contador += 1
-            codigo_curso_real = None  # será preenchido na 1ª matriz processada
+            codigo_curso_real = None  #será preenchido na 1ª matriz processada
             registro_curso = {
                 "id": curso_id_atual,
                 "id_sig": curso["id"],
@@ -86,10 +86,10 @@ try:
 
                 matriz_id = id_matriz_curricular_contador
 
-                # geracao da disciplina_matriz
+                #geracao da disciplina_matriz
                 lista_discip = extrair_disciplinas_da_matriz(navegador.page_source)
 
-                # 1ª passada: cria/atualiza disciplinas e relações disciplina_matriz desta matriz
+                #1ª passada: cria/atualiza disciplinas e relações disciplina_matriz desta matriz
                 relacao_por_codigo = {}
                 buffer_requisitos = []
 
@@ -120,7 +120,7 @@ try:
 
                 traducao_tipo = {"forte": "F", "minimo": "M", "corequisito": "C"}
 
-                # 2ª passada: resolve códigos de requisito para ids de disciplina_matriz
+                #2ª passada: resolve códigos de requisito para ids de disciplina_matriz
                 for id_rel, reqs in buffer_requisitos:
                     for tipo_req, codigos in reqs.items():
                         for cod_req in codigos:
@@ -136,7 +136,7 @@ try:
                             })
                             id_pre_requisito_contador += 1
 
-                # extracao matriz/curso
+                #extracao matriz/curso
                 soup = BeautifulSoup(navegador.page_source, "html.parser")
                 link_fechar = soup.select_one(
                     f"a[href*='cod_matriz_curricular={matriz['cod_matriz']}'][href*='op=fechar']"
@@ -153,7 +153,7 @@ try:
                     num_semestres = extrair_valor_por_label(f1, "Quantidade de Períodos")
                     creditos = converter_horas_para_creditos(extrair_creditos_totais(f2))
 
-                    # preenche o código do curso apenas na primeira matriz
+                    #preenche o código do curso apenas na primeira matriz
                     if registro_curso["codigo"] is None and codigo_extraido:
                         registro_curso["codigo"] = codigo_extraido
 
@@ -175,7 +175,7 @@ try:
 finally:
     navegador.quit()
 
-# salvar em json
+#salvar em json
 pasta_data = "data"
 if not os.path.exists(pasta_data):
     os.makedirs(pasta_data)
