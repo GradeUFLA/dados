@@ -104,6 +104,12 @@ try:
                         }
                         id_disciplina_contador += 1
 
+                    #DEDUP: se esta disciplina já tem vínculo nesta matriz, não cria outro
+                    if d["codigo"] in relacao_por_codigo:
+                        #ainda guarda os requisitos apontando para o vínculo já existente
+                        buffer_requisitos.append((relacao_por_codigo[d["codigo"]], d["requisitos"]))
+                        continue
+
                     id_disciplina_vinculada = disciplinas_unicas[d["codigo"]]["id"]
 
                     dados_relacoes.append({
@@ -117,7 +123,7 @@ try:
                     relacao_por_codigo[d["codigo"]] = id_relacao_contador
                     buffer_requisitos.append((id_relacao_contador, d["requisitos"]))
                     id_relacao_contador += 1
-
+                    
                 traducao_tipo = {"forte": "F", "minimo": "M", "corequisito": "C"}
 
                 #2ª passada: resolve códigos de requisito para ids de disciplina_matriz
