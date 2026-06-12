@@ -40,6 +40,8 @@ dados_matrizes = []
 disciplinas_unicas = {}
 dados_relacoes = []
 dados_pre_requisitos = []
+dados_pre_requisitos = []
+pre_req_vistos_global = set()  # DEDUP global de (id_rel, id_rel_req, tipo)
 
 id_curso_contador = 1
 id_matriz_curricular_contador = 1
@@ -48,12 +50,15 @@ id_relacao_contador = 1
 id_pre_requisito_contador = 1
 
 try:
+    navegador.delete_all_cookies()
     navegador.get(url_inicial)
     cursos = obter_lista_cursos(navegador, wait)
     total_cursos = len(cursos)
     print(f"Iniciando extração de cursos \n")
 
     for i, curso in enumerate(cursos, start=1):
+        navegador.delete_all_cookies()
+        navegador.get(url_inicial)
         try:
             print(f"Processando: {curso['nome']} (ID SIG: {curso['id']})...")
             navegador.get(url_inicial)
@@ -91,7 +96,7 @@ try:
 
                 #1ª passada: cria/atualiza disciplinas e relações disciplina_matriz desta matriz
                 relacao_por_codigo = {}
-                buffer_requisitos = []
+                requisitos_por_id_rel = {}  # id_rel -> requisitos (já dedupado por id_rel)
 
                 for d in lista_discip:
                     if d["codigo"] not in disciplinas_unicas:
@@ -104,10 +109,8 @@ try:
                         }
                         id_disciplina_contador += 1
 
-                    #DEDUP: se esta disciplina já tem vínculo nesta matriz, não cria outro
+                    # disciplina já vinculada nesta matriz: pula (não cria nova relação nem reprocessa requisitos)
                     if d["codigo"] in relacao_por_codigo:
-                        #ainda guarda os requisitos apontando para o vínculo já existente
-                        buffer_requisitos.append((relacao_por_codigo[d["codigo"]], d["requisitos"]))
                         continue
 
                     id_disciplina_vinculada = disciplinas_unicas[d["codigo"]]["id"]
@@ -121,19 +124,27 @@ try:
                         "subgrupo": d.get("subgrupo"),
                     })
                     relacao_por_codigo[d["codigo"]] = id_relacao_contador
-                    buffer_requisitos.append((id_relacao_contador, d["requisitos"]))
+                    requisitos_por_id_rel[id_relacao_contador] = d["requisitos"]
                     id_relacao_contador += 1
-                    
+
                 traducao_tipo = {"forte": "F", "minimo": "M", "corequisito": "C"}
 
-                #2ª passada: resolve códigos de requisito para ids de disciplina_matriz
-                for id_rel, reqs in buffer_requisitos:
+                #2ª passada: resolve códigos de requisito (sem duplicatas)
+                for id_rel, reqs in requisitos_por_id_rel.items():
                     for tipo_req, codigos in reqs.items():
+                        tipo_abreviado = traducao_tipo.get(tipo_req, tipo_req)
                         for cod_req in codigos:
                             id_rel_req = relacao_por_codigo.get(cod_req)
                             if id_rel_req is None:
                                 continue
-                            tipo_abreviado = traducao_tipo.get(tipo_req, tipo_req)
+                            if id_rel_req == id_rel:
+                                continue  # auto-referência
+
+                            chave = (id_rel, id_rel_req, tipo_abreviado)
+                            if chave in pre_req_vistos_global:
+                                continue
+                            pre_req_vistos_global.add(chave)
+
                             dados_pre_requisitos.append({
                                 "id": id_pre_requisito_contador,
                                 "matriz_disciplina_id": id_rel,

@@ -7,11 +7,21 @@ def _extrair_codigos_requisito(td):
         return []
     abbrs = td.find_all("abbr")
     if abbrs:
-        return [a.get_text(strip=True) for a in abbrs if a.get_text(strip=True)]
-    txt = td.get_text(strip=True)
-    if not txt or txt == "-":
-        return []
-    return [t.strip() for t in txt.replace("\n", " ").split() if t.strip()]
+        codigos = [a.get_text(strip=True) for a in abbrs if a.get_text(strip=True)]
+    else:
+        txt = td.get_text(strip=True)
+        if not txt or txt == "-":
+            return []
+        codigos = [t.strip() for t in txt.replace("\n", " ").split() if t.strip()]
+
+    # DEDUP preservando ordem
+    vistos = set()
+    unicos = []
+    for c in codigos:
+        if c not in vistos:
+            vistos.add(c)
+            unicos.append(c)
+    return unicos
 
 
 def _parse_progresso(td):
@@ -21,15 +31,12 @@ def _parse_progresso(td):
     """
     if td is None:
         return 0
-    
     # Remove espaços, símbolos de porcentagem e limpa a string
     txt = td.get_text(strip=True).replace("%", "").replace(",", ".").strip()
-    
     if not txt or txt == "-":
         return 0
-        
     try:
-        # Converte para float primeiro caso venha algo quebrado (ex: "70.0") 
+        # Converte para float primeiro caso venha algo quebrado (ex: "70.0")
         # e depois arredonda para inteiro
         return int(round(float(txt)))
     except ValueError:
@@ -85,7 +92,7 @@ def extrair_disciplinas_da_matriz(html_content):
                     if num and ("módulo" in low or "modulo" in low or "semestre" in low):
                         semestre_atual = int(num)
                 else:
-                    # rletiva — qualquer th colspan que não seja cabeçalho é subgrupo"
+                    # eletiva — qualquer th colspan que não seja cabeçalho é subgrupo
                     if txt and "requisitos" not in low:
                         subgrupo_atual = txt
 
@@ -99,6 +106,12 @@ def extrair_disciplinas_da_matriz(html_content):
                     nome = tds[1].get_text(strip=True)
                     creditos_txt = tds[2].get_text(strip=True)
                     if not codigo or not nome:
+                        continue
+
+                    #IGNORA disciplinas com código RETIDO (não salva nenhuma informação)
+                    if "RETIDO" in codigo.strip().upper():
+                        continue
+                    if "PcD" in codigo.strip().upper():
                         continue
 
                     try:

@@ -30,10 +30,8 @@ HEADERS = {
     )
 }
 
-
 def pausa():
     time.sleep(PAUSA_REQ + random.uniform(0, 0.5))
-
 
 def requisicao_com_retry(sessao, metodo, url, **kwargs):
     kwargs.setdefault("timeout", TIMEOUT_HTTP)
@@ -51,7 +49,6 @@ def requisicao_com_retry(sessao, metodo, url, **kwargs):
             time.sleep(espera)
             delay *= BACKOFF_FATOR
     return None
-
 
 #carregar dados e pre agrupar
 with open(os.path.join(PASTA_DATA, "disciplinas.json"), "r", encoding="utf-8") as f:
@@ -88,7 +85,6 @@ def carregar_periodos(sessao):
             if value and texto:
                 periodos.append({"value": value, "texto": texto})
     return periodos
-
 
 #processar 1 codigo
 def processar_codigo(codigo, periodos):
@@ -164,7 +160,6 @@ def processar_codigo(codigo, periodos):
 
     return codigo, ofertas
 
-
 #resumo via checkpoint
 cache_por_codigo = {}
 if os.path.exists(CHECKPOINT_PATH):
@@ -173,10 +168,8 @@ if os.path.exists(CHECKPOINT_PATH):
     print(f"Checkpoint encontrado: {len(cache_por_codigo)} códigos já processados.")
 
 codigos_pendentes = [c for c in codigos_unicos if c not in cache_por_codigo]
-print(f"Pendentes nesta execução (MODO TESTE - limite de 5): {len(codigos_pendentes)}")
 
 lock = threading.Lock()
-
 
 def salvar_checkpoint():
     os.makedirs(PASTA_DATA, exist_ok=True)
@@ -184,7 +177,6 @@ def salvar_checkpoint():
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(cache_por_codigo, f, ensure_ascii=False)
     os.replace(tmp, CHECKPOINT_PATH)
-
 
 #execucao paralela
 tempo_inicio = time.time()
@@ -218,7 +210,6 @@ with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
 
 #salva o checkpoint final independente da quantidade se o processo terminar
 salvar_checkpoint()
-
 
 #fanout + atribuicao de ids
 dados_turmas = []
