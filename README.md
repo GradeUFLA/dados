@@ -72,7 +72,7 @@ cd gradeuflascraper
 
 ```bash
 ./setup_and_run.sh
-# Esse script ja verifica e baixa as dependencias automáticamente          
+# Esse script ja verifica e baixa as dependencias automaticamente          
 ```
 
 Se preferir, faça manualmente:
