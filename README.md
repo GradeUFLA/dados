@@ -68,10 +68,11 @@ gradeuflascraper/
 git clone https://github.com/GradeUFLA/dados.git gradeuflascraper
 cd gradeuflascraper
 ```
-2. **Execute o comando**: #Automático, ja verifica e baixa as dependencias.
+2. **Execute o comando**: 
 
 ```bash
-./setup_and_run.sh           
+./setup_and_run.sh
+# Esse script ja verifica e baixa as dependencias automáticamente          
 ```
 
 Se preferir, faça manualmente:
