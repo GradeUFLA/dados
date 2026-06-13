@@ -30,6 +30,7 @@ gradeuflascraper/
 ├── main.py                # Pipeline principal (Cursos, Matrizes e Disciplinas)
 ├── main_horario.py        # Pipeline secundário (Turmas e Horários)
 ├── run.sh                 # Script automatizador de execução (Shell Script)
+├── setup_and_run.sh       # Script para automatizar a configuração e execução do bot
 ├── scraper/               # Módulos principais de extração
 │   ├── cursos.py          # Raspagem de dados dos cursos
 │   ├── matrizes.py        # Raspagem de dados das matrizes curriculares
@@ -67,8 +68,15 @@ gradeuflascraper/
 git clone https://github.com/GradeUFLA/dados.git gradeuflascraper
 cd gradeuflascraper
 ```
+2. **Execute o comando**: #Automático, ja verifica e baixa as dependencias.
 
-2. **Crie um ambiente virtual** (recomendado):
+```bash
+./setup_and_run.sh           
+```
+
+Se preferir, faça manualmente:
+
+1. **Crie um ambiente virtual** (recomendado):
 
 ```bash
 python3 -m venv .venv
@@ -83,14 +91,14 @@ source .venv/bin/activate
 .venv\Scripts\Activate.ps1
 ```
 
-3. **Instale as dependências**:
+2. **Instale as dependências**:
 
 Com o ambiente virtual ativo (.venv), instale os pacotes necessários:
 
 ```bash
 python3 -m pip install beautifulsoup4 selenium requests
 ```
-4. **Conceder Permissão de Execução ao Script (Apenas Linux/macOS)**
+3. **Conceder Permissão de Execução ao Script (Apenas Linux/macOS)**
 
 Caso seja a primeira vez que executa o projeto, pode ser que precise dar permissão para o script rodar:
 
@@ -98,7 +106,7 @@ Caso seja a primeira vez que executa o projeto, pode ser que precise dar permiss
 chmod +x run.sh
 ```
 
-5. **Iniciar Extração**:
+4. **Iniciar Extração**:
 
 ```bash
 ./run.sh           
