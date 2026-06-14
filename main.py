@@ -40,7 +40,6 @@ dados_matrizes = []
 disciplinas_unicas = {}
 dados_relacoes = []
 dados_pre_requisitos = []
-dados_pre_requisitos = []
 pre_req_vistos_global = set()  # DEDUP global de (id_rel, id_rel_req, tipo)
 
 id_curso_contador = 1
@@ -91,21 +90,35 @@ try:
 
                 matriz_id = id_matriz_curricular_contador
 
-                #geracao da disciplina_matriz
-                lista_discip = extrair_disciplinas_da_matriz(navegador.page_source)
+                #ISOLA somente o <li> da matriz que acabou de abrir.
+                #O SIG mantém matrizes anteriores abertas na mesma página, então NÃO
+                #podemos ler a página inteira: precisamos extrair só o bloco desta matriz.
+                soup = BeautifulSoup(navegador.page_source, "html.parser")
+                link_fechar = soup.select_one(
+                    f"a[href*='cod_matriz_curricular={matriz['cod_matriz']}'][href*='op=fechar']"
+                )
+                li_atual = link_fechar.find_parent("li") if link_fechar else None
+
+                if li_atual is None:
+                    print(f"    ! Não foi possível isolar a matriz {matriz['codigo_matriz']}. Pulando.")
+                    continue
+
+                #geracao da disciplina_matriz — extrai SOMENTE o HTML desta matriz
+                lista_discip = extrair_disciplinas_da_matriz(str(li_atual))
 
                 #1ª passada: cria/atualiza disciplinas e relações disciplina_matriz desta matriz
                 relacao_por_codigo = {}
                 requisitos_por_id_rel = {}  # id_rel -> requisitos (já dedupado por id_rel)
 
                 for d in lista_discip:
+                    #disciplinas.json é GLOBAL: guarda apenas dados que não mudam por matriz.
+                    #O "tipo" (obrigatória/eletiva) varia por matriz, então NÃO fica aqui.
                     if d["codigo"] not in disciplinas_unicas:
                         disciplinas_unicas[d["codigo"]] = {
                             "id": id_disciplina_contador,
                             "codigo": d["codigo"],
                             "nome": d["nome"],
                             "creditos": d["creditos"],
-                            "tipo": d["tipo"],
                         }
                         id_disciplina_contador += 1
 
@@ -119,6 +132,7 @@ try:
                         "id": id_relacao_contador,
                         "disciplina_id": id_disciplina_vinculada,
                         "matriz_id": matriz_id,
+                        "tipo": d["tipo"],  # tipo correto POR matriz (obrigatória/eletiva)
                         "progresso_necessario": d.get("progresso_necessario"),
                         "semestre_sugerido": d.get("semestre"),
                         "subgrupo": d.get("subgrupo"),
@@ -153,26 +167,19 @@ try:
                             })
                             id_pre_requisito_contador += 1
 
-                #extracao matriz/curso
-                soup = BeautifulSoup(navegador.page_source, "html.parser")
-                link_fechar = soup.select_one(
-                    f"a[href*='cod_matriz_curricular={matriz['cod_matriz']}'][href*='op=fechar']"
-                )
-                li_atual = link_fechar.find_parent("li") if link_fechar else None
-
+                #extracao matriz/curso — reaproveita o li_atual já isolado
                 creditos = None
                 num_semestres = None
-                if li_atual:
-                    f1 = li_atual.select_one("fieldset#drag_fieldset1")
-                    f2 = li_atual.select_one("fieldset#drag_fieldset2")
+                f1 = li_atual.select_one("fieldset#drag_fieldset1")
+                f2 = li_atual.select_one("fieldset#drag_fieldset2")
 
-                    codigo_extraido = extrair_valor_por_label(f1, "Código")
-                    num_semestres = extrair_valor_por_label(f1, "Quantidade de Períodos")
-                    creditos = converter_horas_para_creditos(extrair_creditos_totais(f2))
+                codigo_extraido = extrair_valor_por_label(f1, "Código")
+                num_semestres = extrair_valor_por_label(f1, "Quantidade de Períodos")
+                creditos = converter_horas_para_creditos(extrair_creditos_totais(f2))
 
-                    #preenche o código do curso apenas na primeira matriz
-                    if registro_curso["codigo"] is None and codigo_extraido:
-                        registro_curso["codigo"] = codigo_extraido
+                #preenche o código do curso apenas na primeira matriz
+                if registro_curso["codigo"] is None and codigo_extraido:
+                    registro_curso["codigo"] = codigo_extraido
 
                 dados_matrizes.append({
                     "id": matriz_id,
@@ -183,6 +190,19 @@ try:
                     "num_semestres": num_semestres,
                 })
                 id_matriz_curricular_contador += 1
+
+                #FECHA a matriz que acabou de processar, para não acumular conteúdo
+                #na página quando a próxima matriz for aberta.
+                try:
+                    navegador.get(
+                        f"{url_inicial}?cod_matriz_curricular={matriz['cod_matriz']}&op=fechar"
+                    )
+                    wait.until(EC.presence_of_element_located(
+                        (By.CSS_SELECTOR, f"a[href*='cod_matriz_curricular={matriz['cod_matriz']}'][href*='op=abrir']")
+                    ))
+                except Exception:
+                    pass
+
                 print(f"    ✓ Sucesso!")
 
         except Exception as e:
