@@ -105,6 +105,7 @@ Caso seja a primeira vez que executa o projeto, pode ser que precise dar permiss
 
 ```bash
 chmod +x run.sh
+chmod +x setup_and_run.sh
 ```
 
 4. **Iniciar Extração**:
