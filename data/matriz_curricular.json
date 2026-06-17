@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 1,
+        "creditos_totais": 236.87,
+        "num_semestres": "8"
+    },
+    {
+        "id": 2,
+        "codigo": "2015/02",
+        "ano": "2015",
+        "curso_id": 1,
+        "creditos_totais": 227.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 3,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 1,
+        "creditos_totais": 204.47,
+        "num_semestres": "8"
+    }
+]

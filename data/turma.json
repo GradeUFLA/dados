@@ -1,0 +1,5329 @@
+[
+    {
+        "id": 1,
+        "professor": "MARLUCE RODRIGUES PEREIRA (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 170
+    },
+    {
+        "id": 2,
+        "professor": "MARLUCE RODRIGUES PEREIRA (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 170
+    },
+    {
+        "id": 3,
+        "professor": "MARLUCE RODRIGUES PEREIRA (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 170
+    },
+    {
+        "id": 4,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 139
+    },
+    {
+        "id": 5,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 139
+    },
+    {
+        "id": 6,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 139
+    },
+    {
+        "id": 7,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 139
+    },
+    {
+        "id": 8,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 139
+    },
+    {
+        "id": 9,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 139
+    },
+    {
+        "id": 10,
+        "professor": "ANA PAULA PIOVESAN MELCHIORI (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 299
+    },
+    {
+        "id": 11,
+        "professor": "ANA PAULA PIOVESAN MELCHIORI (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22B",
+        "disciplina_matriz_id": 299
+    },
+    {
+        "id": 12,
+        "professor": "ANA PAULA PIOVESAN MELCHIORI (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 299
+    },
+    {
+        "id": 13,
+        "professor": "ANA PAULA PIOVESAN MELCHIORI (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22B",
+        "disciplina_matriz_id": 299
+    },
+    {
+        "id": 14,
+        "professor": "ANA PAULA PIOVESAN MELCHIORI (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 299
+    },
+    {
+        "id": 15,
+        "professor": "JULIO CESAR ALVES (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 145
+    },
+    {
+        "id": 16,
+        "professor": "JULIO CESAR ALVES (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10B",
+        "disciplina_matriz_id": 145
+    },
+    {
+        "id": 17,
+        "professor": "JULIO CESAR ALVES (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 145
+    },
+    {
+        "id": 18,
+        "professor": "LUIZ HENRIQUE DE CAMPOS MERSCHMANN (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 145
+    },
+    {
+        "id": 19,
+        "professor": "LUIZ HENRIQUE DE CAMPOS MERSCHMANN (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10B",
+        "disciplina_matriz_id": 145
+    },
+    {
+        "id": 20,
+        "professor": "LUIZ HENRIQUE DE CAMPOS MERSCHMANN (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 145
+    },
+    {
+        "id": 21,
+        "professor": "JULIO CESAR ALVES (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 145
+    },
+    {
+        "id": 22,
+        "professor": "JULIO CESAR ALVES (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10B",
+        "disciplina_matriz_id": 145
+    },
+    {
+        "id": 23,
+        "professor": "JULIO CESAR ALVES (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 145
+    },
+    {
+        "id": 24,
+        "professor": "RENATO RAMOS DA SILVA (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 140
+    },
+    {
+        "id": 25,
+        "professor": "RENATO RAMOS DA SILVA (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10B",
+        "disciplina_matriz_id": 140
+    },
+    {
+        "id": 26,
+        "professor": "RENATO RAMOS DA SILVA (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 140
+    },
+    {
+        "id": 27,
+        "professor": "RENATO RAMOS DA SILVA (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 140
+    },
+    {
+        "id": 28,
+        "professor": "RENATO RAMOS DA SILVA (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 140
+    },
+    {
+        "id": 29,
+        "professor": "RENATO RAMOS DA SILVA (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10B",
+        "disciplina_matriz_id": 140
+    },
+    {
+        "id": 30,
+        "professor": "RENATO RAMOS DA SILVA (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 140
+    },
+    {
+        "id": 31,
+        "professor": "RENATO RAMOS DA SILVA (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 140
+    },
+    {
+        "id": 32,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 140
+    },
+    {
+        "id": 33,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10B",
+        "disciplina_matriz_id": 140
+    },
+    {
+        "id": 34,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 140
+    },
+    {
+        "id": 35,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 140
+    },
+    {
+        "id": 36,
+        "professor": "RAPHAEL WINCKLER DE BETTIO (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 39
+    },
+    {
+        "id": 37,
+        "professor": "RAPHAEL WINCKLER DE BETTIO (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 39
+    },
+    {
+        "id": 38,
+        "professor": "RAPHAEL WINCKLER DE BETTIO (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 39
+    },
+    {
+        "id": 39,
+        "professor": "RAPHAEL WINCKLER DE BETTIO (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 39
+    },
+    {
+        "id": 40,
+        "professor": "RAPHAEL WINCKLER DE BETTIO (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 39
+    },
+    {
+        "id": 41,
+        "professor": "RAPHAEL WINCKLER DE BETTIO (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 39
+    },
+    {
+        "id": 42,
+        "professor": "RAPHAEL WINCKLER DE BETTIO (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 39
+    },
+    {
+        "id": 43,
+        "professor": "RAPHAEL WINCKLER DE BETTIO (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 39
+    },
+    {
+        "id": 44,
+        "professor": "JULIO CESAR ALVES (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 173
+    },
+    {
+        "id": 45,
+        "professor": "JULIO CESAR ALVES (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 173
+    },
+    {
+        "id": 46,
+        "professor": "LUIZ HENRIQUE DE CAMPOS MERSCHMANN (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 174
+    },
+    {
+        "id": 47,
+        "professor": "LUIZ HENRIQUE DE CAMPOS MERSCHMANN (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 174
+    },
+    {
+        "id": 48,
+        "professor": "PAULO HENRIQUE LOPES RETTORE (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 265
+    },
+    {
+        "id": 49,
+        "professor": "PAULO HENRIQUE LOPES RETTORE (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 265
+    },
+    {
+        "id": 50,
+        "professor": "PAULO HENRIQUE LOPES RETTORE (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14R1",
+        "disciplina_matriz_id": 265
+    },
+    {
+        "id": 51,
+        "professor": "JULIO CESAR ALVES (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 265
+    },
+    {
+        "id": 52,
+        "professor": "JULIO CESAR ALVES (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 265
+    },
+    {
+        "id": 53,
+        "professor": "JULIO CESAR ALVES (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14R1",
+        "disciplina_matriz_id": 265
+    },
+    {
+        "id": 54,
+        "professor": "LUIZ HENRIQUE DE CAMPOS MERSCHMANN (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 265
+    },
+    {
+        "id": 55,
+        "professor": "LUIZ HENRIQUE DE CAMPOS MERSCHMANN (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 265
+    },
+    {
+        "id": 56,
+        "professor": "LUIZ HENRIQUE DE CAMPOS MERSCHMANN (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14R1",
+        "disciplina_matriz_id": 265
+    },
+    {
+        "id": 57,
+        "professor": "EDNILSON SEBASTIAO DE AVILA (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 45
+    },
+    {
+        "id": 58,
+        "professor": "EDNILSON SEBASTIAO DE AVILA (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 45
+    },
+    {
+        "id": 59,
+        "professor": "EDNILSON SEBASTIAO DE AVILA (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 45
+    },
+    {
+        "id": 60,
+        "professor": "RENATA PEDRETTI MORAIS LIMA (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 11
+    },
+    {
+        "id": 61,
+        "professor": "RENATA PEDRETTI MORAIS LIMA (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 11
+    },
+    {
+        "id": 62,
+        "professor": "RENATA PEDRETTI MORAIS LIMA (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 11
+    },
+    {
+        "id": 63,
+        "professor": "RENATA PEDRETTI MORAIS LIMA (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 11
+    },
+    {
+        "id": 64,
+        "professor": "RENATA PEDRETTI MORAIS LIMA (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 11
+    },
+    {
+        "id": 65,
+        "professor": "RENATA PEDRETTI MORAIS LIMA (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 11
+    },
+    {
+        "id": 66,
+        "professor": "RENATA PEDRETTI MORAIS LIMA (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 11
+    },
+    {
+        "id": 67,
+        "professor": "RENATA PEDRETTI MORAIS LIMA (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "1A",
+        "disciplina_matriz_id": 11
+    },
+    {
+        "id": 68,
+        "professor": "RENATA PEDRETTI MORAIS LIMA (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 11
+    },
+    {
+        "id": 69,
+        "professor": "RENATA PEDRETTI MORAIS LIMA (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 11
+    },
+    {
+        "id": 70,
+        "professor": "ANA ALICE VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 44
+    },
+    {
+        "id": 71,
+        "professor": "ANA ALICE VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "1A",
+        "disciplina_matriz_id": 44
+    },
+    {
+        "id": 72,
+        "professor": "ANA ALICE VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 44
+    },
+    {
+        "id": 73,
+        "professor": "ANA ALICE VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 44
+    },
+    {
+        "id": 74,
+        "professor": "ANA ALICE VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "1A",
+        "disciplina_matriz_id": 44
+    },
+    {
+        "id": 75,
+        "professor": "ANA ALICE VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "29A",
+        "disciplina_matriz_id": 44
+    },
+    {
+        "id": 76,
+        "professor": "ANA ALICE VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 44
+    },
+    {
+        "id": 77,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 78,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10B",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 79,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10R1",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 80,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 81,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 82,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14R1",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 83,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 84,
+        "professor": "BRUNO DE OLIVEIRA SCHNEIDER (DAC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22R1",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 85,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 86,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10B",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 87,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10R1",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 88,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 89,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 90,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14R1",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 91,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 92,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22R1",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 93,
+        "professor": "JULIANA GALVANI GREGHI (DAC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22R2",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 94,
+        "professor": "ELAINE CECILIA GATTO (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 95,
+        "professor": "ELAINE CECILIA GATTO (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10B",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 96,
+        "professor": "ELAINE CECILIA GATTO (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10R1",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 97,
+        "professor": "ELAINE CECILIA GATTO (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 98,
+        "professor": "ELAINE CECILIA GATTO (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 99,
+        "professor": "ELAINE CECILIA GATTO (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14R1",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 100,
+        "professor": "ELAINE CECILIA GATTO (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 101,
+        "professor": "ELAINE CECILIA GATTO (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22R1",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 102,
+        "professor": "ELAINE CECILIA GATTO (DAC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22R2",
+        "disciplina_matriz_id": 134
+    },
+    {
+        "id": 103,
+        "professor": "ANDRE GRUTZMANN (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 49
+    },
+    {
+        "id": 104,
+        "professor": "ANDRE MOREIRA PINTO (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 49
+    },
+    {
+        "id": 105,
+        "professor": "ANDRE MOREIRA PINTO (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 49
+    },
+    {
+        "id": 106,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 21
+    },
+    {
+        "id": 107,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 21
+    },
+    {
+        "id": 108,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 21
+    },
+    {
+        "id": 109,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 21
+    },
+    {
+        "id": 110,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 21
+    },
+    {
+        "id": 111,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 21
+    },
+    {
+        "id": 112,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 21
+    },
+    {
+        "id": 113,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 21
+    },
+    {
+        "id": 114,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 21
+    },
+    {
+        "id": 115,
+        "professor": "PATRICIA APARECIDA FERREIRA (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 50
+    },
+    {
+        "id": 116,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 117,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "1A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 118,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "2A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 119,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 120,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "7A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 121,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 122,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 123,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "1A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 124,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "7A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 125,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 126,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 127,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "1A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 128,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "2A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 129,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 130,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "7A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 131,
+        "professor": "LUIZ HENRIQUE DE BARROS VILAS BOAS (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 47
+    },
+    {
+        "id": 132,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 51
+    },
+    {
+        "id": 133,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 51
+    },
+    {
+        "id": 134,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 51
+    },
+    {
+        "id": 135,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 51
+    },
+    {
+        "id": 136,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 51
+    },
+    {
+        "id": 137,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 51
+    },
+    {
+        "id": 138,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 53
+    },
+    {
+        "id": 139,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 53
+    },
+    {
+        "id": 140,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 53
+    },
+    {
+        "id": 141,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 53
+    },
+    {
+        "id": 142,
+        "professor": "GUSTAVO NUNES MACIEL (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 53
+    },
+    {
+        "id": 143,
+        "professor": "FRANCISVAL DE MELO CARVALHO (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 55
+    },
+    {
+        "id": 144,
+        "professor": "ANDRE MOREIRA PINTO (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 60
+    },
+    {
+        "id": 145,
+        "professor": "ANDRE MOREIRA PINTO (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 60
+    },
+    {
+        "id": 146,
+        "professor": "ANDRE MOREIRA PINTO (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 60
+    },
+    {
+        "id": 147,
+        "professor": "ANDRE MOREIRA PINTO (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 60
+    },
+    {
+        "id": 148,
+        "professor": "ANDRE MOREIRA PINTO (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 60
+    },
+    {
+        "id": 149,
+        "professor": "ANDRE MOREIRA PINTO (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 60
+    },
+    {
+        "id": 150,
+        "professor": "NATHALIA DE FATIMA JOAQUIM (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 346
+    },
+    {
+        "id": 151,
+        "professor": "NATHALIA DE FATIMA JOAQUIM (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 346
+    },
+    {
+        "id": 152,
+        "professor": "NATHALIA DE FATIMA JOAQUIM (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 346
+    },
+    {
+        "id": 153,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 63
+    },
+    {
+        "id": 154,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 63
+    },
+    {
+        "id": 155,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 62
+    },
+    {
+        "id": 156,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 62
+    },
+    {
+        "id": 157,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 62
+    },
+    {
+        "id": 158,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 62
+    },
+    {
+        "id": 159,
+        "professor": "MONICA CARVALHO ALVES CAPPELLE (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 349
+    },
+    {
+        "id": 160,
+        "professor": "MONICA CARVALHO ALVES CAPPELLE (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 349
+    },
+    {
+        "id": 161,
+        "professor": "MONICA CARVALHO ALVES CAPPELLE (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 349
+    },
+    {
+        "id": 162,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 135
+    },
+    {
+        "id": 163,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 135
+    },
+    {
+        "id": 164,
+        "professor": "JOEL YUTAKA SUGANO (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 135
+    },
+    {
+        "id": 165,
+        "professor": "ELISA GUIMARAES COZADI (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 226
+    },
+    {
+        "id": 166,
+        "professor": "ELISA GUIMARAES COZADI (DAE/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 226
+    },
+    {
+        "id": 167,
+        "professor": "ELISA GUIMARAES COZADI (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 226
+    },
+    {
+        "id": 168,
+        "professor": "ELISA GUIMARAES COZADI (DAE/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 226
+    },
+    {
+        "id": 169,
+        "professor": "ELISA GUIMARAES COZADI (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 226
+    },
+    {
+        "id": 170,
+        "professor": "ELISA GUIMARAES COZADI (DAE/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 226
+    },
+    {
+        "id": 171,
+        "professor": "JANDERSON MARTINS VAZ (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 227
+    },
+    {
+        "id": 172,
+        "professor": "JANDERSON MARTINS VAZ (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 227
+    },
+    {
+        "id": 173,
+        "professor": "JANDERSON MARTINS VAZ (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 227
+    },
+    {
+        "id": 174,
+        "professor": "JANDERSON MARTINS VAZ (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 227
+    },
+    {
+        "id": 175,
+        "professor": "JANDERSON MARTINS VAZ (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 227
+    },
+    {
+        "id": 176,
+        "professor": "ERICA SUELEN DO NASCIMENTO (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 67
+    },
+    {
+        "id": 177,
+        "professor": "ERICA SUELEN DO NASCIMENTO (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 67
+    },
+    {
+        "id": 178,
+        "professor": "ERICA SUELEN DO NASCIMENTO (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 67
+    },
+    {
+        "id": 179,
+        "professor": "ERICA SUELEN DO NASCIMENTO (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 67
+    },
+    {
+        "id": 180,
+        "professor": "ERICA SUELEN DO NASCIMENTO (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 67
+    },
+    {
+        "id": 181,
+        "professor": "DENIS RENATO DE OLIVEIRA (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 65
+    },
+    {
+        "id": 182,
+        "professor": "DENIS RENATO DE OLIVEIRA (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 65
+    },
+    {
+        "id": 183,
+        "professor": "DENIS RENATO DE OLIVEIRA (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 65
+    },
+    {
+        "id": 184,
+        "professor": "DENIS RENATO DE OLIVEIRA (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 65
+    },
+    {
+        "id": 185,
+        "professor": "GLENER ALVARENGA MIZAEL (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 65
+    },
+    {
+        "id": 186,
+        "professor": "GLENER ALVARENGA MIZAEL (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 65
+    },
+    {
+        "id": 187,
+        "professor": "GLENER ALVARENGA MIZAEL (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 65
+    },
+    {
+        "id": 188,
+        "professor": "()",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 65
+    },
+    {
+        "id": 189,
+        "professor": "()",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 65
+    },
+    {
+        "id": 190,
+        "professor": "()",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 65
+    },
+    {
+        "id": 191,
+        "professor": "()",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 65
+    },
+    {
+        "id": 192,
+        "professor": "GABRIEL VIEIRA MANDARINO (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 66
+    },
+    {
+        "id": 193,
+        "professor": "GABRIEL VIEIRA MANDARINO (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 66
+    },
+    {
+        "id": 194,
+        "professor": "GABRIEL VIEIRA MANDARINO (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 66
+    },
+    {
+        "id": 195,
+        "professor": "GABRIEL VIEIRA MANDARINO (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 66
+    },
+    {
+        "id": 196,
+        "professor": "GABRIEL VIEIRA MANDARINO (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 66
+    },
+    {
+        "id": 197,
+        "professor": "GABRIEL VIEIRA MANDARINO (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 66
+    },
+    {
+        "id": 198,
+        "professor": "GABRIEL VIEIRA MANDARINO (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 66
+    },
+    {
+        "id": 199,
+        "professor": "GABRIEL VIEIRA MANDARINO (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 66
+    },
+    {
+        "id": 200,
+        "professor": "GABRIEL VIEIRA MANDARINO (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 66
+    },
+    {
+        "id": 201,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 68
+    },
+    {
+        "id": 202,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 68
+    },
+    {
+        "id": 203,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 68
+    },
+    {
+        "id": 204,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 68
+    },
+    {
+        "id": 205,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 68
+    },
+    {
+        "id": 206,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 68
+    },
+    {
+        "id": 207,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 68
+    },
+    {
+        "id": 208,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 68
+    },
+    {
+        "id": 209,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 68
+    },
+    {
+        "id": 210,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 68
+    },
+    {
+        "id": 211,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 68
+    },
+    {
+        "id": 212,
+        "professor": "ROBSON ROCHA DE SOUZA JUNIOR (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 71
+    },
+    {
+        "id": 213,
+        "professor": "ROBSON ROCHA DE SOUZA JUNIOR (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 71
+    },
+    {
+        "id": 214,
+        "professor": "JOSE DE ARIMATEIA DIAS VALADAO (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 71
+    },
+    {
+        "id": 215,
+        "professor": "JOSE DE ARIMATEIA DIAS VALADAO (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 71
+    },
+    {
+        "id": 216,
+        "professor": "JOSE DE ARIMATEIA DIAS VALADAO (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 71
+    },
+    {
+        "id": 217,
+        "professor": "DEBORAH MARA SIADE BARBOSA (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 70
+    },
+    {
+        "id": 218,
+        "professor": "DEBORAH MARA SIADE BARBOSA (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 70
+    },
+    {
+        "id": 219,
+        "professor": "DEBORAH MARA SIADE BARBOSA (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 70
+    },
+    {
+        "id": 220,
+        "professor": "DEBORAH MARA SIADE BARBOSA (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 70
+    },
+    {
+        "id": 221,
+        "professor": "DEBORAH MARA SIADE BARBOSA (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 70
+    },
+    {
+        "id": 222,
+        "professor": "DEBORAH MARA SIADE BARBOSA (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 70
+    },
+    {
+        "id": 223,
+        "professor": "DEBORAH MARA SIADE BARBOSA (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 70
+    },
+    {
+        "id": 224,
+        "professor": "DEBORAH MARA SIADE BARBOSA (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 70
+    },
+    {
+        "id": 225,
+        "professor": "DEBORAH MARA SIADE BARBOSA (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 70
+    },
+    {
+        "id": 226,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 69
+    },
+    {
+        "id": 227,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 69
+    },
+    {
+        "id": 228,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 69
+    },
+    {
+        "id": 229,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 69
+    },
+    {
+        "id": 230,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 69
+    },
+    {
+        "id": 231,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 69
+    },
+    {
+        "id": 232,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 69
+    },
+    {
+        "id": 233,
+        "professor": "RENATO SILVERIO CAMPOS (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 69
+    },
+    {
+        "id": 234,
+        "professor": "()",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 69
+    },
+    {
+        "id": 235,
+        "professor": "()",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 69
+    },
+    {
+        "id": 236,
+        "professor": "()",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 69
+    },
+    {
+        "id": 237,
+        "professor": "()",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 69
+    },
+    {
+        "id": 238,
+        "professor": "JULIA MORETTO AMANCIO (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 73
+    },
+    {
+        "id": 239,
+        "professor": "MARCOS DE OLIVEIRA GARCIAS (DGA/ESAL)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 74
+    },
+    {
+        "id": 240,
+        "professor": "DENIS RENATO DE OLIVEIRA (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 72
+    },
+    {
+        "id": 241,
+        "professor": "DENIS RENATO DE OLIVEIRA (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 72
+    },
+    {
+        "id": 242,
+        "professor": "GLENER ALVARENGA MIZAEL (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 72
+    },
+    {
+        "id": 243,
+        "professor": "()",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 72
+    },
+    {
+        "id": 244,
+        "professor": "()",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 72
+    },
+    {
+        "id": 245,
+        "professor": "RAFAEL RODRIGUES DE CASTRO (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 75
+    },
+    {
+        "id": 246,
+        "professor": "DENISE APARECIDA HIPOLITO BORGES (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 75
+    },
+    {
+        "id": 247,
+        "professor": "DENISE APARECIDA HIPOLITO BORGES (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 75
+    },
+    {
+        "id": 248,
+        "professor": "WILIAN SOARES LACERDA (DAT/EENG)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 136
+    },
+    {
+        "id": 249,
+        "professor": "WILIAN SOARES LACERDA (DAT/EENG)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 136
+    },
+    {
+        "id": 250,
+        "professor": "WILIAN SOARES LACERDA (DAT/EENG)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 136
+    },
+    {
+        "id": 251,
+        "professor": "JOSE DE ARIMATEIA DIAS VALADAO (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 76
+    },
+    {
+        "id": 252,
+        "professor": "JOSE DE ARIMATEIA DIAS VALADAO (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 76
+    },
+    {
+        "id": 253,
+        "professor": "FILIPE MENDES MOTTA (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 76
+    },
+    {
+        "id": 254,
+        "professor": "FILIPE MENDES MOTTA (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 76
+    },
+    {
+        "id": 255,
+        "professor": "FILIPE MENDES MOTTA (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 76
+    },
+    {
+        "id": 256,
+        "professor": "FILIPE MENDES MOTTA (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 76
+    },
+    {
+        "id": 257,
+        "professor": "LUIZA AMALIA SOARES FRANKLIN (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 77
+    },
+    {
+        "id": 258,
+        "professor": "LUIZA AMALIA SOARES FRANKLIN (DAP/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 77
+    },
+    {
+        "id": 259,
+        "professor": "LUIZA AMALIA SOARES FRANKLIN (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 77
+    },
+    {
+        "id": 260,
+        "professor": "LUIZA AMALIA SOARES FRANKLIN (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 77
+    },
+    {
+        "id": 261,
+        "professor": "LUIZA AMALIA SOARES FRANKLIN (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 77
+    },
+    {
+        "id": 262,
+        "professor": "LUIZA AMALIA SOARES FRANKLIN (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 77
+    },
+    {
+        "id": 263,
+        "professor": "MAURICIO RONNY DE ALMEIDA SOUZA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 78
+    },
+    {
+        "id": 264,
+        "professor": "MAURICIO RONNY DE ALMEIDA SOUZA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14R1",
+        "disciplina_matriz_id": 78
+    },
+    {
+        "id": 265,
+        "professor": "MAURICIO RONNY DE ALMEIDA SOUZA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 78
+    },
+    {
+        "id": 266,
+        "professor": "MAURICIO RONNY DE ALMEIDA SOUZA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14R1",
+        "disciplina_matriz_id": 78
+    },
+    {
+        "id": 267,
+        "professor": "MAURICIO RONNY DE ALMEIDA SOUZA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 78
+    },
+    {
+        "id": 268,
+        "professor": "MAURICIO RONNY DE ALMEIDA SOUZA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14R1",
+        "disciplina_matriz_id": 78
+    },
+    {
+        "id": 269,
+        "professor": "RENATA LOPES ROSA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 19
+    },
+    {
+        "id": 270,
+        "professor": "RENATA LOPES ROSA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 19
+    },
+    {
+        "id": 271,
+        "professor": "RENATA LOPES ROSA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 19
+    },
+    {
+        "id": 272,
+        "professor": "RENATA LOPES ROSA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 19
+    },
+    {
+        "id": 273,
+        "professor": "RENATA LOPES ROSA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 19
+    },
+    {
+        "id": 274,
+        "professor": "RENATA LOPES ROSA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 19
+    },
+    {
+        "id": 275,
+        "professor": "BRUNO DA SILVA MACEDO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 19
+    },
+    {
+        "id": 276,
+        "professor": "BRUNO DA SILVA MACEDO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 19
+    },
+    {
+        "id": 277,
+        "professor": "BRUNO DA SILVA MACEDO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 19
+    },
+    {
+        "id": 278,
+        "professor": "RICARDO TERRA NUNES BUENO VILLELA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 148
+    },
+    {
+        "id": 279,
+        "professor": "RICARDO TERRA NUNES BUENO VILLELA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 148
+    },
+    {
+        "id": 280,
+        "professor": "RICARDO TERRA NUNES BUENO VILLELA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 148
+    },
+    {
+        "id": 281,
+        "professor": "RICARDO TERRA NUNES BUENO VILLELA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 148
+    },
+    {
+        "id": 282,
+        "professor": "LUIZ HENRIQUE ANDRADE CORREIA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 175
+    },
+    {
+        "id": 283,
+        "professor": "LUIZ HENRIQUE ANDRADE CORREIA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 175
+    },
+    {
+        "id": 284,
+        "professor": "LUIZ HENRIQUE ANDRADE CORREIA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 175
+    },
+    {
+        "id": 285,
+        "professor": "AHMED ALI ABDALLA ESMIN (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 27
+    },
+    {
+        "id": 286,
+        "professor": "AHMED ALI ABDALLA ESMIN (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 27
+    },
+    {
+        "id": 287,
+        "professor": "AHMED ALI ABDALLA ESMIN (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 27
+    },
+    {
+        "id": 288,
+        "professor": "AHMED ALI ABDALLA ESMIN (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 27
+    },
+    {
+        "id": 289,
+        "professor": "AHMED ALI ABDALLA ESMIN (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 27
+    },
+    {
+        "id": 290,
+        "professor": "AHMED ALI ABDALLA ESMIN (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 27
+    },
+    {
+        "id": 291,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 24
+    },
+    {
+        "id": 292,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 24
+    },
+    {
+        "id": 293,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 24
+    },
+    {
+        "id": 294,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22B",
+        "disciplina_matriz_id": 24
+    },
+    {
+        "id": 295,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 24
+    },
+    {
+        "id": 296,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 24
+    },
+    {
+        "id": 297,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 24
+    },
+    {
+        "id": 298,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22B",
+        "disciplina_matriz_id": 24
+    },
+    {
+        "id": 299,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 24
+    },
+    {
+        "id": 300,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 24
+    },
+    {
+        "id": 301,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 24
+    },
+    {
+        "id": 302,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22B",
+        "disciplina_matriz_id": 24
+    },
+    {
+        "id": 303,
+        "professor": "ANDRE DE LIMA SALGADO (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 28
+    },
+    {
+        "id": 304,
+        "professor": "ANDRE DE LIMA SALGADO (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 28
+    },
+    {
+        "id": 305,
+        "professor": "ANDRE DE LIMA SALGADO (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 28
+    },
+    {
+        "id": 306,
+        "professor": "ANDRE DE LIMA SALGADO (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 28
+    },
+    {
+        "id": 307,
+        "professor": "ANDRE DE LIMA SALGADO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 28
+    },
+    {
+        "id": 308,
+        "professor": "ANDRE DE LIMA SALGADO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 28
+    },
+    {
+        "id": 309,
+        "professor": "ANDRE DE LIMA SALGADO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14B",
+        "disciplina_matriz_id": 28
+    },
+    {
+        "id": 310,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 25
+    },
+    {
+        "id": 311,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 25
+    },
+    {
+        "id": 312,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 25
+    },
+    {
+        "id": 313,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 25
+    },
+    {
+        "id": 314,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 25
+    },
+    {
+        "id": 315,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 25
+    },
+    {
+        "id": 316,
+        "professor": "JOHNATAN ALVES DE OLIVEIRA (ICTIN)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 29
+    },
+    {
+        "id": 317,
+        "professor": "JOHNATAN ALVES DE OLIVEIRA (ICTIN)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 29
+    },
+    {
+        "id": 318,
+        "professor": "ANDRE GRUTZMANN (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 29
+    },
+    {
+        "id": 319,
+        "professor": "ANDRE GRUTZMANN (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 29
+    },
+    {
+        "id": 320,
+        "professor": "ANDRE GRUTZMANN (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 29
+    },
+    {
+        "id": 321,
+        "professor": "ANDRE GRUTZMANN (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 29
+    },
+    {
+        "id": 322,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 141
+    },
+    {
+        "id": 323,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 141
+    },
+    {
+        "id": 324,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 141
+    },
+    {
+        "id": 325,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 141
+    },
+    {
+        "id": 326,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 141
+    },
+    {
+        "id": 327,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 141
+    },
+    {
+        "id": 328,
+        "professor": "RAMON GOMES COSTA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 159
+    },
+    {
+        "id": 329,
+        "professor": "RAMON GOMES COSTA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 159
+    },
+    {
+        "id": 330,
+        "professor": "RAMON GOMES COSTA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 159
+    },
+    {
+        "id": 331,
+        "professor": "RAMON GOMES COSTA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 159
+    },
+    {
+        "id": 332,
+        "professor": "RAMON GOMES COSTA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 159
+    },
+    {
+        "id": 333,
+        "professor": "RAMON GOMES COSTA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 159
+    },
+    {
+        "id": 334,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 153
+    },
+    {
+        "id": 335,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 153
+    },
+    {
+        "id": 336,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 153
+    },
+    {
+        "id": 337,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 153
+    },
+    {
+        "id": 338,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 153
+    },
+    {
+        "id": 339,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 153
+    },
+    {
+        "id": 340,
+        "professor": "JOHNATAN ALVES DE OLIVEIRA (ICTIN)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 154
+    },
+    {
+        "id": 341,
+        "professor": "JOHNATAN ALVES DE OLIVEIRA (ICTIN)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 154
+    },
+    {
+        "id": 342,
+        "professor": "ANTONIO MARIA PEREIRA DE RESENDE (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 154
+    },
+    {
+        "id": 343,
+        "professor": "ANTONIO MARIA PEREIRA DE RESENDE (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 154
+    },
+    {
+        "id": 344,
+        "professor": "ANTONIO MARIA PEREIRA DE RESENDE (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 154
+    },
+    {
+        "id": 345,
+        "professor": "ANTONIO MARIA PEREIRA DE RESENDE (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 154
+    },
+    {
+        "id": 346,
+        "professor": "DÉBORA ROSSINI MARTINS CARDOSO (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 149
+    },
+    {
+        "id": 347,
+        "professor": "DÉBORA ROSSINI MARTINS CARDOSO (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 149
+    },
+    {
+        "id": 348,
+        "professor": "DAVID AUGUSTO RIBEIRO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 149
+    },
+    {
+        "id": 349,
+        "professor": "MAYRON CESAR DE OLIVEIRA MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 106
+    },
+    {
+        "id": 350,
+        "professor": "MAYRON CESAR DE OLIVEIRA MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 106
+    },
+    {
+        "id": 351,
+        "professor": "MAYRON CESAR DE OLIVEIRA MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 106
+    },
+    {
+        "id": 352,
+        "professor": "ANDRE PIMENTA FREIRE (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 155
+    },
+    {
+        "id": 353,
+        "professor": "ANDRE PIMENTA FREIRE (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 155
+    },
+    {
+        "id": 354,
+        "professor": "ANDRE PIMENTA FREIRE (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 155
+    },
+    {
+        "id": 355,
+        "professor": "ANDRE PIMENTA FREIRE (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 155
+    },
+    {
+        "id": 356,
+        "professor": "ANDRE PIMENTA FREIRE (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 155
+    },
+    {
+        "id": 357,
+        "professor": "ANDRE PIMENTA FREIRE (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 155
+    },
+    {
+        "id": 358,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 166
+    },
+    {
+        "id": 359,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 166
+    },
+    {
+        "id": 360,
+        "professor": "ANDRE GRUTZMANN (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 166
+    },
+    {
+        "id": 361,
+        "professor": "ANDRE GRUTZMANN (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 166
+    },
+    {
+        "id": 362,
+        "professor": "ANDRE GRUTZMANN (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 166
+    },
+    {
+        "id": 363,
+        "professor": "ANDRE GRUTZMANN (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 166
+    },
+    {
+        "id": 364,
+        "professor": "ANDRE PIMENTA FREIRE (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 107
+    },
+    {
+        "id": 365,
+        "professor": "ANDRE PIMENTA FREIRE (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 107
+    },
+    {
+        "id": 366,
+        "professor": "ANDRE PIMENTA FREIRE (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 108
+    },
+    {
+        "id": 367,
+        "professor": "ANDRE PIMENTA FREIRE (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 108
+    },
+    {
+        "id": 368,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 167
+    },
+    {
+        "id": 369,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 167
+    },
+    {
+        "id": 370,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 167
+    },
+    {
+        "id": 371,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 167
+    },
+    {
+        "id": 372,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 167
+    },
+    {
+        "id": 373,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 167
+    },
+    {
+        "id": 374,
+        "professor": "HEITOR AUGUSTUS XAVIER COSTA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 168
+    },
+    {
+        "id": 375,
+        "professor": "HEITOR AUGUSTUS XAVIER COSTA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 168
+    },
+    {
+        "id": 376,
+        "professor": "HEITOR AUGUSTUS XAVIER COSTA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 168
+    },
+    {
+        "id": 377,
+        "professor": "RAFAEL SERAPILHA DURELLI (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 137
+    },
+    {
+        "id": 378,
+        "professor": "RAFAEL SERAPILHA DURELLI (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 137
+    },
+    {
+        "id": 379,
+        "professor": "RAFAEL SERAPILHA DURELLI (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 137
+    },
+    {
+        "id": 380,
+        "professor": "RAFAEL SERAPILHA DURELLI (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 137
+    },
+    {
+        "id": 381,
+        "professor": "RAFAEL SERAPILHA DURELLI (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 137
+    },
+    {
+        "id": 382,
+        "professor": "RAFAEL SERAPILHA DURELLI (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 137
+    },
+    {
+        "id": 383,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 160
+    },
+    {
+        "id": 384,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 160
+    },
+    {
+        "id": 385,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 160
+    },
+    {
+        "id": 386,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 160
+    },
+    {
+        "id": 387,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 160
+    },
+    {
+        "id": 388,
+        "professor": "PAULO AFONSO PARREIRA JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 160
+    },
+    {
+        "id": 389,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 161
+    },
+    {
+        "id": 390,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 161
+    },
+    {
+        "id": 391,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 161
+    },
+    {
+        "id": 392,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 161
+    },
+    {
+        "id": 393,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 161
+    },
+    {
+        "id": 394,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 161
+    },
+    {
+        "id": 395,
+        "professor": "RICARDO TERRA NUNES BUENO VILLELA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 118
+    },
+    {
+        "id": 396,
+        "professor": "RICARDO TERRA NUNES BUENO VILLELA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 118
+    },
+    {
+        "id": 397,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 120
+    },
+    {
+        "id": 398,
+        "professor": "JOSE MONSERRAT NETO (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 120
+    },
+    {
+        "id": 399,
+        "professor": "VINICIUS VITOR DOS SANTOS DIAS (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 162
+    },
+    {
+        "id": 400,
+        "professor": "VINICIUS VITOR DOS SANTOS DIAS (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 162
+    },
+    {
+        "id": 401,
+        "professor": "VINICIUS VITOR DOS SANTOS DIAS (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 162
+    },
+    {
+        "id": 402,
+        "professor": "VINICIUS VITOR DOS SANTOS DIAS (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 162
+    },
+    {
+        "id": 403,
+        "professor": "VINICIUS VITOR DOS SANTOS DIAS (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 162
+    },
+    {
+        "id": 404,
+        "professor": "VINICIUS VITOR DOS SANTOS DIAS (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 162
+    },
+    {
+        "id": 405,
+        "professor": "MAYRON CESAR DE OLIVEIRA MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 150
+    },
+    {
+        "id": 406,
+        "professor": "MAYRON CESAR DE OLIVEIRA MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 150
+    },
+    {
+        "id": 407,
+        "professor": "MAYRON CESAR DE OLIVEIRA MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 150
+    },
+    {
+        "id": 408,
+        "professor": "MAURICIO RONNY DE ALMEIDA SOUZA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 274
+    },
+    {
+        "id": 409,
+        "professor": "MAURICIO RONNY DE ALMEIDA SOUZA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 274
+    },
+    {
+        "id": 410,
+        "professor": "MAURICIO RONNY DE ALMEIDA SOUZA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 274
+    },
+    {
+        "id": 411,
+        "professor": "DENILSON ALVES PEREIRA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 156
+    },
+    {
+        "id": 412,
+        "professor": "DENILSON ALVES PEREIRA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 156
+    },
+    {
+        "id": 413,
+        "professor": "DENILSON ALVES PEREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 156
+    },
+    {
+        "id": 414,
+        "professor": "DENILSON ALVES PEREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 156
+    },
+    {
+        "id": 415,
+        "professor": "DENILSON ALVES PEREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 156
+    },
+    {
+        "id": 416,
+        "professor": "DENILSON ALVES PEREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 156
+    },
+    {
+        "id": 417,
+        "professor": "MAURICIO RONNY DE ALMEIDA SOUZA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 293
+    },
+    {
+        "id": 418,
+        "professor": "MAURICIO RONNY DE ALMEIDA SOUZA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 293
+    },
+    {
+        "id": 419,
+        "professor": "MAURICIO RONNY DE ALMEIDA SOUZA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 293
+    },
+    {
+        "id": 420,
+        "professor": "RAFAEL SERAPILHA DURELLI (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 294
+    },
+    {
+        "id": 421,
+        "professor": "RAFAEL SERAPILHA DURELLI (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 294
+    },
+    {
+        "id": 422,
+        "professor": "RAFAEL SERAPILHA DURELLI (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 294
+    },
+    {
+        "id": 423,
+        "professor": "DEMOSTENES ZEGARRA RODRIGUEZ (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 199
+    },
+    {
+        "id": 424,
+        "professor": "DEMOSTENES ZEGARRA RODRIGUEZ (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 199
+    },
+    {
+        "id": 425,
+        "professor": "RAFAEL SERAPILHA DURELLI (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 200
+    },
+    {
+        "id": 426,
+        "professor": "RAFAEL SERAPILHA DURELLI (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 200
+    },
+    {
+        "id": 427,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 201
+    },
+    {
+        "id": 428,
+        "professor": "HERMES PIMENTA DE MORAES JUNIOR (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 201
+    },
+    {
+        "id": 429,
+        "professor": "DENILSON ALVES PEREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 204
+    },
+    {
+        "id": 430,
+        "professor": "DENILSON ALVES PEREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 204
+    },
+    {
+        "id": 431,
+        "professor": "VINICIUS VITOR DOS SANTOS DIAS (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 203
+    },
+    {
+        "id": 432,
+        "professor": "VINICIUS VITOR DOS SANTOS DIAS (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 203
+    },
+    {
+        "id": 433,
+        "professor": "VINICIUS VITOR DOS SANTOS DIAS (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 203
+    },
+    {
+        "id": 434,
+        "professor": "VINICIUS VITOR DOS SANTOS DIAS (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 203
+    },
+    {
+        "id": 435,
+        "professor": "THOMAZ CHAVES DE ANDRADE OLIVEIRA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 202
+    },
+    {
+        "id": 436,
+        "professor": "THOMAZ CHAVES DE ANDRADE OLIVEIRA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 202
+    },
+    {
+        "id": 437,
+        "professor": "THOMAZ CHAVES DE ANDRADE OLIVEIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 202
+    },
+    {
+        "id": 438,
+        "professor": "THOMAZ CHAVES DE ANDRADE OLIVEIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 202
+    },
+    {
+        "id": 439,
+        "professor": "THOMAZ CHAVES DE ANDRADE OLIVEIRA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 202
+    },
+    {
+        "id": 440,
+        "professor": "THOMAZ CHAVES DE ANDRADE OLIVEIRA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 202
+    },
+    {
+        "id": 441,
+        "professor": "FLAVIO FONTENELLE LOQUE (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "25A",
+        "disciplina_matriz_id": 242
+    },
+    {
+        "id": 442,
+        "professor": "FLAVIO FONTENELLE LOQUE (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 242
+    },
+    {
+        "id": 443,
+        "professor": "FLAVIO FONTENELLE LOQUE (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 242
+    },
+    {
+        "id": 444,
+        "professor": "DIEGO RODSTEIN RODRIGUES (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "25A",
+        "disciplina_matriz_id": 242
+    },
+    {
+        "id": 445,
+        "professor": "DIEGO RODSTEIN RODRIGUES (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 242
+    },
+    {
+        "id": 446,
+        "professor": "DIEGO RODSTEIN RODRIGUES (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 242
+    },
+    {
+        "id": 447,
+        "professor": "DIEGO RODSTEIN RODRIGUES (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "25A",
+        "disciplina_matriz_id": 242
+    },
+    {
+        "id": 448,
+        "professor": "DIEGO RODSTEIN RODRIGUES (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 242
+    },
+    {
+        "id": 449,
+        "professor": "DIEGO RODSTEIN RODRIGUES (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 242
+    },
+    {
+        "id": 450,
+        "professor": "RENATO FERREIRA DE SOUZA (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "23A",
+        "disciplina_matriz_id": 367
+    },
+    {
+        "id": 451,
+        "professor": "RENATO FERREIRA DE SOUZA (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 367
+    },
+    {
+        "id": 452,
+        "professor": "RENATO FERREIRA DE SOUZA (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "23A",
+        "disciplina_matriz_id": 367
+    },
+    {
+        "id": 453,
+        "professor": "RENATO FERREIRA DE SOUZA (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 367
+    },
+    {
+        "id": 454,
+        "professor": "RENATO FERREIRA DE SOUZA (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "23A",
+        "disciplina_matriz_id": 367
+    },
+    {
+        "id": 455,
+        "professor": "RENATO FERREIRA DE SOUZA (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 367
+    },
+    {
+        "id": 456,
+        "professor": "ANDRE LUIZ BATISTON (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 368
+    },
+    {
+        "id": 457,
+        "professor": "DIEGO RODSTEIN RODRIGUES (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 368
+    },
+    {
+        "id": 458,
+        "professor": "DIEGO RODSTEIN RODRIGUES (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 368
+    },
+    {
+        "id": 459,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 460,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 461,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 462,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 463,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "25A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 464,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 465,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 466,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "43A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 467,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 468,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 469,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 470,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 471,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 472,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 473,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "25A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 474,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 475,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 476,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "43A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 477,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 478,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 479,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 480,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 481,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 482,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 483,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "25A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 484,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 485,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 486,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "43A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 487,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 488,
+        "professor": "VERA SIMONE SCHAEFER KALSING (DCH/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 243
+    },
+    {
+        "id": 489,
+        "professor": "GABRIELA SERENINI PRADO SANTOS SALGADO (DED/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "15A",
+        "disciplina_matriz_id": 122
+    },
+    {
+        "id": 490,
+        "professor": "GABRIELA SERENINI PRADO SANTOS SALGADO (DED/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 122
+    },
+    {
+        "id": 491,
+        "professor": "GABRIELA SERENINI PRADO SANTOS SALGADO (DED/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "56A",
+        "disciplina_matriz_id": 122
+    },
+    {
+        "id": 492,
+        "professor": "GABRIELA SERENINI PRADO SANTOS SALGADO (DED/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "57A",
+        "disciplina_matriz_id": 122
+    },
+    {
+        "id": 493,
+        "professor": "GABRIELA SERENINI PRADO SANTOS SALGADO (DED/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "15A",
+        "disciplina_matriz_id": 122
+    },
+    {
+        "id": 494,
+        "professor": "GABRIELA SERENINI PRADO SANTOS SALGADO (DED/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 122
+    },
+    {
+        "id": 495,
+        "professor": "GABRIELA SERENINI PRADO SANTOS SALGADO (DED/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "57A",
+        "disciplina_matriz_id": 122
+    },
+    {
+        "id": 496,
+        "professor": "TALES DOUGLAS MOREIRA NOGUEIRA (DED/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "15A",
+        "disciplina_matriz_id": 122
+    },
+    {
+        "id": 497,
+        "professor": "TALES DOUGLAS MOREIRA NOGUEIRA (DED/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 122
+    },
+    {
+        "id": 498,
+        "professor": "TALES DOUGLAS MOREIRA NOGUEIRA (DED/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "25A",
+        "disciplina_matriz_id": 122
+    },
+    {
+        "id": 499,
+        "professor": "PAULA VIEIRA TELES (DIR/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 253
+    },
+    {
+        "id": 500,
+        "professor": "PAULA VIEIRA TELES (DIR/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 253
+    },
+    {
+        "id": 501,
+        "professor": "PAULA VIEIRA TELES (DIR/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 253
+    },
+    {
+        "id": 502,
+        "professor": "PAULA VIEIRA TELES (DIR/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 253
+    },
+    {
+        "id": 503,
+        "professor": "JOSE CARLOS MARTINS DO NASCIMENTO (DIR/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 253
+    },
+    {
+        "id": 504,
+        "professor": "JOSE CARLOS MARTINS DO NASCIMENTO (DIR/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 253
+    },
+    {
+        "id": 505,
+        "professor": "CAMILA SIMOES ROSA (DED/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "13A",
+        "disciplina_matriz_id": 124
+    },
+    {
+        "id": 506,
+        "professor": "CAMILA SIMOES ROSA (DED/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "15A",
+        "disciplina_matriz_id": 124
+    },
+    {
+        "id": 507,
+        "professor": "CAMILA SIMOES ROSA (DED/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "20A",
+        "disciplina_matriz_id": 124
+    },
+    {
+        "id": 508,
+        "professor": "CAMILA SIMOES ROSA (DED/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "36A",
+        "disciplina_matriz_id": 124
+    },
+    {
+        "id": 509,
+        "professor": "CAMILA SIMOES ROSA (DED/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "13A",
+        "disciplina_matriz_id": 124
+    },
+    {
+        "id": 510,
+        "professor": "CAMILA SIMOES ROSA (DED/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "15A",
+        "disciplina_matriz_id": 124
+    },
+    {
+        "id": 511,
+        "professor": "CAMILA SIMOES ROSA (DED/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "20A",
+        "disciplina_matriz_id": 124
+    },
+    {
+        "id": 512,
+        "professor": "CAMILA SIMOES ROSA (DED/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "36A",
+        "disciplina_matriz_id": 124
+    },
+    {
+        "id": 513,
+        "professor": "CAMILA SIMOES ROSA (DED/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "13A",
+        "disciplina_matriz_id": 124
+    },
+    {
+        "id": 514,
+        "professor": "CAMILA SIMOES ROSA (DED/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "15A",
+        "disciplina_matriz_id": 124
+    },
+    {
+        "id": 515,
+        "professor": "CAMILA SIMOES ROSA (DED/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "20A",
+        "disciplina_matriz_id": 124
+    },
+    {
+        "id": 516,
+        "professor": "CAMILA SIMOES ROSA (DED/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "36A",
+        "disciplina_matriz_id": 124
+    },
+    {
+        "id": 517,
+        "professor": "ANA LUIZA GARCIA CAMPOS (DIR/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "12A",
+        "disciplina_matriz_id": 372
+    },
+    {
+        "id": 518,
+        "professor": "ANA LUIZA GARCIA CAMPOS (DIR/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 372
+    },
+    {
+        "id": 519,
+        "professor": "ANA LUIZA GARCIA CAMPOS (DIR/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 372
+    },
+    {
+        "id": 520,
+        "professor": "ANA LUIZA GARCIA CAMPOS (DIR/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "12A",
+        "disciplina_matriz_id": 372
+    },
+    {
+        "id": 521,
+        "professor": "ANA LUIZA GARCIA CAMPOS (DIR/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 372
+    },
+    {
+        "id": 522,
+        "professor": "ANA LUIZA GARCIA CAMPOS (DIR/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 372
+    },
+    {
+        "id": 523,
+        "professor": "ANA LUIZA GARCIA CAMPOS (DIR/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "12A",
+        "disciplina_matriz_id": 372
+    },
+    {
+        "id": 524,
+        "professor": "ANA LUIZA GARCIA CAMPOS (DIR/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 372
+    },
+    {
+        "id": 525,
+        "professor": "ANA LUIZA GARCIA CAMPOS (DIR/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 372
+    },
+    {
+        "id": 526,
+        "professor": "PEDRO IVO RIBEIRO DINIZ (DIR/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "27A",
+        "disciplina_matriz_id": 374
+    },
+    {
+        "id": 527,
+        "professor": "PAULA VIEIRA TELES (DIR/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 254
+    },
+    {
+        "id": 528,
+        "professor": "PAULA VIEIRA TELES (DIR/FCSA)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 254
+    },
+    {
+        "id": 529,
+        "professor": "PAULA VIEIRA TELES (DIR/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 254
+    },
+    {
+        "id": 530,
+        "professor": "PAULA VIEIRA TELES (DIR/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 254
+    },
+    {
+        "id": 531,
+        "professor": "PAULA VIEIRA TELES (DIR/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 254
+    },
+    {
+        "id": 532,
+        "professor": "PAULA VIEIRA TELES (DIR/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 254
+    },
+    {
+        "id": 533,
+        "professor": "JANINE MARIA ROCHA DA SILVA (DEL/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 255
+    },
+    {
+        "id": 534,
+        "professor": "JANINE MARIA ROCHA DA SILVA (DEL/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 255
+    },
+    {
+        "id": 535,
+        "professor": "JANINE MARIA ROCHA DA SILVA (DEL/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 255
+    },
+    {
+        "id": 536,
+        "professor": "ISABEL CRISTINA RODRIGUES FERREIRA (DEL/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "25A",
+        "disciplina_matriz_id": 126
+    },
+    {
+        "id": 537,
+        "professor": "ANA CAROLINA PAIS (DEL/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "56A",
+        "disciplina_matriz_id": 127
+    },
+    {
+        "id": 538,
+        "professor": "ANA CAROLINA PAIS (DEL/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "57A",
+        "disciplina_matriz_id": 127
+    },
+    {
+        "id": 539,
+        "professor": "ISABEL CRISTINA RODRIGUES FERREIRA (DEL/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "25A",
+        "disciplina_matriz_id": 127
+    },
+    {
+        "id": 540,
+        "professor": "ANA CAROLINA PAIS (DEL/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "INT2",
+        "disciplina_matriz_id": 128
+    },
+    {
+        "id": 541,
+        "professor": "ANA CAROLINA PAIS (DEL/FAELCH)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "INT4",
+        "disciplina_matriz_id": 128
+    },
+    {
+        "id": 542,
+        "professor": "JAMILA VIEGAS RODRIGUES (DEL/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "INT2",
+        "disciplina_matriz_id": 128
+    },
+    {
+        "id": 543,
+        "professor": "JAMILA VIEGAS RODRIGUES (DEL/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "INT3",
+        "disciplina_matriz_id": 128
+    },
+    {
+        "id": 544,
+        "professor": "JAMILA VIEGAS RODRIGUES (DEL/FAELCH)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "INT4",
+        "disciplina_matriz_id": 128
+    },
+    {
+        "id": 545,
+        "professor": "JAMILA VIEGAS RODRIGUES (DEL/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "INT2",
+        "disciplina_matriz_id": 128
+    },
+    {
+        "id": 546,
+        "professor": "JAMILA VIEGAS RODRIGUES (DEL/FAELCH)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "INT4",
+        "disciplina_matriz_id": 128
+    },
+    {
+        "id": 547,
+        "professor": "ADRIELE APARECIDA PEREIRA (DES/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 9
+    },
+    {
+        "id": 548,
+        "professor": "ADRIELE APARECIDA PEREIRA (DES/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 9
+    },
+    {
+        "id": 549,
+        "professor": "MARIANA RESENDE (DES/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 9
+    },
+    {
+        "id": 550,
+        "professor": "MARIANA RESENDE (DES/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 9
+    },
+    {
+        "id": 551,
+        "professor": "IZABELA REGINA CARDOSO DE OLIVEIRA (DES/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 9
+    },
+    {
+        "id": 552,
+        "professor": "IZABELA REGINA CARDOSO DE OLIVEIRA (DES/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "26A",
+        "disciplina_matriz_id": 9
+    },
+    {
+        "id": 553,
+        "professor": "NILMAR DIOGO DOS REIS (DGA/ESAL)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 10
+    },
+    {
+        "id": 554,
+        "professor": "NILMAR DIOGO DOS REIS (DGA/ESAL)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 10
+    },
+    {
+        "id": 555,
+        "professor": "TOMAS DIAS SANT ANA (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 10
+    },
+    {
+        "id": 556,
+        "professor": "TOMAS DIAS SANT ANA (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 10
+    },
+    {
+        "id": 557,
+        "professor": "TOMAS DIAS SANT ANA (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 10
+    },
+    {
+        "id": 558,
+        "professor": "TOMAS DIAS SANT ANA (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "9A",
+        "disciplina_matriz_id": 10
+    },
+    {
+        "id": 559,
+        "professor": "NILMAR DIOGO DOS REIS (DGA/ESAL)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 143
+    },
+    {
+        "id": 560,
+        "professor": "TOMAS DIAS SANT ANA (DAP/FCSA)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 143
+    },
+    {
+        "id": 561,
+        "professor": "TOMAS DIAS SANT ANA (DAP/FCSA)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 143
+    },
+    {
+        "id": 562,
+        "professor": "JOSE ALVES OLIVEIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "15A",
+        "disciplina_matriz_id": 4
+    },
+    {
+        "id": 563,
+        "professor": "JOSE ALVES OLIVEIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "18A",
+        "disciplina_matriz_id": 4
+    },
+    {
+        "id": 564,
+        "professor": "JOSE ALVES OLIVEIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 4
+    },
+    {
+        "id": 565,
+        "professor": "JOSE ALVES OLIVEIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "15A",
+        "disciplina_matriz_id": 4
+    },
+    {
+        "id": 566,
+        "professor": "JOSE ALVES OLIVEIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "18A",
+        "disciplina_matriz_id": 4
+    },
+    {
+        "id": 567,
+        "professor": "JOSE ALVES OLIVEIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 4
+    },
+    {
+        "id": 568,
+        "professor": "JOSE ALVES OLIVEIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "15A",
+        "disciplina_matriz_id": 4
+    },
+    {
+        "id": 569,
+        "professor": "JOSE ALVES OLIVEIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "18A",
+        "disciplina_matriz_id": 4
+    },
+    {
+        "id": 570,
+        "professor": "JOSE ALVES OLIVEIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "24A",
+        "disciplina_matriz_id": 4
+    },
+    {
+        "id": 571,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 572,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 573,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "13A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 574,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 575,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "21A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 576,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 577,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 578,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "5B",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 579,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 580,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 581,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "13A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 582,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 583,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "21A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 584,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 585,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 586,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 587,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 588,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "13A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 589,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 590,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "21A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 591,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 592,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 131
+    },
+    {
+        "id": 593,
+        "professor": "JONAS LAERTE ANSONI (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 264
+    },
+    {
+        "id": 594,
+        "professor": "JONAS LAERTE ANSONI (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 264
+    },
+    {
+        "id": 595,
+        "professor": "JAMIL GOMES DE ABREU JUNIOR (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 264
+    },
+    {
+        "id": 596,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 597,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 598,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "15A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 599,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "18A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 600,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 601,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 602,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 603,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 604,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "15A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 605,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "18A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 606,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 607,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 608,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 609,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 610,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "15A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 611,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "18A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 612,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 613,
+        "professor": "FERNANDO LOURENCO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 132
+    },
+    {
+        "id": 614,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 615,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 616,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 617,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "21A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 618,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 619,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 620,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "46A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 621,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "49A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 622,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "54A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 623,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "59A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 624,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 625,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "60A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 626,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "61A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 627,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 628,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 629,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 630,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "21A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 631,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 632,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 633,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "46A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 634,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "49A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 635,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "54A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 636,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "59A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 637,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 638,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "60A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 639,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "61A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 640,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 641,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 642,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 643,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "21A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 644,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 645,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 646,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "46A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 647,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "49A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 648,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "54A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 649,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "59A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 650,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 651,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "60A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 652,
+        "professor": "ELIZA MARIA FERREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "61A",
+        "disciplina_matriz_id": 130
+    },
+    {
+        "id": 653,
+        "professor": "()",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "23A",
+        "disciplina_matriz_id": 381
+    },
+    {
+        "id": 654,
+        "professor": "OSNEL BROCHE CRISTO (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 144
+    },
+    {
+        "id": 655,
+        "professor": "OSNEL BROCHE CRISTO (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 144
+    },
+    {
+        "id": 656,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 144
+    },
+    {
+        "id": 657,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 144
+    },
+    {
+        "id": 658,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 144
+    },
+    {
+        "id": 659,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 144
+    },
+    {
+        "id": 660,
+        "professor": "RAMON GOMES COSTA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 169
+    },
+    {
+        "id": 661,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 169
+    },
+    {
+        "id": 662,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 169
+    },
+    {
+        "id": 663,
+        "professor": "RAMON GOMES COSTA (DCC/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 296
+    },
+    {
+        "id": 664,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 296
+    },
+    {
+        "id": 665,
+        "professor": "RENATA TELES MOREIRA (DCC/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "14A",
+        "disciplina_matriz_id": 296
+    },
+    {
+        "id": 666,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 667,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 668,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "13A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 669,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 670,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "21A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 671,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 672,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 673,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "3B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 674,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "3C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 675,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "46A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 676,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "46B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 677,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "46C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 678,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "46R1",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 679,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "46R2",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 680,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "46R3",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 681,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "49A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 682,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "49B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 683,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "49C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 684,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "54A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 685,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "54B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 686,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "54C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 687,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "59A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 688,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 689,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "5B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 690,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "5C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 691,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "60A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 692,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "61A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 693,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "61B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 694,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "61C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 695,
+        "professor": "ANDREZA CRISTINA BEEZAO MOREIRA (DMM/ICET)",
+        "periodo_letivo": "2026/1",
+        "codigo_turma": "TE",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 696,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 697,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 698,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "13A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 699,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 700,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "21A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 701,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 702,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 703,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "3B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 704,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "3C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 705,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "46A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 706,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "46B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 707,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "46C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 708,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "46R1",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 709,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "46R2",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 710,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "46R3",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 711,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "49A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 712,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "49B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 713,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "49C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 714,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "54A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 715,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "54B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 716,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "54C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 717,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "59A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 718,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 719,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "5B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 720,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "5C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 721,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "60A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 722,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "61A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 723,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "61B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 724,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "61C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 725,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "TE",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 726,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/2",
+        "codigo_turma": "TE",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 727,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "10A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 728,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "11A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 729,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "13A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 730,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "19A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 731,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "21A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 732,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "22A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 733,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "3A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 734,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "3B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 735,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "3C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 736,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "46A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 737,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "46B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 738,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "46C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 739,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "46R1",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 740,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "46R2",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 741,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "46R3",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 742,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "49A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 743,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "49B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 744,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "49C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 745,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "54A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 746,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "54B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 747,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "54C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 748,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "59A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 749,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "59B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 750,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "59C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 751,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "5A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 752,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "5B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 753,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "5C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 754,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "60A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 755,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "60B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 756,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "60C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 757,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "61A",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 758,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "61B",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 759,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "61C",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 760,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "TE",
+        "disciplina_matriz_id": 5
+    },
+    {
+        "id": 761,
+        "professor": "JAILTON VIANA DA CONCEICAO (DMM/ICET)",
+        "periodo_letivo": "2025/1",
+        "codigo_turma": "TE",
+        "disciplina_matriz_id": 5
+    }
+]

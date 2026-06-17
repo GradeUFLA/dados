@@ -1,0 +1,1418 @@
+[
+    {
+        "id": 1,
+        "matriz_disciplina_id": 6,
+        "requisito_matriz_disciplina_id": 1,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 2,
+        "matriz_disciplina_id": 9,
+        "requisito_matriz_disciplina_id": 5,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 3,
+        "matriz_disciplina_id": 12,
+        "requisito_matriz_disciplina_id": 1,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 4,
+        "matriz_disciplina_id": 12,
+        "requisito_matriz_disciplina_id": 6,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 5,
+        "matriz_disciplina_id": 14,
+        "requisito_matriz_disciplina_id": 6,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 6,
+        "matriz_disciplina_id": 15,
+        "requisito_matriz_disciplina_id": 6,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 7,
+        "matriz_disciplina_id": 16,
+        "requisito_matriz_disciplina_id": 12,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 8,
+        "matriz_disciplina_id": 16,
+        "requisito_matriz_disciplina_id": 6,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 9,
+        "matriz_disciplina_id": 17,
+        "requisito_matriz_disciplina_id": 7,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 10,
+        "matriz_disciplina_id": 17,
+        "requisito_matriz_disciplina_id": 14,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 11,
+        "matriz_disciplina_id": 18,
+        "requisito_matriz_disciplina_id": 15,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 12,
+        "matriz_disciplina_id": 19,
+        "requisito_matriz_disciplina_id": 6,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 13,
+        "matriz_disciplina_id": 19,
+        "requisito_matriz_disciplina_id": 8,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 14,
+        "matriz_disciplina_id": 20,
+        "requisito_matriz_disciplina_id": 15,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 15,
+        "matriz_disciplina_id": 21,
+        "requisito_matriz_disciplina_id": 2,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 16,
+        "matriz_disciplina_id": 22,
+        "requisito_matriz_disciplina_id": 15,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 17,
+        "matriz_disciplina_id": 23,
+        "requisito_matriz_disciplina_id": 18,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 18,
+        "matriz_disciplina_id": 24,
+        "requisito_matriz_disciplina_id": 8,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 19,
+        "matriz_disciplina_id": 24,
+        "requisito_matriz_disciplina_id": 19,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 20,
+        "matriz_disciplina_id": 25,
+        "requisito_matriz_disciplina_id": 15,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 21,
+        "matriz_disciplina_id": 26,
+        "requisito_matriz_disciplina_id": 2,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 22,
+        "matriz_disciplina_id": 27,
+        "requisito_matriz_disciplina_id": 14,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 23,
+        "matriz_disciplina_id": 28,
+        "requisito_matriz_disciplina_id": 19,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 24,
+        "matriz_disciplina_id": 29,
+        "requisito_matriz_disciplina_id": 2,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 25,
+        "matriz_disciplina_id": 30,
+        "requisito_matriz_disciplina_id": 18,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 26,
+        "matriz_disciplina_id": 31,
+        "requisito_matriz_disciplina_id": 20,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 27,
+        "matriz_disciplina_id": 32,
+        "requisito_matriz_disciplina_id": 15,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 28,
+        "matriz_disciplina_id": 33,
+        "requisito_matriz_disciplina_id": 13,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 29,
+        "matriz_disciplina_id": 34,
+        "requisito_matriz_disciplina_id": 33,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 30,
+        "matriz_disciplina_id": 35,
+        "requisito_matriz_disciplina_id": 6,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 31,
+        "matriz_disciplina_id": 35,
+        "requisito_matriz_disciplina_id": 5,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 32,
+        "matriz_disciplina_id": 36,
+        "requisito_matriz_disciplina_id": 27,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 33,
+        "matriz_disciplina_id": 37,
+        "requisito_matriz_disciplina_id": 24,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 34,
+        "matriz_disciplina_id": 39,
+        "requisito_matriz_disciplina_id": 15,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 35,
+        "matriz_disciplina_id": 39,
+        "requisito_matriz_disciplina_id": 16,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 36,
+        "matriz_disciplina_id": 40,
+        "requisito_matriz_disciplina_id": 27,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 37,
+        "matriz_disciplina_id": 40,
+        "requisito_matriz_disciplina_id": 8,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 38,
+        "matriz_disciplina_id": 40,
+        "requisito_matriz_disciplina_id": 16,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 39,
+        "matriz_disciplina_id": 41,
+        "requisito_matriz_disciplina_id": 17,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 40,
+        "matriz_disciplina_id": 41,
+        "requisito_matriz_disciplina_id": 9,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 41,
+        "matriz_disciplina_id": 42,
+        "requisito_matriz_disciplina_id": 14,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 42,
+        "matriz_disciplina_id": 43,
+        "requisito_matriz_disciplina_id": 6,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 43,
+        "matriz_disciplina_id": 45,
+        "requisito_matriz_disciplina_id": 9,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 44,
+        "matriz_disciplina_id": 48,
+        "requisito_matriz_disciplina_id": 44,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 45,
+        "matriz_disciplina_id": 50,
+        "requisito_matriz_disciplina_id": 11,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 46,
+        "matriz_disciplina_id": 51,
+        "requisito_matriz_disciplina_id": 2,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 47,
+        "matriz_disciplina_id": 54,
+        "requisito_matriz_disciplina_id": 48,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 48,
+        "matriz_disciplina_id": 56,
+        "requisito_matriz_disciplina_id": 2,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 49,
+        "matriz_disciplina_id": 78,
+        "requisito_matriz_disciplina_id": 7,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 50,
+        "matriz_disciplina_id": 78,
+        "requisito_matriz_disciplina_id": 3,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 51,
+        "matriz_disciplina_id": 79,
+        "requisito_matriz_disciplina_id": 12,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 52,
+        "matriz_disciplina_id": 79,
+        "requisito_matriz_disciplina_id": 14,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 53,
+        "matriz_disciplina_id": 80,
+        "requisito_matriz_disciplina_id": 18,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 54,
+        "matriz_disciplina_id": 81,
+        "requisito_matriz_disciplina_id": 3,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 55,
+        "matriz_disciplina_id": 82,
+        "requisito_matriz_disciplina_id": 14,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 56,
+        "matriz_disciplina_id": 83,
+        "requisito_matriz_disciplina_id": 15,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 57,
+        "matriz_disciplina_id": 83,
+        "requisito_matriz_disciplina_id": 23,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 58,
+        "matriz_disciplina_id": 83,
+        "requisito_matriz_disciplina_id": 24,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 59,
+        "matriz_disciplina_id": 84,
+        "requisito_matriz_disciplina_id": 18,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 60,
+        "matriz_disciplina_id": 85,
+        "requisito_matriz_disciplina_id": 13,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 61,
+        "matriz_disciplina_id": 86,
+        "requisito_matriz_disciplina_id": 13,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 62,
+        "matriz_disciplina_id": 87,
+        "requisito_matriz_disciplina_id": 14,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 63,
+        "matriz_disciplina_id": 87,
+        "requisito_matriz_disciplina_id": 15,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 64,
+        "matriz_disciplina_id": 88,
+        "requisito_matriz_disciplina_id": 12,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 65,
+        "matriz_disciplina_id": 89,
+        "requisito_matriz_disciplina_id": 24,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 66,
+        "matriz_disciplina_id": 91,
+        "requisito_matriz_disciplina_id": 1,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 67,
+        "matriz_disciplina_id": 91,
+        "requisito_matriz_disciplina_id": 5,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 68,
+        "matriz_disciplina_id": 92,
+        "requisito_matriz_disciplina_id": 6,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 69,
+        "matriz_disciplina_id": 92,
+        "requisito_matriz_disciplina_id": 5,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 70,
+        "matriz_disciplina_id": 93,
+        "requisito_matriz_disciplina_id": 14,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 71,
+        "matriz_disciplina_id": 94,
+        "requisito_matriz_disciplina_id": 1,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 72,
+        "matriz_disciplina_id": 95,
+        "requisito_matriz_disciplina_id": 19,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 73,
+        "matriz_disciplina_id": 95,
+        "requisito_matriz_disciplina_id": 24,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 74,
+        "matriz_disciplina_id": 96,
+        "requisito_matriz_disciplina_id": 1,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 75,
+        "matriz_disciplina_id": 97,
+        "requisito_matriz_disciplina_id": 24,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 76,
+        "matriz_disciplina_id": 98,
+        "requisito_matriz_disciplina_id": 19,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 77,
+        "matriz_disciplina_id": 99,
+        "requisito_matriz_disciplina_id": 17,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 78,
+        "matriz_disciplina_id": 100,
+        "requisito_matriz_disciplina_id": 16,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 79,
+        "matriz_disciplina_id": 101,
+        "requisito_matriz_disciplina_id": 14,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 80,
+        "matriz_disciplina_id": 101,
+        "requisito_matriz_disciplina_id": 15,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 81,
+        "matriz_disciplina_id": 102,
+        "requisito_matriz_disciplina_id": 24,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 82,
+        "matriz_disciplina_id": 103,
+        "requisito_matriz_disciplina_id": 22,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 83,
+        "matriz_disciplina_id": 104,
+        "requisito_matriz_disciplina_id": 14,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 84,
+        "matriz_disciplina_id": 104,
+        "requisito_matriz_disciplina_id": 22,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 85,
+        "matriz_disciplina_id": 105,
+        "requisito_matriz_disciplina_id": 87,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 86,
+        "matriz_disciplina_id": 106,
+        "requisito_matriz_disciplina_id": 14,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 87,
+        "matriz_disciplina_id": 107,
+        "requisito_matriz_disciplina_id": 23,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 88,
+        "matriz_disciplina_id": 110,
+        "requisito_matriz_disciplina_id": 16,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 89,
+        "matriz_disciplina_id": 111,
+        "requisito_matriz_disciplina_id": 9,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 90,
+        "matriz_disciplina_id": 111,
+        "requisito_matriz_disciplina_id": 6,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 91,
+        "matriz_disciplina_id": 111,
+        "requisito_matriz_disciplina_id": 5,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 92,
+        "matriz_disciplina_id": 112,
+        "requisito_matriz_disciplina_id": 24,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 93,
+        "matriz_disciplina_id": 112,
+        "requisito_matriz_disciplina_id": 8,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 94,
+        "matriz_disciplina_id": 113,
+        "requisito_matriz_disciplina_id": 27,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 95,
+        "matriz_disciplina_id": 114,
+        "requisito_matriz_disciplina_id": 20,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 96,
+        "matriz_disciplina_id": 115,
+        "requisito_matriz_disciplina_id": 18,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 97,
+        "matriz_disciplina_id": 116,
+        "requisito_matriz_disciplina_id": 18,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 98,
+        "matriz_disciplina_id": 117,
+        "requisito_matriz_disciplina_id": 6,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 99,
+        "matriz_disciplina_id": 118,
+        "requisito_matriz_disciplina_id": 18,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 100,
+        "matriz_disciplina_id": 119,
+        "requisito_matriz_disciplina_id": 18,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 101,
+        "matriz_disciplina_id": 120,
+        "requisito_matriz_disciplina_id": 18,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 102,
+        "matriz_disciplina_id": 127,
+        "requisito_matriz_disciplina_id": 126,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 103,
+        "matriz_disciplina_id": 131,
+        "requisito_matriz_disciplina_id": 130,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 104,
+        "matriz_disciplina_id": 131,
+        "requisito_matriz_disciplina_id": 5,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 105,
+        "matriz_disciplina_id": 132,
+        "requisito_matriz_disciplina_id": 131,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 106,
+        "matriz_disciplina_id": 132,
+        "requisito_matriz_disciplina_id": 6,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 107,
+        "matriz_disciplina_id": 139,
+        "requisito_matriz_disciplina_id": 140,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 108,
+        "matriz_disciplina_id": 140,
+        "requisito_matriz_disciplina_id": 134,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 109,
+        "matriz_disciplina_id": 142,
+        "requisito_matriz_disciplina_id": 138,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 110,
+        "matriz_disciplina_id": 145,
+        "requisito_matriz_disciplina_id": 140,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 111,
+        "matriz_disciplina_id": 147,
+        "requisito_matriz_disciplina_id": 135,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 112,
+        "matriz_disciplina_id": 148,
+        "requisito_matriz_disciplina_id": 140,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 113,
+        "matriz_disciplina_id": 149,
+        "requisito_matriz_disciplina_id": 136,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 114,
+        "matriz_disciplina_id": 150,
+        "requisito_matriz_disciplina_id": 140,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 115,
+        "matriz_disciplina_id": 151,
+        "requisito_matriz_disciplina_id": 148,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 116,
+        "matriz_disciplina_id": 152,
+        "requisito_matriz_disciplina_id": 149,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 117,
+        "matriz_disciplina_id": 153,
+        "requisito_matriz_disciplina_id": 141,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 118,
+        "matriz_disciplina_id": 153,
+        "requisito_matriz_disciplina_id": 147,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 119,
+        "matriz_disciplina_id": 154,
+        "requisito_matriz_disciplina_id": 156,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 120,
+        "matriz_disciplina_id": 157,
+        "requisito_matriz_disciplina_id": 152,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 121,
+        "matriz_disciplina_id": 158,
+        "requisito_matriz_disciplina_id": 141,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 122,
+        "matriz_disciplina_id": 159,
+        "requisito_matriz_disciplina_id": 140,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 123,
+        "matriz_disciplina_id": 159,
+        "requisito_matriz_disciplina_id": 156,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 124,
+        "matriz_disciplina_id": 161,
+        "requisito_matriz_disciplina_id": 154,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 125,
+        "matriz_disciplina_id": 162,
+        "requisito_matriz_disciplina_id": 144,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 126,
+        "matriz_disciplina_id": 162,
+        "requisito_matriz_disciplina_id": 150,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 127,
+        "matriz_disciplina_id": 163,
+        "requisito_matriz_disciplina_id": 150,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 128,
+        "matriz_disciplina_id": 164,
+        "requisito_matriz_disciplina_id": 157,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 129,
+        "matriz_disciplina_id": 165,
+        "requisito_matriz_disciplina_id": 154,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 130,
+        "matriz_disciplina_id": 167,
+        "requisito_matriz_disciplina_id": 166,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 131,
+        "matriz_disciplina_id": 168,
+        "requisito_matriz_disciplina_id": 154,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 132,
+        "matriz_disciplina_id": 170,
+        "requisito_matriz_disciplina_id": 152,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 133,
+        "matriz_disciplina_id": 171,
+        "requisito_matriz_disciplina_id": 166,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 134,
+        "matriz_disciplina_id": 172,
+        "requisito_matriz_disciplina_id": 157,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 135,
+        "matriz_disciplina_id": 172,
+        "requisito_matriz_disciplina_id": 154,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 136,
+        "matriz_disciplina_id": 172,
+        "requisito_matriz_disciplina_id": 156,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 137,
+        "matriz_disciplina_id": 173,
+        "requisito_matriz_disciplina_id": 134,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 138,
+        "matriz_disciplina_id": 174,
+        "requisito_matriz_disciplina_id": 159,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 139,
+        "matriz_disciplina_id": 174,
+        "requisito_matriz_disciplina_id": 140,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 140,
+        "matriz_disciplina_id": 176,
+        "requisito_matriz_disciplina_id": 154,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 141,
+        "matriz_disciplina_id": 177,
+        "requisito_matriz_disciplina_id": 156,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 142,
+        "matriz_disciplina_id": 178,
+        "requisito_matriz_disciplina_id": 157,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 143,
+        "matriz_disciplina_id": 179,
+        "requisito_matriz_disciplina_id": 157,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 144,
+        "matriz_disciplina_id": 179,
+        "requisito_matriz_disciplina_id": 154,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 145,
+        "matriz_disciplina_id": 179,
+        "requisito_matriz_disciplina_id": 156,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 146,
+        "matriz_disciplina_id": 180,
+        "requisito_matriz_disciplina_id": 154,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 147,
+        "matriz_disciplina_id": 181,
+        "requisito_matriz_disciplina_id": 166,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 148,
+        "matriz_disciplina_id": 182,
+        "requisito_matriz_disciplina_id": 157,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 149,
+        "matriz_disciplina_id": 184,
+        "requisito_matriz_disciplina_id": 152,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 150,
+        "matriz_disciplina_id": 184,
+        "requisito_matriz_disciplina_id": 157,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 151,
+        "matriz_disciplina_id": 186,
+        "requisito_matriz_disciplina_id": 157,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 152,
+        "matriz_disciplina_id": 187,
+        "requisito_matriz_disciplina_id": 140,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 153,
+        "matriz_disciplina_id": 189,
+        "requisito_matriz_disciplina_id": 138,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 154,
+        "matriz_disciplina_id": 190,
+        "requisito_matriz_disciplina_id": 155,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 155,
+        "matriz_disciplina_id": 193,
+        "requisito_matriz_disciplina_id": 154,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 156,
+        "matriz_disciplina_id": 194,
+        "requisito_matriz_disciplina_id": 141,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 157,
+        "matriz_disciplina_id": 195,
+        "requisito_matriz_disciplina_id": 154,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 158,
+        "matriz_disciplina_id": 196,
+        "requisito_matriz_disciplina_id": 154,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 159,
+        "matriz_disciplina_id": 197,
+        "requisito_matriz_disciplina_id": 154,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 160,
+        "matriz_disciplina_id": 198,
+        "requisito_matriz_disciplina_id": 142,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 161,
+        "matriz_disciplina_id": 198,
+        "requisito_matriz_disciplina_id": 144,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 162,
+        "matriz_disciplina_id": 199,
+        "requisito_matriz_disciplina_id": 157,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 163,
+        "matriz_disciplina_id": 200,
+        "requisito_matriz_disciplina_id": 154,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 164,
+        "matriz_disciplina_id": 201,
+        "requisito_matriz_disciplina_id": 157,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 165,
+        "matriz_disciplina_id": 203,
+        "requisito_matriz_disciplina_id": 159,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 166,
+        "matriz_disciplina_id": 203,
+        "requisito_matriz_disciplina_id": 152,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 167,
+        "matriz_disciplina_id": 203,
+        "requisito_matriz_disciplina_id": 157,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 168,
+        "matriz_disciplina_id": 204,
+        "requisito_matriz_disciplina_id": 144,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 169,
+        "matriz_disciplina_id": 204,
+        "requisito_matriz_disciplina_id": 142,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 170,
+        "matriz_disciplina_id": 204,
+        "requisito_matriz_disciplina_id": 140,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 171,
+        "matriz_disciplina_id": 212,
+        "requisito_matriz_disciplina_id": 135,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 172,
+        "matriz_disciplina_id": 215,
+        "requisito_matriz_disciplina_id": 209,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 173,
+        "matriz_disciplina_id": 265,
+        "requisito_matriz_disciplina_id": 260,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 174,
+        "matriz_disciplina_id": 268,
+        "requisito_matriz_disciplina_id": 264,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 175,
+        "matriz_disciplina_id": 270,
+        "requisito_matriz_disciplina_id": 265,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 176,
+        "matriz_disciplina_id": 272,
+        "requisito_matriz_disciplina_id": 262,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 177,
+        "matriz_disciplina_id": 272,
+        "requisito_matriz_disciplina_id": 260,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 178,
+        "matriz_disciplina_id": 276,
+        "requisito_matriz_disciplina_id": 272,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 179,
+        "matriz_disciplina_id": 277,
+        "requisito_matriz_disciplina_id": 272,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 180,
+        "matriz_disciplina_id": 278,
+        "requisito_matriz_disciplina_id": 267,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 181,
+        "matriz_disciplina_id": 278,
+        "requisito_matriz_disciplina_id": 266,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 182,
+        "matriz_disciplina_id": 279,
+        "requisito_matriz_disciplina_id": 273,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 183,
+        "matriz_disciplina_id": 281,
+        "requisito_matriz_disciplina_id": 276,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 184,
+        "matriz_disciplina_id": 282,
+        "requisito_matriz_disciplina_id": 267,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 185,
+        "matriz_disciplina_id": 283,
+        "requisito_matriz_disciplina_id": 273,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 186,
+        "matriz_disciplina_id": 283,
+        "requisito_matriz_disciplina_id": 270,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 187,
+        "matriz_disciplina_id": 285,
+        "requisito_matriz_disciplina_id": 270,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 188,
+        "matriz_disciplina_id": 286,
+        "requisito_matriz_disciplina_id": 277,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 189,
+        "matriz_disciplina_id": 286,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 190,
+        "matriz_disciplina_id": 287,
+        "requisito_matriz_disciplina_id": 270,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 191,
+        "matriz_disciplina_id": 288,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 192,
+        "matriz_disciplina_id": 289,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 193,
+        "matriz_disciplina_id": 290,
+        "requisito_matriz_disciplina_id": 269,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 194,
+        "matriz_disciplina_id": 290,
+        "requisito_matriz_disciplina_id": 264,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 195,
+        "matriz_disciplina_id": 290,
+        "requisito_matriz_disciplina_id": 285,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 196,
+        "matriz_disciplina_id": 292,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 197,
+        "matriz_disciplina_id": 294,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 198,
+        "matriz_disciplina_id": 297,
+        "requisito_matriz_disciplina_id": 276,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 199,
+        "matriz_disciplina_id": 298,
+        "requisito_matriz_disciplina_id": 265,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 200,
+        "matriz_disciplina_id": 299,
+        "requisito_matriz_disciplina_id": 260,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 201,
+        "matriz_disciplina_id": 300,
+        "requisito_matriz_disciplina_id": 291,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 202,
+        "matriz_disciplina_id": 301,
+        "requisito_matriz_disciplina_id": 260,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 203,
+        "matriz_disciplina_id": 302,
+        "requisito_matriz_disciplina_id": 283,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 204,
+        "matriz_disciplina_id": 303,
+        "requisito_matriz_disciplina_id": 304,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 205,
+        "matriz_disciplina_id": 304,
+        "requisito_matriz_disciplina_id": 270,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 206,
+        "matriz_disciplina_id": 305,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 207,
+        "matriz_disciplina_id": 306,
+        "requisito_matriz_disciplina_id": 273,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 208,
+        "matriz_disciplina_id": 307,
+        "requisito_matriz_disciplina_id": 277,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 209,
+        "matriz_disciplina_id": 308,
+        "requisito_matriz_disciplina_id": 277,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 210,
+        "matriz_disciplina_id": 308,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 211,
+        "matriz_disciplina_id": 308,
+        "requisito_matriz_disciplina_id": 273,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 212,
+        "matriz_disciplina_id": 309,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 213,
+        "matriz_disciplina_id": 310,
+        "requisito_matriz_disciplina_id": 291,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 214,
+        "matriz_disciplina_id": 311,
+        "requisito_matriz_disciplina_id": 277,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 215,
+        "matriz_disciplina_id": 313,
+        "requisito_matriz_disciplina_id": 276,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 216,
+        "matriz_disciplina_id": 313,
+        "requisito_matriz_disciplina_id": 277,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 217,
+        "matriz_disciplina_id": 315,
+        "requisito_matriz_disciplina_id": 277,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 218,
+        "matriz_disciplina_id": 316,
+        "requisito_matriz_disciplina_id": 270,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 219,
+        "matriz_disciplina_id": 318,
+        "requisito_matriz_disciplina_id": 280,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 220,
+        "matriz_disciplina_id": 321,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 221,
+        "matriz_disciplina_id": 322,
+        "requisito_matriz_disciplina_id": 267,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 222,
+        "matriz_disciplina_id": 323,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 223,
+        "matriz_disciplina_id": 324,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 224,
+        "matriz_disciplina_id": 325,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 225,
+        "matriz_disciplina_id": 326,
+        "requisito_matriz_disciplina_id": 268,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 226,
+        "matriz_disciplina_id": 326,
+        "requisito_matriz_disciplina_id": 269,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 227,
+        "matriz_disciplina_id": 327,
+        "requisito_matriz_disciplina_id": 277,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 228,
+        "matriz_disciplina_id": 328,
+        "requisito_matriz_disciplina_id": 279,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 229,
+        "matriz_disciplina_id": 329,
+        "requisito_matriz_disciplina_id": 277,
+        "tipo_requisito": "M"
+    },
+    {
+        "id": 230,
+        "matriz_disciplina_id": 331,
+        "requisito_matriz_disciplina_id": 283,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 231,
+        "matriz_disciplina_id": 331,
+        "requisito_matriz_disciplina_id": 276,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 232,
+        "matriz_disciplina_id": 331,
+        "requisito_matriz_disciplina_id": 277,
+        "tipo_requisito": "C"
+    },
+    {
+        "id": 233,
+        "matriz_disciplina_id": 332,
+        "requisito_matriz_disciplina_id": 269,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 234,
+        "matriz_disciplina_id": 332,
+        "requisito_matriz_disciplina_id": 268,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 235,
+        "matriz_disciplina_id": 332,
+        "requisito_matriz_disciplina_id": 270,
+        "tipo_requisito": "F"
+    },
+    {
+        "id": 236,
+        "matriz_disciplina_id": 341,
+        "requisito_matriz_disciplina_id": 261,
+        "tipo_requisito": "M"
+    }
+]

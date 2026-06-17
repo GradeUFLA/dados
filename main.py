@@ -8,7 +8,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.chrome.options import Options
 from bs4 import BeautifulSoup
-from utils.helpers import extrair_valor_por_label, extrair_creditos_totais, converter_horas_para_creditos
+from utils.helpers import extrair_valor_por_label, extrair_creditos_totais, converter_horas_para_creditos, formatar_codigo_matriz
 from scraper.cursos import obter_lista_cursos
 from scraper.matrizes import selecionar_curso_e_listar_matrizes
 from scraper.disciplinas import extrair_disciplinas_da_matriz
@@ -48,6 +48,8 @@ id_disciplina_contador = 1
 id_relacao_contador = 1
 id_pre_requisito_contador = 1
 
+CURSO_TESTE = "SISTEMAS DE INFORMAÇÃO"
+
 try:
     navegador.delete_all_cookies()
     navegador.get(url_inicial)
@@ -56,6 +58,7 @@ try:
     print(f"Iniciando extração de cursos \n")
 
     for i, curso in enumerate(cursos, start=1):
+
         navegador.delete_all_cookies()
         navegador.get(url_inicial)
         try:
@@ -183,12 +186,13 @@ try:
 
                 dados_matrizes.append({
                     "id": matriz_id,
-                    "codigo": matriz["codigo_matriz"],
-                    "ano": matriz["codigo_matriz"][:4] if matriz["codigo_matriz"] else None,
+                    "codigo": formatar_codigo_matriz(matriz["codigo_matriz"]),  # ex: "2023/02"
+                    "ano": str(matriz["codigo_matriz"])[:4] if matriz["codigo_matriz"] else None,
                     "curso_id": curso_id_atual,
                     "creditos_totais": creditos,
                     "num_semestres": num_semestres,
                 })
+
                 id_matriz_curricular_contador += 1
 
                 #FECHA a matriz que acabou de processar, para não acumular conteúdo

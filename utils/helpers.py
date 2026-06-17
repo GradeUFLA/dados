@@ -58,3 +58,14 @@ def converter_horas_para_creditos(carga_horaria):
     
     creditos = float(carga_horaria) / 15
     return round(creditos, 2)
+
+def formatar_codigo_matriz(cod):
+    if not cod:
+        return None
+    s = str(cod).strip()
+    # casos típicos do SIG: "202302", "20232"
+    if len(s) >= 6 and s[:6].isdigit():
+        return f"{s[:4]}/{s[4:6]}"
+    if len(s) == 5 and s.isdigit():
+        return f"{s[:4]}/0{s[4]}"
+    return s

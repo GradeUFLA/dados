@@ -6,6 +6,7 @@ import threading
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
+from urllib.parse import urlparse, parse_qs
 from bs4 import BeautifulSoup
 from scraper.turmas import extrair_nome_turma, extrair_nome_professor, normalizar_url
 from scraper.horarios import extrair_horarios
@@ -120,9 +121,12 @@ def processar_codigo(codigo, periodos):
             titulo = link.get("title") or link.get_text(" ", strip=True)
             if not titulo:
                 continue
+            qs = parse_qs(urlparse(href).query)
+            cod_oferta = (qs.get("cod_oferta_disciplina") or [None])[0]
             links.append({
                 "url": normalizar_url(URL_HORARIOS, href),
                 "codigo_turma": extrair_nome_turma(link),
+                "cod_oferta": cod_oferta,
             })
 
         #visitar cada oferta (GET) e extrair professor + horários
@@ -137,7 +141,7 @@ def processar_codigo(codigo, periodos):
 
                 nome_professor = extrair_nome_professor(soup_det)
                 #turma_id provisório = 0; ids reais são gerados depois
-                registros, _ = extrair_horarios(soup_det, 0, 1)
+                registros, _ = extrair_horarios(soup_det, 0, 1, cod_oferta=oferta["cod_oferta"])
                 horarios = [
                     {
                         "dia": h["dia"],
@@ -217,19 +221,20 @@ dados_horarios = []
 id_turma = 1
 id_horario = 1
 
-for dm in lista_disciplina_matriz:
-    codigo = mapa_id_para_codigo.get(dm["disciplina_id"])
-    if not codigo:
-        continue
-    for oferta in cache_por_codigo.get(codigo, []):
+for codigo, ofertas in cache_por_codigo.items():
+    dms = codigo_para_dms.get(codigo, [])
+    disciplina_matriz_id = dms[0]["id"] if dms else None
+
+    for oferta in ofertas:
         turma_id_atual = id_turma
         dados_turmas.append({
             "id": turma_id_atual,
             "professor": oferta["professor"],
             "periodo_letivo": oferta["periodo_letivo"],
             "codigo_turma": oferta["codigo_turma"],
-            "disciplina_matriz_id": dm["id"],
+            "disciplina_matriz_id": disciplina_matriz_id,
         })
+
         for h in oferta["horarios"]:
             dados_horarios.append({
                 "id": id_horario,
@@ -239,9 +244,10 @@ for dm in lista_disciplina_matriz:
                 "hora_fim": h["hora_fim"],
                 "sala": h["sala"],
             })
-        id_horario += 1
-        id_turma += 1
+            id_horario += 1
 
+        id_turma += 1
+        
 os.makedirs(PASTA_DATA, exist_ok=True)
 with open(os.path.join(PASTA_DATA, "turma.json"), "w", encoding="utf-8") as f:
     json.dump(dados_turmas, f, ensure_ascii=False, indent=4)

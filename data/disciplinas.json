@@ -1,0 +1,1220 @@
+[
+    {
+        "id": 1,
+        "codigo": "GAC101",
+        "nome": "Algoritmos e Estrutura de Dados I",
+        "creditos": 4.0
+    },
+    {
+        "id": 2,
+        "codigo": "GAE103",
+        "nome": "Teoria Geral da Administração I",
+        "creditos": 4.0
+    },
+    {
+        "id": 3,
+        "codigo": "GCC171",
+        "nome": "Introdução à Sistemas de Informação",
+        "creditos": 2.0
+    },
+    {
+        "id": 4,
+        "codigo": "GMM103",
+        "nome": "Introdução à Lógica",
+        "creditos": 4.0
+    },
+    {
+        "id": 5,
+        "codigo": "GMM104",
+        "nome": "Cálculo I",
+        "creditos": 6.0
+    },
+    {
+        "id": 6,
+        "codigo": "GAC102",
+        "nome": "Algoritmos e Estrutura de Dados II",
+        "creditos": 4.0
+    },
+    {
+        "id": 7,
+        "codigo": "GCC103",
+        "nome": "Matemática Discreta",
+        "creditos": 4.0
+    },
+    {
+        "id": 8,
+        "codigo": "GCC133",
+        "nome": "Organização de Computadores",
+        "creditos": 4.0
+    },
+    {
+        "id": 9,
+        "codigo": "GES107",
+        "nome": "Estatística Aplicada",
+        "creditos": 4.0
+    },
+    {
+        "id": 10,
+        "codigo": "GGA108",
+        "nome": "Organizações, Sistemas e Métodos",
+        "creditos": 2.0
+    },
+    {
+        "id": 11,
+        "codigo": "GAE108",
+        "nome": "Teoria Econômica",
+        "creditos": 4.0
+    },
+    {
+        "id": 12,
+        "codigo": "GCC105",
+        "nome": "Linguagens de Programação I",
+        "creditos": 4.0
+    },
+    {
+        "id": 13,
+        "codigo": "GCC106",
+        "nome": "Metodologia Científica",
+        "creditos": 4.0
+    },
+    {
+        "id": 14,
+        "codigo": "GCC109",
+        "nome": "Algoritmos e Estrutura de Dados III",
+        "creditos": 4.0
+    },
+    {
+        "id": 15,
+        "codigo": "GCC114",
+        "nome": "Banco de Dados I",
+        "creditos": 4.0
+    },
+    {
+        "id": 16,
+        "codigo": "GAC103",
+        "nome": "Programação Orientada a Objetos",
+        "creditos": 4.0
+    },
+    {
+        "id": 17,
+        "codigo": "GCC111",
+        "nome": "Projeto e Análise de Algoritmos",
+        "creditos": 4.0
+    },
+    {
+        "id": 18,
+        "codigo": "GCC115",
+        "nome": "Engenharia de Software I",
+        "creditos": 4.0
+    },
+    {
+        "id": 19,
+        "codigo": "GCC116",
+        "nome": "Sistemas Operacionais",
+        "creditos": 4.0
+    },
+    {
+        "id": 20,
+        "codigo": "GCC134",
+        "nome": "Sistemas e Tecnologias de Informação",
+        "creditos": 4.0
+    },
+    {
+        "id": 21,
+        "codigo": "GAE117",
+        "nome": "Administração Estratégica",
+        "creditos": 4.0
+    },
+    {
+        "id": 22,
+        "codigo": "GCC119",
+        "nome": "Banco de Dados II",
+        "creditos": 4.0
+    },
+    {
+        "id": 23,
+        "codigo": "GCC121",
+        "nome": "Interface Homem-máquina",
+        "creditos": 4.0
+    },
+    {
+        "id": 24,
+        "codigo": "GCC125",
+        "nome": "Redes de Computadores",
+        "creditos": 4.0
+    },
+    {
+        "id": 25,
+        "codigo": "GCC135",
+        "nome": "Gerência de Projetos de Software",
+        "creditos": 4.0
+    },
+    {
+        "id": 26,
+        "codigo": "GCC136",
+        "nome": "Governança de Tecnologia da Informação",
+        "creditos": 4.0
+    },
+    {
+        "id": 27,
+        "codigo": "GCC128",
+        "nome": "Inteligência Artificial",
+        "creditos": 4.0
+    },
+    {
+        "id": 28,
+        "codigo": "GCC129",
+        "nome": "Sistemas Distribuídos",
+        "creditos": 4.0
+    },
+    {
+        "id": 29,
+        "codigo": "GCC137",
+        "nome": "Empreendedorismo em Sistemas de Informação",
+        "creditos": 4.0
+    },
+    {
+        "id": 30,
+        "codigo": "GCC138",
+        "nome": "Gestão da Qualidade de Software",
+        "creditos": 4.0
+    },
+    {
+        "id": 31,
+        "codigo": "GCC139",
+        "nome": "Segurança e Auditoria de Sistemas de Informação",
+        "creditos": 4.0
+    },
+    {
+        "id": 32,
+        "codigo": "GCC140",
+        "nome": "Inteligência de Negócios",
+        "creditos": 4.0
+    },
+    {
+        "id": 33,
+        "codigo": "PRG314",
+        "nome": "Trabalho de Conclusão de Curso I",
+        "creditos": 4.0
+    },
+    {
+        "id": 34,
+        "codigo": "PRG414",
+        "nome": "Trabalho de Conclusão de Curso II",
+        "creditos": 28.0
+    },
+    {
+        "id": 35,
+        "codigo": "GAC112",
+        "nome": "Algoritmos e Técnicas em Bioinformática",
+        "creditos": 4.0
+    },
+    {
+        "id": 36,
+        "codigo": "GAC113",
+        "nome": "Introdução ao Processamento de Línguas Naturais",
+        "creditos": 4.0
+    },
+    {
+        "id": 37,
+        "codigo": "GAC114",
+        "nome": "Segurança Computacional",
+        "creditos": 4.0
+    },
+    {
+        "id": 38,
+        "codigo": "GAC115",
+        "nome": "Estudos Avançados em Tecnologias Educacionais",
+        "creditos": 4.0
+    },
+    {
+        "id": 39,
+        "codigo": "GAC116",
+        "nome": "Programação WEB",
+        "creditos": 4.0
+    },
+    {
+        "id": 40,
+        "codigo": "GAC117",
+        "nome": "Introdução à Robótica Móvel Autônoma",
+        "creditos": 4.0
+    },
+    {
+        "id": 41,
+        "codigo": "GAC118",
+        "nome": "Introdução ao Aprendizado de Máquina",
+        "creditos": 4.0
+    },
+    {
+        "id": 42,
+        "codigo": "GAC119",
+        "nome": "Metodologia para Desenvolvimento Seguro de Aplicações",
+        "creditos": 4.0
+    },
+    {
+        "id": 43,
+        "codigo": "GAC120",
+        "nome": "Realidade Virtual e Aumentada",
+        "creditos": 4.0
+    },
+    {
+        "id": 44,
+        "codigo": "GAE111",
+        "nome": "Administração de Recursos Humanos I",
+        "creditos": 3.0
+    },
+    {
+        "id": 45,
+        "codigo": "GAE114",
+        "nome": "Métodos Quantitativos",
+        "creditos": 4.0
+    },
+    {
+        "id": 46,
+        "codigo": "GAE115",
+        "nome": "Gestão de Custos",
+        "creditos": 4.0
+    },
+    {
+        "id": 47,
+        "codigo": "GAE120",
+        "nome": "Marketing",
+        "creditos": 4.0
+    },
+    {
+        "id": 48,
+        "codigo": "GAE121",
+        "nome": "Administração de Recursos Humanos II",
+        "creditos": 3.0
+    },
+    {
+        "id": 49,
+        "codigo": "GAE128",
+        "nome": "Sistemas de Informações Gerenciais",
+        "creditos": 4.0
+    },
+    {
+        "id": 50,
+        "codigo": "GAE140",
+        "nome": "Pesquisa Operacional",
+        "creditos": 4.0
+    },
+    {
+        "id": 51,
+        "codigo": "GAE142",
+        "nome": "Planejamento Empresarial",
+        "creditos": 2.0
+    },
+    {
+        "id": 52,
+        "codigo": "GAE144",
+        "nome": "Constituição de Cooperativas",
+        "creditos": 2.0
+    },
+    {
+        "id": 53,
+        "codigo": "GAE155",
+        "nome": "Consultoria Empresarial",
+        "creditos": 2.0
+    },
+    {
+        "id": 54,
+        "codigo": "GAE156",
+        "nome": "Mudança e Inovação Organizacional",
+        "creditos": 2.0
+    },
+    {
+        "id": 55,
+        "codigo": "GAE168",
+        "nome": "Empreendedorismo",
+        "creditos": 2.0
+    },
+    {
+        "id": 56,
+        "codigo": "GAE178",
+        "nome": "Teoria Organizacional",
+        "creditos": 2.0
+    },
+    {
+        "id": 57,
+        "codigo": "GAE179",
+        "nome": "Administração de Recursos Humanos",
+        "creditos": 4.0
+    },
+    {
+        "id": 58,
+        "codigo": "GAE180",
+        "nome": "Administração da Produção e Serviços",
+        "creditos": 4.0
+    },
+    {
+        "id": 59,
+        "codigo": "GAE197",
+        "nome": "Organização Mercado e Empreendedorismo",
+        "creditos": 2.0
+    },
+    {
+        "id": 60,
+        "codigo": "GAE207",
+        "nome": "Sistema de Informação para o Setor Público",
+        "creditos": 4.0
+    },
+    {
+        "id": 61,
+        "codigo": "GAE220",
+        "nome": "Estratégias de Negócios Sustentáveis",
+        "creditos": 4.0
+    },
+    {
+        "id": 62,
+        "codigo": "GAE237",
+        "nome": "Estratégias Empresariais na Era Digital",
+        "creditos": 2.0
+    },
+    {
+        "id": 63,
+        "codigo": "GAE287",
+        "nome": "Inovação e Competitividade",
+        "creditos": 2.0
+    },
+    {
+        "id": 64,
+        "codigo": "GAP103",
+        "nome": "Mercado de Capitais",
+        "creditos": 2.0
+    },
+    {
+        "id": 65,
+        "codigo": "GAP105",
+        "nome": "Redes de Cooperação",
+        "creditos": 2.0
+    },
+    {
+        "id": 66,
+        "codigo": "GAP106",
+        "nome": "Macroeconomia",
+        "creditos": 4.0
+    },
+    {
+        "id": 67,
+        "codigo": "GAP108",
+        "nome": "Teoria das Finanças Públicas",
+        "creditos": 4.0
+    },
+    {
+        "id": 68,
+        "codigo": "GAP110",
+        "nome": "Relações Internacionais",
+        "creditos": 4.0
+    },
+    {
+        "id": 69,
+        "codigo": "GAP115",
+        "nome": "Economia Brasileira Contemporânea",
+        "creditos": 4.0
+    },
+    {
+        "id": 70,
+        "codigo": "GAP121",
+        "nome": "Licitação, Contrato e Convênios",
+        "creditos": 2.0
+    },
+    {
+        "id": 71,
+        "codigo": "GAP122",
+        "nome": "Governança na Administração Pública",
+        "creditos": 2.0
+    },
+    {
+        "id": 72,
+        "codigo": "GAP130",
+        "nome": "Estratégia no Setor Público",
+        "creditos": 4.0
+    },
+    {
+        "id": 73,
+        "codigo": "GAP133",
+        "nome": "Sociologia das Organizações do Trabalho",
+        "creditos": 2.0
+    },
+    {
+        "id": 74,
+        "codigo": "GAP142",
+        "nome": "Métodos Quantitativos Aplicados à Gestão Pública",
+        "creditos": 2.0
+    },
+    {
+        "id": 75,
+        "codigo": "GAP144",
+        "nome": "Fundamentos de Administração Pública",
+        "creditos": 4.0
+    },
+    {
+        "id": 76,
+        "codigo": "GAP148",
+        "nome": "Ação Coletiva",
+        "creditos": 4.0
+    },
+    {
+        "id": 77,
+        "codigo": "GAP154",
+        "nome": "Marketing Público",
+        "creditos": 4.0
+    },
+    {
+        "id": 78,
+        "codigo": "GCC108",
+        "nome": "Teoria da Computação",
+        "creditos": 4.0
+    },
+    {
+        "id": 79,
+        "codigo": "GCC112",
+        "nome": "Linguagens de Programação II",
+        "creditos": 4.0
+    },
+    {
+        "id": 80,
+        "codigo": "GCC120",
+        "nome": "Engenharia de Software II",
+        "creditos": 4.0
+    },
+    {
+        "id": 81,
+        "codigo": "GCC127",
+        "nome": "Informática e Sociedade",
+        "creditos": 4.0
+    },
+    {
+        "id": 82,
+        "codigo": "GCC141",
+        "nome": "Administração de Serviços de Redes de Computadores",
+        "creditos": 4.0
+    },
+    {
+        "id": 83,
+        "codigo": "GCC144",
+        "nome": "Desenvolvimento de Aplicativos para Dispositivos Móveis",
+        "creditos": 4.0
+    },
+    {
+        "id": 84,
+        "codigo": "GCC147",
+        "nome": "Estudos Avançados em Engenharia de Software",
+        "creditos": 4.0
+    },
+    {
+        "id": 85,
+        "codigo": "GCC148",
+        "nome": "Gestão do Conhecimento Tecnologia e Inovação",
+        "creditos": 4.0
+    },
+    {
+        "id": 86,
+        "codigo": "GCC150",
+        "nome": "Introdução à Filosofia da Ciência",
+        "creditos": 4.0
+    },
+    {
+        "id": 87,
+        "codigo": "GCC153",
+        "nome": "Mineração de Dados",
+        "creditos": 4.0
+    },
+    {
+        "id": 88,
+        "codigo": "GCC156",
+        "nome": "Programação Orientada a Aspectos",
+        "creditos": 4.0
+    },
+    {
+        "id": 89,
+        "codigo": "GCC157",
+        "nome": "Proj e Instal de Infra-estrutura de Redes de Computadores",
+        "creditos": 3.0
+    },
+    {
+        "id": 90,
+        "codigo": "GCC158",
+        "nome": "Redes de Sensores Sem Fio",
+        "creditos": 4.0
+    },
+    {
+        "id": 91,
+        "codigo": "GCC159",
+        "nome": "Redes Neurais Artificiais",
+        "creditos": 4.0
+    },
+    {
+        "id": 92,
+        "codigo": "GCC162",
+        "nome": "Simulação",
+        "creditos": 4.0
+    },
+    {
+        "id": 93,
+        "codigo": "GCC164",
+        "nome": "Software Livre e Empreendedorismo Cooperativo",
+        "creditos": 4.0
+    },
+    {
+        "id": 94,
+        "codigo": "GCC166",
+        "nome": "Visão Computacional",
+        "creditos": 4.0
+    },
+    {
+        "id": 95,
+        "codigo": "GCC180",
+        "nome": "Computação em Nuvem",
+        "creditos": 4.0
+    },
+    {
+        "id": 96,
+        "codigo": "GCC189",
+        "nome": "Informática na Educação",
+        "creditos": 4.0
+    },
+    {
+        "id": 97,
+        "codigo": "GCC190",
+        "nome": "Projet e Inst de Infra-estruturas de Redes de Computadores",
+        "creditos": 4.0
+    },
+    {
+        "id": 98,
+        "codigo": "GCC201",
+        "nome": "Sistemas Operacionais II",
+        "creditos": 4.0
+    },
+    {
+        "id": 99,
+        "codigo": "GCC202",
+        "nome": "Projeto e Análise de Algoritmos II",
+        "creditos": 4.0
+    },
+    {
+        "id": 100,
+        "codigo": "GCC203",
+        "nome": "Linguagens de Programação III",
+        "creditos": 4.0
+    },
+    {
+        "id": 101,
+        "codigo": "GCC204",
+        "nome": "Recuperação da Informação",
+        "creditos": 4.0
+    },
+    {
+        "id": 102,
+        "codigo": "GCC205",
+        "nome": "Redes de Computadores II",
+        "creditos": 4.0
+    },
+    {
+        "id": 103,
+        "codigo": "GCC211",
+        "nome": "Banco de Dados III",
+        "creditos": 4.0
+    },
+    {
+        "id": 104,
+        "codigo": "GCC212",
+        "nome": "Integração de Dados",
+        "creditos": 4.0
+    },
+    {
+        "id": 105,
+        "codigo": "GCC213",
+        "nome": "Estudos Avançados em Mineração Web e Aplicações",
+        "creditos": 4.0
+    },
+    {
+        "id": 106,
+        "codigo": "GCC218",
+        "nome": "Algoritmos em Grafos",
+        "creditos": 4.0
+    },
+    {
+        "id": 107,
+        "codigo": "GCC223",
+        "nome": "Acessibilidade em Sistemas Computacionais",
+        "creditos": 4.0
+    },
+    {
+        "id": 108,
+        "codigo": "GCC225",
+        "nome": "Gestão do Conhecimento no Setor Público",
+        "creditos": 4.0
+    },
+    {
+        "id": 109,
+        "codigo": "GCC226",
+        "nome": "Inovação Aberta",
+        "creditos": 4.0
+    },
+    {
+        "id": 110,
+        "codigo": "GCC227",
+        "nome": "Manutenção e Evolução de Software",
+        "creditos": 4.0
+    },
+    {
+        "id": 111,
+        "codigo": "GCC229",
+        "nome": "Computação Evolutiva",
+        "creditos": 2.0
+    },
+    {
+        "id": 112,
+        "codigo": "GCC234",
+        "nome": "Avaliação de Qualidade de Experiência em Serviços Multimídia",
+        "creditos": 4.0
+    },
+    {
+        "id": 113,
+        "codigo": "GCC235",
+        "nome": "Computação Autonômica",
+        "creditos": 2.0
+    },
+    {
+        "id": 114,
+        "codigo": "GCC240",
+        "nome": "Governo Eletrônico",
+        "creditos": 4.0
+    },
+    {
+        "id": 115,
+        "codigo": "GCC247",
+        "nome": "Gestão de Processos de Negócio",
+        "creditos": 4.0
+    },
+    {
+        "id": 116,
+        "codigo": "GCC248",
+        "nome": "Linhas de Produto de Software",
+        "creditos": 4.0
+    },
+    {
+        "id": 117,
+        "codigo": "GCC249",
+        "nome": "Sistemas Hipermídia: Conceitos e Projetos",
+        "creditos": 4.0
+    },
+    {
+        "id": 118,
+        "codigo": "GCC252",
+        "nome": "Arquitetura de Software",
+        "creditos": 4.0
+    },
+    {
+        "id": 119,
+        "codigo": "GCC255",
+        "nome": "Teste de Software",
+        "creditos": 4.0
+    },
+    {
+        "id": 120,
+        "codigo": "GCC259",
+        "nome": "Desenvolvimento de Software Livre",
+        "creditos": 4.0
+    },
+    {
+        "id": 121,
+        "codigo": "GCH232",
+        "nome": "Sociologia das Organizações e do Trabalho",
+        "creditos": 2.0
+    },
+    {
+        "id": 122,
+        "codigo": "GDE124",
+        "nome": "Língua Brasileira de Sinais (libras)",
+        "creditos": 2.0
+    },
+    {
+        "id": 123,
+        "codigo": "GDE125",
+        "nome": "Ciência, Tecnologia e Sociedade",
+        "creditos": 2.0
+    },
+    {
+        "id": 124,
+        "codigo": "GDE165",
+        "nome": "História e Culturas Afro-Brasileiras e Indígenas",
+        "creditos": 2.0
+    },
+    {
+        "id": 125,
+        "codigo": "GDI168",
+        "nome": "Instituições de Direito Público e Privado",
+        "creditos": 2.0
+    },
+    {
+        "id": 126,
+        "codigo": "GEL178",
+        "nome": "Habilidades em Língua Inglesa I",
+        "creditos": 2.0
+    },
+    {
+        "id": 127,
+        "codigo": "GEL179",
+        "nome": "Habilidades em Língua Inglesa II",
+        "creditos": 2.0
+    },
+    {
+        "id": 128,
+        "codigo": "GEL231",
+        "nome": "Língua Inglesa em Contexto Acadêmico para Proficiência QCE A2",
+        "creditos": 4.0
+    },
+    {
+        "id": 129,
+        "codigo": "GGA107",
+        "nome": "Comportamento Humano nas Organizações",
+        "creditos": 4.0
+    },
+    {
+        "id": 130,
+        "codigo": "GMM102",
+        "nome": "Geometria Analítica e Álgebra Linear",
+        "creditos": 4.0
+    },
+    {
+        "id": 131,
+        "codigo": "GMM106",
+        "nome": "Cálculo II",
+        "creditos": 4.0
+    },
+    {
+        "id": 132,
+        "codigo": "GMM111",
+        "nome": "Cálculo Numérico",
+        "creditos": 4.0
+    },
+    {
+        "id": 133,
+        "codigo": "PRG005",
+        "nome": "Atividade Acadêmica Internacional",
+        "creditos": 2.0
+    },
+    {
+        "id": 134,
+        "codigo": "GAC124",
+        "nome": "Introdução aos Algoritmos",
+        "creditos": 6.0
+    },
+    {
+        "id": 135,
+        "codigo": "GAE325",
+        "nome": "Administração aplicada a Sistemas de Informação",
+        "creditos": 4.0
+    },
+    {
+        "id": 136,
+        "codigo": "GAT136",
+        "nome": "Introdução aos Sistemas Digitais",
+        "creditos": 4.0
+    },
+    {
+        "id": 137,
+        "codigo": "GCC241",
+        "nome": "Introdução a Computação",
+        "creditos": 2.0
+    },
+    {
+        "id": 138,
+        "codigo": "GAC107",
+        "nome": "Paradigmas de Linguagens de Programação",
+        "creditos": 4.0
+    },
+    {
+        "id": 139,
+        "codigo": "GAC108",
+        "nome": "Estruturas de Dados",
+        "creditos": 6.0
+    },
+    {
+        "id": 140,
+        "codigo": "GCC174",
+        "nome": "Sistemas de Informação",
+        "creditos": 4.0
+    },
+    {
+        "id": 141,
+        "codigo": "GGA133",
+        "nome": "Organizações, Sistemas e Métodos",
+        "creditos": 2.0
+    },
+    {
+        "id": 142,
+        "codigo": "GMM135",
+        "nome": "Matemática Discreta",
+        "creditos": 4.0
+    },
+    {
+        "id": 143,
+        "codigo": "GAC106",
+        "nome": "Práticas de Programação Orientada a Objetos",
+        "creditos": 4.0
+    },
+    {
+        "id": 144,
+        "codigo": "GCC122",
+        "nome": "Linguagens Formais e Autômatos",
+        "creditos": 4.0
+    },
+    {
+        "id": 145,
+        "codigo": "GCC194",
+        "nome": "Arquitetura de Computadores",
+        "creditos": 4.0
+    },
+    {
+        "id": 146,
+        "codigo": "GCC262",
+        "nome": "Grafos e suas Aplicações",
+        "creditos": 4.0
+    },
+    {
+        "id": 147,
+        "codigo": "GCC176",
+        "nome": "Gestão de Tecnologia da Informação",
+        "creditos": 4.0
+    },
+    {
+        "id": 148,
+        "codigo": "GCC188",
+        "nome": "Engenharia de Software",
+        "creditos": 4.0
+    },
+    {
+        "id": 149,
+        "codigo": "GCC219",
+        "nome": "Interação Humano-Computador",
+        "creditos": 4.0
+    },
+    {
+        "id": 150,
+        "codigo": "GCC263",
+        "nome": "Introdução a Sistemas de Banco de Dados",
+        "creditos": 4.0
+    },
+    {
+        "id": 151,
+        "codigo": "GCC175",
+        "nome": "Sistemas Gerenciadores de Banco de Dados",
+        "creditos": 4.0
+    },
+    {
+        "id": 152,
+        "codigo": "GCC242",
+        "nome": "Segurança, Auditoria e Avaliação de Sistemas de Informação",
+        "creditos": 4.0
+    },
+    {
+        "id": 153,
+        "codigo": "GCC244",
+        "nome": "Processos de Software",
+        "creditos": 4.0
+    },
+    {
+        "id": 154,
+        "codigo": "GCC253",
+        "nome": "Complexidade e Projetos de Algoritmos",
+        "creditos": 4.0
+    },
+    {
+        "id": 155,
+        "codigo": "GCC220",
+        "nome": "Metodologia de Pesquisa",
+        "creditos": 4.0
+    },
+    {
+        "id": 156,
+        "codigo": "GCC222",
+        "nome": "Ética, Computador e Sociedade",
+        "creditos": 4.0
+    },
+    {
+        "id": 157,
+        "codigo": "GCC243",
+        "nome": "Qualidade de Software",
+        "creditos": 4.0
+    },
+    {
+        "id": 158,
+        "codigo": "PRG514",
+        "nome": "Estágio Supervisionado/TCC",
+        "creditos": 30.0
+    },
+    {
+        "id": 159,
+        "codigo": "GAC105",
+        "nome": "Programação Paralela e Concorrente",
+        "creditos": 4.0
+    },
+    {
+        "id": 160,
+        "codigo": "GAC126",
+        "nome": "Programação Aplicada com Suporte de IA",
+        "creditos": 4.0
+    },
+    {
+        "id": 161,
+        "codigo": "GAC127",
+        "nome": "Mineração de Dados",
+        "creditos": 4.0
+    },
+    {
+        "id": 162,
+        "codigo": "GCC123",
+        "nome": "Arquitetura de Computadores II",
+        "creditos": 4.0
+    },
+    {
+        "id": 163,
+        "codigo": "GCC132",
+        "nome": "Modelagem e Implementação de Software",
+        "creditos": 4.0
+    },
+    {
+        "id": 164,
+        "codigo": "GCC221",
+        "nome": "Processamento Digital de Imagens",
+        "creditos": 4.0
+    },
+    {
+        "id": 165,
+        "codigo": "GCC268",
+        "nome": "Introdução a Deep Learning",
+        "creditos": 4.0
+    },
+    {
+        "id": 166,
+        "codigo": "GCC269",
+        "nome": "Fundamentos de Sistemas Multimídia",
+        "creditos": 4.0
+    },
+    {
+        "id": 167,
+        "codigo": "GCC270",
+        "nome": "Devops na Prática",
+        "creditos": 4.0
+    },
+    {
+        "id": 168,
+        "codigo": "GCC271",
+        "nome": "Internet das Coisas: Fundamentos e Aplicações",
+        "creditos": 4.0
+    },
+    {
+        "id": 169,
+        "codigo": "GCC272",
+        "nome": "Aplicações de Processamento Digital de Áudio Profissional",
+        "creditos": 4.0
+    },
+    {
+        "id": 170,
+        "codigo": "GCC273",
+        "nome": "Big-data: Processamento de Dados Massivos",
+        "creditos": 4.0
+    },
+    {
+        "id": 171,
+        "codigo": "GCC274",
+        "nome": "Aplicações de Redes Neurais Artificiais",
+        "creditos": 4.0
+    },
+    {
+        "id": 172,
+        "codigo": "GAE212",
+        "nome": "Planejamento e Programação na Administração Pública",
+        "creditos": 4.0
+    },
+    {
+        "id": 173,
+        "codigo": "GAE349",
+        "nome": "Marketing Digital",
+        "creditos": 4.0
+    },
+    {
+        "id": 174,
+        "codigo": "GAP101",
+        "nome": "Contabilidade Geral",
+        "creditos": 4.0
+    },
+    {
+        "id": 175,
+        "codigo": "GAP128",
+        "nome": "Tópicos em Comportamento Social",
+        "creditos": 4.0
+    },
+    {
+        "id": 176,
+        "codigo": "GCH102",
+        "nome": "Introdução à Filosofia",
+        "creditos": 4.0
+    },
+    {
+        "id": 177,
+        "codigo": "GCH104",
+        "nome": "Sociologia",
+        "creditos": 4.0
+    },
+    {
+        "id": 178,
+        "codigo": "GCH113",
+        "nome": "História da Lógica",
+        "creditos": 4.0
+    },
+    {
+        "id": 179,
+        "codigo": "GCH118",
+        "nome": "Ética I",
+        "creditos": 4.0
+    },
+    {
+        "id": 180,
+        "codigo": "GCH122",
+        "nome": "Ética II",
+        "creditos": 4.0
+    },
+    {
+        "id": 181,
+        "codigo": "GCH128",
+        "nome": "Filosofia da Ciência",
+        "creditos": 4.0
+    },
+    {
+        "id": 182,
+        "codigo": "GCH235",
+        "nome": "Introdução à Filosofia",
+        "creditos": 4.0
+    },
+    {
+        "id": 183,
+        "codigo": "GDE123",
+        "nome": "Educação Trabalho Ciência e Tecnologia",
+        "creditos": 2.0
+    },
+    {
+        "id": 184,
+        "codigo": "GDI158",
+        "nome": "Direito e Cidadania",
+        "creditos": 2.0
+    },
+    {
+        "id": 185,
+        "codigo": "GDI169",
+        "nome": "Direito Administrativo",
+        "creditos": 4.0
+    },
+    {
+        "id": 186,
+        "codigo": "GEL102",
+        "nome": "Leitura e Produção de Textos I",
+        "creditos": 2.0
+    },
+    {
+        "id": 187,
+        "codigo": "GMM126",
+        "nome": "Funções Elementares",
+        "creditos": 4.0
+    },
+    {
+        "id": 188,
+        "codigo": "GAC125",
+        "nome": "Introdução à Programação Orientada a Objetos",
+        "creditos": 4.0
+    },
+    {
+        "id": 189,
+        "codigo": "GCC265",
+        "nome": "Mentoria Acadêmica I",
+        "creditos": 2.0
+    },
+    {
+        "id": 190,
+        "codigo": "GCC266",
+        "nome": "Mentoria Acadêmica II",
+        "creditos": 2.0
+    },
+    {
+        "id": 191,
+        "codigo": "GCC267",
+        "nome": "Projeto Integrador I",
+        "creditos": 4.0
+    },
+    {
+        "id": 192,
+        "codigo": "TCC1448",
+        "nome": "Estágio Supervisionado/TCC",
+        "creditos": 0.0
+    },
+    {
+        "id": 193,
+        "codigo": "GAC111",
+        "nome": "Técnicas de Programação Aplicada à Engenharia",
+        "creditos": 6.0
+    },
+    {
+        "id": 194,
+        "codigo": "GAE225",
+        "nome": "Gestão e Desenvolvimento de Pessoas no Setor Público",
+        "creditos": 4.0
+    },
+    {
+        "id": 195,
+        "codigo": "GAE324",
+        "nome": "Comportamento Humano nas Organizações",
+        "creditos": 4.0
+    },
+    {
+        "id": 196,
+        "codigo": "GCH110",
+        "nome": "Psicologia",
+        "creditos": 2.0
+    },
+    {
+        "id": 197,
+        "codigo": "GCH268",
+        "nome": "Ética",
+        "creditos": 5.0
+    },
+    {
+        "id": 198,
+        "codigo": "GCH272",
+        "nome": "Lógica: História e Fundamentos",
+        "creditos": 5.0
+    },
+    {
+        "id": 199,
+        "codigo": "GDI166",
+        "nome": "Legislação e Direito Ambiental",
+        "creditos": 4.0
+    },
+    {
+        "id": 200,
+        "codigo": "GDI201",
+        "nome": "Direito Internacional dos Direitos Humanos",
+        "creditos": 2.0
+    },
+    {
+        "id": 201,
+        "codigo": "GDI256",
+        "nome": "Desenvolvimento Sustentável",
+        "creditos": 2.0
+    },
+    {
+        "id": 202,
+        "codigo": "GNU191",
+        "nome": "Saúde e cuidados na primeira infância",
+        "creditos": 2.0
+    },
+    {
+        "id": 203,
+        "codigo": "GNU192",
+        "nome": "Saúde e cuidados da mulher no pós parto",
+        "creditos": 2.0
+    }
+]

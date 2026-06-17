@@ -1,0 +1,3431 @@
+[
+    {
+        "id": 1,
+        "disciplina_id": 1,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 2,
+        "disciplina_id": 2,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 3,
+        "disciplina_id": 3,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 4,
+        "disciplina_id": 4,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 5,
+        "disciplina_id": 5,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 6,
+        "disciplina_id": 6,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 7,
+        "disciplina_id": 7,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 8,
+        "disciplina_id": 8,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 9,
+        "disciplina_id": 9,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 10,
+        "disciplina_id": 10,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 11,
+        "disciplina_id": 11,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 12,
+        "disciplina_id": 12,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 13,
+        "disciplina_id": 13,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 14,
+        "disciplina_id": 14,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 15,
+        "disciplina_id": 15,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 16,
+        "disciplina_id": 16,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 17,
+        "disciplina_id": 17,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 18,
+        "disciplina_id": 18,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 19,
+        "disciplina_id": 19,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 20,
+        "disciplina_id": 20,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 21,
+        "disciplina_id": 21,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 22,
+        "disciplina_id": 22,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 23,
+        "disciplina_id": 23,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 24,
+        "disciplina_id": 24,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 25,
+        "disciplina_id": 25,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 26,
+        "disciplina_id": 26,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 27,
+        "disciplina_id": 27,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 28,
+        "disciplina_id": 28,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 29,
+        "disciplina_id": 29,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 30,
+        "disciplina_id": 30,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 31,
+        "disciplina_id": 31,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 32,
+        "disciplina_id": 32,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 33,
+        "disciplina_id": 33,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 7,
+        "subgrupo": null
+    },
+    {
+        "id": 34,
+        "disciplina_id": 34,
+        "matriz_id": 1,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 70,
+        "semestre_sugerido": 8,
+        "subgrupo": null
+    },
+    {
+        "id": 35,
+        "disciplina_id": 35,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 36,
+        "disciplina_id": 36,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 37,
+        "disciplina_id": 37,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 38,
+        "disciplina_id": 38,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 39,
+        "disciplina_id": 39,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 40,
+        "disciplina_id": 40,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 41,
+        "disciplina_id": 41,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 42,
+        "disciplina_id": 42,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 43,
+        "disciplina_id": 43,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 44,
+        "disciplina_id": 44,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 45,
+        "disciplina_id": 45,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 46,
+        "disciplina_id": 46,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 47,
+        "disciplina_id": 47,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 48,
+        "disciplina_id": 48,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 49,
+        "disciplina_id": 49,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 50,
+        "disciplina_id": 50,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 51,
+        "disciplina_id": 51,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 52,
+        "disciplina_id": 52,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 53,
+        "disciplina_id": 53,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 54,
+        "disciplina_id": 54,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 55,
+        "disciplina_id": 55,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 56,
+        "disciplina_id": 56,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 57,
+        "disciplina_id": 57,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 58,
+        "disciplina_id": 58,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 59,
+        "disciplina_id": 59,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 60,
+        "disciplina_id": 60,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 61,
+        "disciplina_id": 61,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 62,
+        "disciplina_id": 62,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 63,
+        "disciplina_id": 63,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 64,
+        "disciplina_id": 64,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 65,
+        "disciplina_id": 65,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 66,
+        "disciplina_id": 66,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 67,
+        "disciplina_id": 67,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 68,
+        "disciplina_id": 68,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 69,
+        "disciplina_id": 69,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 70,
+        "disciplina_id": 70,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 71,
+        "disciplina_id": 71,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 72,
+        "disciplina_id": 72,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 73,
+        "disciplina_id": 73,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 74,
+        "disciplina_id": 74,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 75,
+        "disciplina_id": 75,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 76,
+        "disciplina_id": 76,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 77,
+        "disciplina_id": 77,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 78,
+        "disciplina_id": 78,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 79,
+        "disciplina_id": 79,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 80,
+        "disciplina_id": 80,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 81,
+        "disciplina_id": 81,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 82,
+        "disciplina_id": 82,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 83,
+        "disciplina_id": 83,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 84,
+        "disciplina_id": 84,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 85,
+        "disciplina_id": 85,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 86,
+        "disciplina_id": 86,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 87,
+        "disciplina_id": 87,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 88,
+        "disciplina_id": 88,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 89,
+        "disciplina_id": 89,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 90,
+        "disciplina_id": 90,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 91,
+        "disciplina_id": 91,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 92,
+        "disciplina_id": 92,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 93,
+        "disciplina_id": 93,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 94,
+        "disciplina_id": 94,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 95,
+        "disciplina_id": 95,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 96,
+        "disciplina_id": 96,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 97,
+        "disciplina_id": 97,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 98,
+        "disciplina_id": 98,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 99,
+        "disciplina_id": 99,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 100,
+        "disciplina_id": 100,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 101,
+        "disciplina_id": 101,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 102,
+        "disciplina_id": 102,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 103,
+        "disciplina_id": 103,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 104,
+        "disciplina_id": 104,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 105,
+        "disciplina_id": 105,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 106,
+        "disciplina_id": 106,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 107,
+        "disciplina_id": 107,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 108,
+        "disciplina_id": 108,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 109,
+        "disciplina_id": 109,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 110,
+        "disciplina_id": 110,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 111,
+        "disciplina_id": 111,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 112,
+        "disciplina_id": 112,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 113,
+        "disciplina_id": 113,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 114,
+        "disciplina_id": 114,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 115,
+        "disciplina_id": 115,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 116,
+        "disciplina_id": 116,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 117,
+        "disciplina_id": 117,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 118,
+        "disciplina_id": 118,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 119,
+        "disciplina_id": 119,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 120,
+        "disciplina_id": 120,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 121,
+        "disciplina_id": 121,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 122,
+        "disciplina_id": 122,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 123,
+        "disciplina_id": 123,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 124,
+        "disciplina_id": 124,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 125,
+        "disciplina_id": 125,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 126,
+        "disciplina_id": 126,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 127,
+        "disciplina_id": 127,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 128,
+        "disciplina_id": 128,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 129,
+        "disciplina_id": 129,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 130,
+        "disciplina_id": 130,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 131,
+        "disciplina_id": 131,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 132,
+        "disciplina_id": 132,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 133,
+        "disciplina_id": 133,
+        "matriz_id": 1,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Disciplinas Eletivas"
+    },
+    {
+        "id": 134,
+        "disciplina_id": 134,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 135,
+        "disciplina_id": 135,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 136,
+        "disciplina_id": 136,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 137,
+        "disciplina_id": 137,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 138,
+        "disciplina_id": 5,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 139,
+        "disciplina_id": 138,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 140,
+        "disciplina_id": 139,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 141,
+        "disciplina_id": 140,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 142,
+        "disciplina_id": 9,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 143,
+        "disciplina_id": 141,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 144,
+        "disciplina_id": 142,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 145,
+        "disciplina_id": 143,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 146,
+        "disciplina_id": 11,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 147,
+        "disciplina_id": 21,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 148,
+        "disciplina_id": 144,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 149,
+        "disciplina_id": 145,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 150,
+        "disciplina_id": 146,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 151,
+        "disciplina_id": 78,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 152,
+        "disciplina_id": 19,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 153,
+        "disciplina_id": 147,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 154,
+        "disciplina_id": 148,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 155,
+        "disciplina_id": 149,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 156,
+        "disciplina_id": 150,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 157,
+        "disciplina_id": 24,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 158,
+        "disciplina_id": 29,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 159,
+        "disciplina_id": 151,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 160,
+        "disciplina_id": 152,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 161,
+        "disciplina_id": 153,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 162,
+        "disciplina_id": 154,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 163,
+        "disciplina_id": 27,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 164,
+        "disciplina_id": 28,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 165,
+        "disciplina_id": 25,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 166,
+        "disciplina_id": 155,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 50,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 167,
+        "disciplina_id": 156,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 7,
+        "subgrupo": null
+    },
+    {
+        "id": 168,
+        "disciplina_id": 157,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 7,
+        "subgrupo": null
+    },
+    {
+        "id": 169,
+        "disciplina_id": 158,
+        "matriz_id": 2,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 70,
+        "semestre_sugerido": 8,
+        "subgrupo": null
+    },
+    {
+        "id": 170,
+        "disciplina_id": 159,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 171,
+        "disciplina_id": 38,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 172,
+        "disciplina_id": 39,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 173,
+        "disciplina_id": 160,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 174,
+        "disciplina_id": 161,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 175,
+        "disciplina_id": 162,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 176,
+        "disciplina_id": 163,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 177,
+        "disciplina_id": 32,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 178,
+        "disciplina_id": 82,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 179,
+        "disciplina_id": 83,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 180,
+        "disciplina_id": 84,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 181,
+        "disciplina_id": 85,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 182,
+        "disciplina_id": 90,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 183,
+        "disciplina_id": 93,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 184,
+        "disciplina_id": 95,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 185,
+        "disciplina_id": 96,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 186,
+        "disciplina_id": 97,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 187,
+        "disciplina_id": 101,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 188,
+        "disciplina_id": 105,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 189,
+        "disciplina_id": 164,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 190,
+        "disciplina_id": 107,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 191,
+        "disciplina_id": 108,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 192,
+        "disciplina_id": 109,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 193,
+        "disciplina_id": 110,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 194,
+        "disciplina_id": 114,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 195,
+        "disciplina_id": 118,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 196,
+        "disciplina_id": 119,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 197,
+        "disciplina_id": 120,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 198,
+        "disciplina_id": 165,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 199,
+        "disciplina_id": 166,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 200,
+        "disciplina_id": 167,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 201,
+        "disciplina_id": 168,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 202,
+        "disciplina_id": 169,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 203,
+        "disciplina_id": 170,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 204,
+        "disciplina_id": 171,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 205,
+        "disciplina_id": 130,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo ABC: Ciência da Computação e Computação Aplicada"
+    },
+    {
+        "id": 206,
+        "disciplina_id": 45,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 207,
+        "disciplina_id": 46,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 208,
+        "disciplina_id": 47,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 209,
+        "disciplina_id": 48,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 210,
+        "disciplina_id": 49,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 211,
+        "disciplina_id": 50,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 212,
+        "disciplina_id": 51,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 213,
+        "disciplina_id": 52,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 214,
+        "disciplina_id": 53,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 215,
+        "disciplina_id": 54,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 216,
+        "disciplina_id": 55,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 217,
+        "disciplina_id": 56,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 218,
+        "disciplina_id": 57,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 219,
+        "disciplina_id": 58,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 220,
+        "disciplina_id": 59,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 221,
+        "disciplina_id": 60,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 222,
+        "disciplina_id": 172,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 223,
+        "disciplina_id": 61,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 224,
+        "disciplina_id": 62,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 225,
+        "disciplina_id": 63,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 226,
+        "disciplina_id": 173,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 227,
+        "disciplina_id": 174,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 228,
+        "disciplina_id": 64,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 229,
+        "disciplina_id": 65,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 230,
+        "disciplina_id": 66,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 231,
+        "disciplina_id": 67,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 232,
+        "disciplina_id": 68,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 233,
+        "disciplina_id": 69,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 234,
+        "disciplina_id": 70,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 235,
+        "disciplina_id": 71,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 236,
+        "disciplina_id": 175,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 237,
+        "disciplina_id": 72,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 238,
+        "disciplina_id": 73,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 239,
+        "disciplina_id": 74,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 240,
+        "disciplina_id": 76,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 241,
+        "disciplina_id": 77,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 242,
+        "disciplina_id": 176,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 243,
+        "disciplina_id": 177,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 244,
+        "disciplina_id": 178,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 245,
+        "disciplina_id": 179,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 246,
+        "disciplina_id": 180,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 247,
+        "disciplina_id": 181,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 248,
+        "disciplina_id": 182,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 249,
+        "disciplina_id": 183,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 250,
+        "disciplina_id": 122,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 251,
+        "disciplina_id": 123,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 252,
+        "disciplina_id": 124,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 253,
+        "disciplina_id": 184,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 254,
+        "disciplina_id": 185,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 255,
+        "disciplina_id": 186,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 256,
+        "disciplina_id": 126,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 257,
+        "disciplina_id": 127,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 258,
+        "disciplina_id": 128,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 259,
+        "disciplina_id": 129,
+        "matriz_id": 2,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo D: Administração e Ciências Humanas"
+    },
+    {
+        "id": 260,
+        "disciplina_id": 134,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 261,
+        "disciplina_id": 135,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 262,
+        "disciplina_id": 136,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 263,
+        "disciplina_id": 137,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 264,
+        "disciplina_id": 187,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 1,
+        "subgrupo": null
+    },
+    {
+        "id": 265,
+        "disciplina_id": 188,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 266,
+        "disciplina_id": 21,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 267,
+        "disciplina_id": 140,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 268,
+        "disciplina_id": 9,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 269,
+        "disciplina_id": 142,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 2,
+        "subgrupo": null
+    },
+    {
+        "id": 270,
+        "disciplina_id": 139,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 271,
+        "disciplina_id": 11,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 272,
+        "disciplina_id": 145,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 273,
+        "disciplina_id": 150,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 274,
+        "disciplina_id": 189,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 275,
+        "disciplina_id": 141,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 3,
+        "subgrupo": null
+    },
+    {
+        "id": 276,
+        "disciplina_id": 19,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 277,
+        "disciplina_id": 24,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 278,
+        "disciplina_id": 147,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 279,
+        "disciplina_id": 148,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 280,
+        "disciplina_id": 149,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 4,
+        "subgrupo": null
+    },
+    {
+        "id": 281,
+        "disciplina_id": 28,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 282,
+        "disciplina_id": 29,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 283,
+        "disciplina_id": 151,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 284,
+        "disciplina_id": 152,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 285,
+        "disciplina_id": 146,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 5,
+        "subgrupo": null
+    },
+    {
+        "id": 286,
+        "disciplina_id": 39,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 287,
+        "disciplina_id": 27,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 288,
+        "disciplina_id": 25,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 289,
+        "disciplina_id": 153,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 290,
+        "disciplina_id": 154,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 6,
+        "subgrupo": null
+    },
+    {
+        "id": 291,
+        "disciplina_id": 155,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 50,
+        "semestre_sugerido": 7,
+        "subgrupo": null
+    },
+    {
+        "id": 292,
+        "disciplina_id": 157,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 7,
+        "subgrupo": null
+    },
+    {
+        "id": 293,
+        "disciplina_id": 190,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 40,
+        "semestre_sugerido": 7,
+        "subgrupo": null
+    },
+    {
+        "id": 294,
+        "disciplina_id": 191,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": 7,
+        "subgrupo": null
+    },
+    {
+        "id": 295,
+        "disciplina_id": 156,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 40,
+        "semestre_sugerido": 8,
+        "subgrupo": null
+    },
+    {
+        "id": 296,
+        "disciplina_id": 192,
+        "matriz_id": 3,
+        "tipo": "OBRIGATORIA",
+        "progresso_necessario": 60,
+        "semestre_sugerido": 8,
+        "subgrupo": null
+    },
+    {
+        "id": 297,
+        "disciplina_id": 159,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 298,
+        "disciplina_id": 143,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 299,
+        "disciplina_id": 193,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 300,
+        "disciplina_id": 38,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 301,
+        "disciplina_id": 160,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 302,
+        "disciplina_id": 161,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 303,
+        "disciplina_id": 78,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 304,
+        "disciplina_id": 144,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 305,
+        "disciplina_id": 163,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 306,
+        "disciplina_id": 32,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 307,
+        "disciplina_id": 82,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 308,
+        "disciplina_id": 83,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 309,
+        "disciplina_id": 84,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 310,
+        "disciplina_id": 85,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 311,
+        "disciplina_id": 90,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 312,
+        "disciplina_id": 93,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 313,
+        "disciplina_id": 95,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 314,
+        "disciplina_id": 96,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 315,
+        "disciplina_id": 97,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 316,
+        "disciplina_id": 101,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 317,
+        "disciplina_id": 105,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 318,
+        "disciplina_id": 107,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 319,
+        "disciplina_id": 108,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 320,
+        "disciplina_id": 109,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 321,
+        "disciplina_id": 110,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 322,
+        "disciplina_id": 114,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 323,
+        "disciplina_id": 118,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 324,
+        "disciplina_id": 119,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 325,
+        "disciplina_id": 120,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 326,
+        "disciplina_id": 165,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 327,
+        "disciplina_id": 166,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 328,
+        "disciplina_id": 167,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 329,
+        "disciplina_id": 168,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 330,
+        "disciplina_id": 169,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 331,
+        "disciplina_id": 170,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 332,
+        "disciplina_id": 171,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 333,
+        "disciplina_id": 130,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 334,
+        "disciplina_id": 5,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo A: Computação"
+    },
+    {
+        "id": 335,
+        "disciplina_id": 45,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 336,
+        "disciplina_id": 46,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 337,
+        "disciplina_id": 47,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 338,
+        "disciplina_id": 48,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 339,
+        "disciplina_id": 49,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 340,
+        "disciplina_id": 50,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 341,
+        "disciplina_id": 51,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 342,
+        "disciplina_id": 53,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 343,
+        "disciplina_id": 54,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 344,
+        "disciplina_id": 55,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 345,
+        "disciplina_id": 60,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 346,
+        "disciplina_id": 194,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 347,
+        "disciplina_id": 62,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 348,
+        "disciplina_id": 63,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 349,
+        "disciplina_id": 195,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 350,
+        "disciplina_id": 173,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 351,
+        "disciplina_id": 174,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 352,
+        "disciplina_id": 64,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 353,
+        "disciplina_id": 65,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 354,
+        "disciplina_id": 66,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 355,
+        "disciplina_id": 67,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 356,
+        "disciplina_id": 68,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 357,
+        "disciplina_id": 69,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 358,
+        "disciplina_id": 70,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 359,
+        "disciplina_id": 71,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 360,
+        "disciplina_id": 72,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 361,
+        "disciplina_id": 73,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 362,
+        "disciplina_id": 74,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 363,
+        "disciplina_id": 76,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 364,
+        "disciplina_id": 77,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 365,
+        "disciplina_id": 176,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 366,
+        "disciplina_id": 177,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 367,
+        "disciplina_id": 196,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 368,
+        "disciplina_id": 197,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 369,
+        "disciplina_id": 198,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 370,
+        "disciplina_id": 122,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 371,
+        "disciplina_id": 124,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 372,
+        "disciplina_id": 199,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 373,
+        "disciplina_id": 185,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 374,
+        "disciplina_id": 200,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 375,
+        "disciplina_id": 201,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 376,
+        "disciplina_id": 186,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 377,
+        "disciplina_id": 126,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 378,
+        "disciplina_id": 127,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 379,
+        "disciplina_id": 128,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 380,
+        "disciplina_id": 202,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    },
+    {
+        "id": 381,
+        "disciplina_id": 203,
+        "matriz_id": 3,
+        "tipo": "ELETIVA",
+        "progresso_necessario": 0,
+        "semestre_sugerido": null,
+        "subgrupo": "Subgrupo B: Administração, Economia e Ciências Humanas"
+    }
+]
