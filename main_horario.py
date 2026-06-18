@@ -223,31 +223,36 @@ id_horario = 1
 
 for codigo, ofertas in cache_por_codigo.items():
     dms = codigo_para_dms.get(codigo, [])
-    disciplina_matriz_id = dms[0]["id"] if dms else None
+    if not dms:
+        # ainda assim grava as ofertas sem vínculo de matriz (opcional)
+        dms = [{"id": None}]
 
-    for oferta in ofertas:
-        turma_id_atual = id_turma
-        dados_turmas.append({
-            "id": turma_id_atual,
-            "professor": oferta["professor"],
-            "periodo_letivo": oferta["periodo_letivo"],
-            "codigo_turma": oferta["codigo_turma"],
-            "disciplina_matriz_id": disciplina_matriz_id,
-        })
+    for dm in dms:  # <-- FANOUT: replica para cada disciplina_matriz
+        disciplina_matriz_id = dm["id"]
 
-        for h in oferta["horarios"]:
-            dados_horarios.append({
-                "id": id_horario,
-                "turma_id": turma_id_atual,
-                "dia": h["dia"],
-                "hora_inicio": h["hora_inicio"],
-                "hora_fim": h["hora_fim"],
-                "sala": h["sala"],
+        for oferta in ofertas:
+            turma_id_atual = id_turma
+            dados_turmas.append({
+                "id": turma_id_atual,
+                "professor": oferta["professor"],
+                "periodo_letivo": oferta["periodo_letivo"],
+                "codigo_turma": oferta["codigo_turma"],
+                "disciplina_matriz_id": disciplina_matriz_id,
             })
-            id_horario += 1
 
-        id_turma += 1
-        
+            for h in oferta["horarios"]:
+                dados_horarios.append({
+                    "id": id_horario,
+                    "turma_id": turma_id_atual,
+                    "dia": h["dia"],
+                    "hora_inicio": h["hora_inicio"],
+                    "hora_fim": h["hora_fim"],
+                    "sala": h["sala"],
+                })
+                id_horario += 1
+
+            id_turma += 1
+
 os.makedirs(PASTA_DATA, exist_ok=True)
 with open(os.path.join(PASTA_DATA, "turma.json"), "w", encoding="utf-8") as f:
     json.dump(dados_turmas, f, ensure_ascii=False, indent=4)
