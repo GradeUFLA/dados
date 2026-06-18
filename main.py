@@ -59,6 +59,9 @@ try:
 
     for i, curso in enumerate(cursos, start=1):
 
+        #if "G014" not in str(curso["codigo"]).upper(): #apagar
+        #    continue
+
         navegador.delete_all_cookies()
         navegador.get(url_inicial)
         try:

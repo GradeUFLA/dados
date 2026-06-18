@@ -89,10 +89,10 @@ def carregar_periodos(sessao):
 
 #processar 1 codigo
 def processar_codigo(codigo, periodos):
-    """Retorna lista de ofertas SEM ids (ids são atribuídos no fim, item 3)."""
     sessao = requests.Session()
     sessao.headers.update(HEADERS)
     ofertas = []
+    cod_ofertas_vistos = set()   # <<< dedupe global por código
 
     for periodo in periodos:
         resp = requisicao_com_retry(
@@ -105,57 +105,54 @@ def processar_codigo(codigo, periodos):
         )
         pausa()
         if resp is None:
-            print(f"   [{codigo}] período {periodo['texto']} pulado (sem resposta).")
             continue
 
         soup_busca = BeautifulSoup(resp.text, "html.parser")
         if "Nenhuma oferta de disciplina" in soup_busca.get_text(" ", strip=True):
             continue
 
-        #coletar links de oferta
         links = []
+        vistos_nesta_pagina = set()   # <<< dedupe por página
         for link in soup_busca.select("a[href*='cod_oferta_disciplina'][href*='op=abrir']"):
             href = link.get("href")
             if not href or "ajuda" in (link.get("class") or []):
                 continue
-            titulo = link.get("title") or link.get_text(" ", strip=True)
-            if not titulo:
-                continue
             qs = parse_qs(urlparse(href).query)
             cod_oferta = (qs.get("cod_oferta_disciplina") or [None])[0]
+            if not cod_oferta:
+                continue
+            if cod_oferta in vistos_nesta_pagina or cod_oferta in cod_ofertas_vistos:
+                continue
+            vistos_nesta_pagina.add(cod_oferta)
+
             links.append({
                 "url": normalizar_url(URL_HORARIOS, href),
                 "codigo_turma": extrair_nome_turma(link),
                 "cod_oferta": cod_oferta,
             })
 
-        #visitar cada oferta (GET) e extrair professor + horários
+        print(f"[{codigo}] {periodo['texto']}: {len(links)} oferta(s) única(s)")
+
         for oferta in links:
             r_det = requisicao_com_retry(sessao, "GET", oferta["url"])
             pausa()
             if r_det is None:
-                print(f"   [{codigo}] oferta {oferta['codigo_turma']} pulada (sem resposta).")
                 continue
             try:
                 soup_det = BeautifulSoup(r_det.text, "html.parser")
-
-                nome_professor = extrair_nome_professor(soup_det)
-                #turma_id provisório = 0; ids reais são gerados depois
+                nome_professor = extrair_nome_professor(soup_det, cod_oferta=oferta["cod_oferta"])
                 registros, _ = extrair_horarios(soup_det, 0, 1, cod_oferta=oferta["cod_oferta"])
                 horarios = [
-                    {
-                        "dia": h["dia"],
-                        "hora_inicio": h["hora_inicio"],
-                        "hora_fim": h["hora_fim"],
-                        "sala": h["sala"],
-                    }
+                    {"dia": h["dia"], "hora_inicio": h["hora_inicio"],
+                     "hora_fim": h["hora_fim"], "sala": h["sala"]}
                     for h in registros
                 ]
-
+                cod_ofertas_vistos.add(oferta["cod_oferta"])   # <<< marca como já coletada
                 ofertas.append({
                     "professor": nome_professor,
                     "periodo_letivo": periodo["texto"],
                     "codigo_turma": oferta["codigo_turma"],
+                    "cod_oferta": oferta["cod_oferta"],        # <<< guarde para auditoria
                     "horarios": horarios,
                 })
             except Exception as e:
@@ -223,6 +220,9 @@ id_horario = 1
 
 for codigo, ofertas in cache_por_codigo.items():
     dms = codigo_para_dms.get(codigo, [])
+    dms = codigo_para_dms.get(codigo, []) or [{"id": None}]
+    print(f"[FANOUT] {codigo}: {len(ofertas)} oferta(s) × {len(dms)} matriz(es) "
+          f"= {len(ofertas) * len(dms)} turma(s)")
     if not dms:
         # ainda assim grava as ofertas sem vínculo de matriz (opcional)
         dms = [{"id": None}]

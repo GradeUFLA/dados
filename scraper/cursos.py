@@ -16,7 +16,8 @@ def obter_lista_cursos(navegador, wait):
         {
             "id": opt.get_attribute("value"),
             #separa o nome do codigo
-            "nome": opt.text.strip().split(" - ", 1)[1] if " - " in opt.text else opt.text.strip()
+            "nome": opt.text.strip().split(" - ", 1)[1] if " - " in opt.text else opt.text.strip(),
+            "codigo": opt.text.strip()
         }
         for opt in dropdown_cursos.options if opt.get_attribute("value")
     ]
