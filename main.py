@@ -135,7 +135,7 @@ try:
                         "id": id_relacao_contador,
                         "disciplina_id": id_disciplina_vinculada,
                         "matriz_id": matriz_id,
-                        "tipo": d["tipo"],  # tipo correto POR matriz (obrigatória/eletiva)
+                        "tipo": d["tipo"],  # tipo correto por matriz (obrigatória/eletiva)
                         "progresso_necessario": d.get("progresso_necessario"),
                         "semestre_sugerido": d.get("semestre"),
                         "subgrupo": d.get("subgrupo"),

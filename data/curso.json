@@ -1,8 +1,416 @@
 [
     {
         "id": 1,
+        "id_sig": "68",
+        "nome": "Bacharelado Interdisciplinar em Inovação, Ciência e Tecnologia (BICT) (Bacharelado)",
+        "codigo": "GCT039"
+    },
+    {
+        "id": 2,
+        "id_sig": "71",
+        "nome": "Engenharia de Produção (Bacharelado)",
+        "codigo": "GCT040"
+    },
+    {
+        "id": 3,
+        "id_sig": "1",
+        "nome": "Agronomia (Bacharelado)",
+        "codigo": "G001"
+    },
+    {
+        "id": 4,
+        "id_sig": "2",
+        "nome": "Zootecnia (Bacharelado)",
+        "codigo": "G002"
+    },
+    {
+        "id": 5,
+        "id_sig": "3",
+        "nome": "Engenharia Agrícola (Bacharelado)",
+        "codigo": "G003"
+    },
+    {
+        "id": 6,
+        "id_sig": "5",
+        "nome": "Engenharia Florestal (Bacharelado)",
+        "codigo": "G005"
+    },
+    {
+        "id": 7,
+        "id_sig": "7",
+        "nome": "Medicina Veterinária (Bacharelado)",
+        "codigo": "G007"
+    },
+    {
+        "id": 8,
+        "id_sig": "9",
+        "nome": "Administração (Bacharelado)",
+        "codigo": "G009"
+    },
+    {
+        "id": 9,
+        "id_sig": "10",
+        "nome": "Ciência da Computação (Bacharelado)",
+        "codigo": "G010"
+    },
+    {
+        "id": 10,
+        "id_sig": "11",
+        "nome": "Engenharia de Alimentos (Bacharelado)",
+        "codigo": "G011"
+    },
+    {
+        "id": 11,
+        "id_sig": "12",
+        "nome": "Ciências Biológicas (Bacharelado)",
+        "codigo": "G012"
+    },
+    {
+        "id": 12,
+        "id_sig": "13",
+        "nome": "Química (Licenciatura Plena)",
+        "codigo": "G013"
+    },
+    {
+        "id": 13,
         "id_sig": "14",
         "nome": "Sistemas de Informação (Bacharelado)",
         "codigo": "G014"
+    },
+    {
+        "id": 14,
+        "id_sig": "15",
+        "nome": "Matemática (Licenciatura Plena)",
+        "codigo": "G015"
+    },
+    {
+        "id": 15,
+        "id_sig": "18",
+        "nome": "Física (Licenciatura Plena)",
+        "codigo": "G018"
+    },
+    {
+        "id": 16,
+        "id_sig": "19",
+        "nome": "Engenharia Ambiental e Sanitária (Bacharelado)",
+        "codigo": "G019"
+    },
+    {
+        "id": 17,
+        "id_sig": "20",
+        "nome": "Ciências Biológicas (Licenciatura Plena)",
+        "codigo": "G020"
+    },
+    {
+        "id": 18,
+        "id_sig": "21",
+        "nome": "Química (Bacharelado)",
+        "codigo": "G021"
+    },
+    {
+        "id": 19,
+        "id_sig": "22",
+        "nome": "Engenharia de Controle e Automação (Bacharelado)",
+        "codigo": "G022"
+    },
+    {
+        "id": 20,
+        "id_sig": "23",
+        "nome": "Nutrição (Bacharelado)",
+        "codigo": "G023"
+    },
+    {
+        "id": 21,
+        "id_sig": "29",
+        "nome": "Administração Pública (Bacharelado)",
+        "codigo": "GD002"
+    },
+    {
+        "id": 22,
+        "id_sig": "33",
+        "nome": "Filosofia (Licenciatura Plena)",
+        "codigo": "G024"
+    },
+    {
+        "id": 23,
+        "id_sig": "34",
+        "nome": "Letras (Licenciatura Plena)",
+        "codigo": "G025"
+    },
+    {
+        "id": 24,
+        "id_sig": "35",
+        "nome": "Administração Pública (Bacharelado)",
+        "codigo": "G026"
+    },
+    {
+        "id": 25,
+        "id_sig": "38",
+        "nome": "Letras/Português (Licenciatura Plena)",
+        "codigo": "GD004"
+    },
+    {
+        "id": 26,
+        "id_sig": "40",
+        "nome": "Direito (Bacharelado)",
+        "codigo": "G027"
+    },
+    {
+        "id": 27,
+        "id_sig": "43",
+        "nome": "Pedagogia (Licenciatura Plena)",
+        "codigo": "GD006"
+    },
+    {
+        "id": 28,
+        "id_sig": "45",
+        "nome": "Educação Física (Licenciatura Plena)",
+        "codigo": "G028"
+    },
+    {
+        "id": 29,
+        "id_sig": "47",
+        "nome": "Educação Física (Bacharelado)",
+        "codigo": "G029"
+    },
+    {
+        "id": 30,
+        "id_sig": "51",
+        "nome": "Engenharia Civil (Bacharelado)",
+        "codigo": "G031"
+    },
+    {
+        "id": 31,
+        "id_sig": "53",
+        "nome": "Engenharia Mecânica (Bacharelado)",
+        "codigo": "G032"
+    },
+    {
+        "id": 32,
+        "id_sig": "55",
+        "nome": "Engenharia Química (Bacharelado)",
+        "codigo": "G033"
+    },
+    {
+        "id": 33,
+        "id_sig": "56",
+        "nome": "Engenharia de Materiais (Bacharelado)",
+        "codigo": "G034"
+    },
+    {
+        "id": 34,
+        "id_sig": "57",
+        "nome": "Medicina (Bacharelado)",
+        "codigo": "G035"
+    },
+    {
+        "id": 35,
+        "id_sig": "59",
+        "nome": "Pedagogia (Licenciatura Plena)",
+        "codigo": "G036"
+    },
+    {
+        "id": 36,
+        "id_sig": "63",
+        "nome": "Engenharia Física (Bacharelado)",
+        "codigo": "G037"
+    },
+    {
+        "id": 37,
+        "id_sig": "66",
+        "nome": "Curso Componentes de Temas Transversais (CTT) (Graduação)",
+        "codigo": "G038"
+    },
+    {
+        "id": 38,
+        "id_sig": "72",
+        "nome": "Engenharia de Software (Bacharelado)",
+        "codigo": "GCT041"
+    },
+    {
+        "id": 39,
+        "id_sig": "73",
+        "nome": "Engenharia Elétrica (Bacharelado)",
+        "codigo": "GCT042"
+    },
+    {
+        "id": 40,
+        "id_sig": "80",
+        "nome": "Educação Física (Licenciatura Plena)",
+        "codigo": "G044"
+    },
+    {
+        "id": 41,
+        "id_sig": "81",
+        "nome": "Educação Física (Bacharelado)",
+        "codigo": "G045"
+    },
+    {
+        "id": 42,
+        "id_sig": "82",
+        "nome": "Bacharelado Interdisciplinar em Inovação, Ciência e Tecnologia (BICT) (Bacharelado)",
+        "codigo": "G046"
+    },
+    {
+        "id": 43,
+        "id_sig": "83",
+        "nome": "Engenharia Agrícola (Bacharelado)",
+        "codigo": "G047"
+    },
+    {
+        "id": 44,
+        "id_sig": "84",
+        "nome": "Engenharia Física (Bacharelado)",
+        "codigo": "G048"
+    },
+    {
+        "id": 45,
+        "id_sig": "85",
+        "nome": "Engenharia Civil (Bacharelado)",
+        "codigo": "G050"
+    },
+    {
+        "id": 46,
+        "id_sig": "86",
+        "nome": "Engenharia Mecânica (Bacharelado)",
+        "codigo": "G051"
+    },
+    {
+        "id": 47,
+        "id_sig": "87",
+        "nome": "Engenharia Física (Bacharelado)",
+        "codigo": "G049"
+    },
+    {
+        "id": 48,
+        "id_sig": "88",
+        "nome": "Engenharia Química (Bacharelado)",
+        "codigo": "G052"
+    },
+    {
+        "id": 49,
+        "id_sig": "89",
+        "nome": "Engenharia de Materiais (Bacharelado)",
+        "codigo": "G053"
+    },
+    {
+        "id": 50,
+        "id_sig": "90",
+        "nome": "Engenharia de Materiais (Bacharelado)",
+        "codigo": "G054"
+    },
+    {
+        "id": 51,
+        "id_sig": "93",
+        "nome": "Letras Português e suas Literaturas (Licenciatura Plena)",
+        "codigo": "G056"
+    },
+    {
+        "id": 52,
+        "id_sig": "94",
+        "nome": "Letras Português, Inglês e suas Literaturas (Licenciatura Plena)",
+        "codigo": "G057"
+    },
+    {
+        "id": 53,
+        "id_sig": "95",
+        "nome": "Estatística (Bacharelado)",
+        "codigo": "G058"
+    },
+    {
+        "id": 54,
+        "id_sig": "96",
+        "nome": "Engenharia Civil (Bacharelado)",
+        "codigo": "G059"
+    },
+    {
+        "id": 55,
+        "id_sig": "97",
+        "nome": "Engenharia Mecânica (Bacharelado)",
+        "codigo": "G060"
+    },
+    {
+        "id": 56,
+        "id_sig": "98",
+        "nome": "Engenharia Química (Bacharelado)",
+        "codigo": "G061"
+    },
+    {
+        "id": 57,
+        "id_sig": "99",
+        "nome": "Gestão do Agronegócio (Bacharelado)",
+        "codigo": "G062"
+    },
+    {
+        "id": 58,
+        "id_sig": "100",
+        "nome": "Jogos Digitais (Tecnológico)",
+        "codigo": "G063"
+    },
+    {
+        "id": 59,
+        "id_sig": "101",
+        "nome": "Segurança Cibernética (Tecnológico)",
+        "codigo": "G064"
+    },
+    {
+        "id": 60,
+        "id_sig": "102",
+        "nome": "Engenharia Financeira e Inovação Digital (Tecnológico)",
+        "codigo": "G065"
+    },
+    {
+        "id": 61,
+        "id_sig": "103",
+        "nome": "Comunicação Integrada e Mídias Digitais (Tecnológico)",
+        "codigo": "G066"
+    },
+    {
+        "id": 62,
+        "id_sig": "104",
+        "nome": "Enfermagem (Bacharelado)",
+        "codigo": "G067"
+    },
+    {
+        "id": 63,
+        "id_sig": "105",
+        "nome": "Ciências Sociais (Bacharelado)",
+        "codigo": "G068"
+    },
+    {
+        "id": 64,
+        "id_sig": "106",
+        "nome": "Automação Industrial (Tecnológico)",
+        "codigo": "G069"
+    },
+    {
+        "id": 65,
+        "id_sig": "107",
+        "nome": "Sistemas para Internet (Tecnológico)",
+        "codigo": "G070"
+    },
+    {
+        "id": 66,
+        "id_sig": "108",
+        "nome": "Viticultura e Enologia (Tecnológico)",
+        "codigo": "G071"
+    },
+    {
+        "id": 67,
+        "id_sig": "109",
+        "nome": "Inteligência Artificial (Tecnológico)",
+        "codigo": "G073"
+    },
+    {
+        "id": 68,
+        "id_sig": "110",
+        "nome": "Terapia Ocupacional (Bacharelado)",
+        "codigo": "G074"
+    },
+    {
+        "id": 69,
+        "id_sig": "111",
+        "nome": "Fonoaudiologia (Bacharelado)",
+        "codigo": "G072"
     }
 ]

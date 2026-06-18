@@ -1,26 +1,1194 @@
 [
     {
         "id": 1,
+        "codigo": "2022/01",
+        "ano": "2022",
+        "curso_id": 1,
+        "creditos_totais": 177.67,
+        "num_semestres": "6"
+    },
+    {
+        "id": 2,
+        "codigo": "2023/02",
+        "ano": "2023",
+        "curso_id": 1,
+        "creditos_totais": 177.67,
+        "num_semestres": "6"
+    },
+    {
+        "id": 3,
+        "codigo": "2025/01",
+        "ano": "2025",
+        "curso_id": 2,
+        "creditos_totais": 266.13,
+        "num_semestres": "10"
+    },
+    {
+        "id": 4,
         "codigo": "2013/02",
         "ano": "2013",
-        "curso_id": 1,
+        "curso_id": 3,
+        "creditos_totais": 287.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 5,
+        "codigo": "2019/01",
+        "ano": "2019",
+        "curso_id": 3,
+        "creditos_totais": 290.13,
+        "num_semestres": "9"
+    },
+    {
+        "id": 6,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 3,
+        "creditos_totais": 306.33,
+        "num_semestres": "9"
+    },
+    {
+        "id": 7,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 4,
+        "creditos_totais": 291.27,
+        "num_semestres": "10"
+    },
+    {
+        "id": 8,
+        "codigo": "2018/01",
+        "ano": "2018",
+        "curso_id": 4,
+        "creditos_totais": 289.53,
+        "num_semestres": "10"
+    },
+    {
+        "id": 9,
+        "codigo": "2020/02",
+        "ano": "2020",
+        "curso_id": 4,
+        "creditos_totais": 277.67,
+        "num_semestres": "10"
+    },
+    {
+        "id": 10,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 4,
+        "creditos_totais": 295.4,
+        "num_semestres": "10"
+    },
+    {
+        "id": 11,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 5,
+        "creditos_totais": 318.47,
+        "num_semestres": "10"
+    },
+    {
+        "id": 12,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 5,
+        "creditos_totais": 294.07,
+        "num_semestres": "10"
+    },
+    {
+        "id": 13,
+        "codigo": "2012/01",
+        "ano": "2012",
+        "curso_id": 6,
+        "creditos_totais": 294.67,
+        "num_semestres": "10"
+    },
+    {
+        "id": 14,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 6,
+        "creditos_totais": 302.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 15,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 6,
+        "creditos_totais": 313.67,
+        "num_semestres": "10"
+    },
+    {
+        "id": 16,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 7,
+        "creditos_totais": 321.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 17,
+        "codigo": "2016/01",
+        "ano": "2016",
+        "curso_id": 7,
+        "creditos_totais": 321.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 18,
+        "codigo": "2022/02",
+        "ano": "2022",
+        "curso_id": 7,
+        "creditos_totais": 341.4,
+        "num_semestres": "10"
+    },
+    {
+        "id": 19,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 8,
+        "creditos_totais": 222.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 20,
+        "codigo": "2014/01",
+        "ano": "2014",
+        "curso_id": 8,
+        "creditos_totais": 222.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 21,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 8,
+        "creditos_totais": 219.73,
+        "num_semestres": "8"
+    },
+    {
+        "id": 22,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 9,
+        "creditos_totais": 231.2,
+        "num_semestres": "8"
+    },
+    {
+        "id": 23,
+        "codigo": "2016/01",
+        "ano": "2016",
+        "curso_id": 9,
+        "creditos_totais": 241.0,
+        "num_semestres": "8"
+    },
+    {
+        "id": 24,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 9,
+        "creditos_totais": 218.2,
+        "num_semestres": "8"
+    },
+    {
+        "id": 25,
+        "codigo": "2011/01",
+        "ano": "2011",
+        "curso_id": 10,
+        "creditos_totais": 293.53,
+        "num_semestres": "10"
+    },
+    {
+        "id": 26,
+        "codigo": "2011/02",
+        "ano": "2011",
+        "curso_id": 10,
+        "creditos_totais": 285.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 27,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 10,
+        "creditos_totais": 298.07,
+        "num_semestres": "10"
+    },
+    {
+        "id": 28,
+        "codigo": "2017/01",
+        "ano": "2017",
+        "curso_id": 10,
+        "creditos_totais": 298.07,
+        "num_semestres": "10"
+    },
+    {
+        "id": 29,
+        "codigo": "2020/01",
+        "ano": "2020",
+        "curso_id": 10,
+        "creditos_totais": 277.53,
+        "num_semestres": "10"
+    },
+    {
+        "id": 30,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 10,
+        "creditos_totais": 281.33,
+        "num_semestres": "10"
+    },
+    {
+        "id": 31,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 11,
+        "creditos_totais": 223.27,
+        "num_semestres": "8"
+    },
+    {
+        "id": 32,
+        "codigo": "2020/01",
+        "ano": "2020",
+        "curso_id": 11,
+        "creditos_totais": 243.73,
+        "num_semestres": "9"
+    },
+    {
+        "id": 33,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 11,
+        "creditos_totais": 232.67,
+        "num_semestres": "9"
+    },
+    {
+        "id": 34,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 12,
+        "creditos_totais": 228.93,
+        "num_semestres": "8"
+    },
+    {
+        "id": 35,
+        "codigo": "2018/02",
+        "ano": "2018",
+        "curso_id": 12,
+        "creditos_totais": 240.47,
+        "num_semestres": "8"
+    },
+    {
+        "id": 36,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 12,
+        "creditos_totais": 251.93,
+        "num_semestres": "8"
+    },
+    {
+        "id": 37,
+        "codigo": "2024/01",
+        "ano": "2024",
+        "curso_id": 12,
+        "creditos_totais": 256.47,
+        "num_semestres": "8"
+    },
+    {
+        "id": 38,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 13,
         "creditos_totais": 236.87,
         "num_semestres": "8"
     },
     {
-        "id": 2,
+        "id": 39,
         "codigo": "2015/02",
         "ano": "2015",
-        "curso_id": 1,
+        "curso_id": 13,
         "creditos_totais": 227.13,
         "num_semestres": "8"
     },
     {
-        "id": 3,
+        "id": 40,
         "codigo": "2023/01",
         "ano": "2023",
-        "curso_id": 1,
+        "curso_id": 13,
         "creditos_totais": 204.47,
         "num_semestres": "8"
+    },
+    {
+        "id": 41,
+        "codigo": "2014/01",
+        "ano": "2014",
+        "curso_id": 14,
+        "creditos_totais": 209.67,
+        "num_semestres": "8"
+    },
+    {
+        "id": 42,
+        "codigo": "2016/01",
+        "ano": "2016",
+        "curso_id": 14,
+        "creditos_totais": 211.93,
+        "num_semestres": "8"
+    },
+    {
+        "id": 43,
+        "codigo": "2018/02",
+        "ano": "2018",
+        "curso_id": 14,
+        "creditos_totais": 234.8,
+        "num_semestres": "8"
+    },
+    {
+        "id": 44,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 14,
+        "creditos_totais": 246.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 45,
+        "codigo": "2024/01",
+        "ano": "2024",
+        "curso_id": 14,
+        "creditos_totais": 246.87,
+        "num_semestres": "8"
+    },
+    {
+        "id": 46,
+        "codigo": "2014/01",
+        "ano": "2014",
+        "curso_id": 15,
+        "creditos_totais": 223.53,
+        "num_semestres": "8"
+    },
+    {
+        "id": 47,
+        "codigo": "2018/02",
+        "ano": "2018",
+        "curso_id": 15,
+        "creditos_totais": 234.8,
+        "num_semestres": "8"
+    },
+    {
+        "id": 48,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 15,
+        "creditos_totais": 233.73,
+        "num_semestres": "8"
+    },
+    {
+        "id": 49,
+        "codigo": "2024/01",
+        "ano": "2024",
+        "curso_id": 15,
+        "creditos_totais": 245.87,
+        "num_semestres": "8"
+    },
+    {
+        "id": 50,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 16,
+        "creditos_totais": 292.4,
+        "num_semestres": "10"
+    },
+    {
+        "id": 51,
+        "codigo": "2019/02",
+        "ano": "2019",
+        "curso_id": 16,
+        "creditos_totais": 293.53,
+        "num_semestres": "10"
+    },
+    {
+        "id": 52,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 16,
+        "creditos_totais": 276.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 53,
+        "codigo": "2012/01",
+        "ano": "2012",
+        "curso_id": 17,
+        "creditos_totais": 228.93,
+        "num_semestres": "8"
+    },
+    {
+        "id": 54,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 17,
+        "creditos_totais": 234.6,
+        "num_semestres": "8"
+    },
+    {
+        "id": 55,
+        "codigo": "2018/02",
+        "ano": "2018",
+        "curso_id": 17,
+        "creditos_totais": 239.13,
+        "num_semestres": "9"
+    },
+    {
+        "id": 56,
+        "codigo": "2020/02",
+        "ano": "2020",
+        "curso_id": 17,
+        "creditos_totais": 243.67,
+        "num_semestres": "9"
+    },
+    {
+        "id": 57,
+        "codigo": "2024/01",
+        "ano": "2024",
+        "curso_id": 17,
+        "creditos_totais": 253.13,
+        "num_semestres": "9"
+    },
+    {
+        "id": 58,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 18,
+        "creditos_totais": 245.93,
+        "num_semestres": "9"
+    },
+    {
+        "id": 59,
+        "codigo": "2018/02",
+        "ano": "2018",
+        "curso_id": 18,
+        "creditos_totais": 188.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 60,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 18,
+        "creditos_totais": 194.27,
+        "num_semestres": "8"
+    },
+    {
+        "id": 61,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 19,
+        "creditos_totais": 285.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 62,
+        "codigo": "2020/02",
+        "ano": "2020",
+        "curso_id": 19,
+        "creditos_totais": 281.07,
+        "num_semestres": "10"
+    },
+    {
+        "id": 63,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 19,
+        "creditos_totais": 295.73,
+        "num_semestres": "10"
+    },
+    {
+        "id": 64,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 20,
+        "creditos_totais": 265.2,
+        "num_semestres": "9"
+    },
+    {
+        "id": 65,
+        "codigo": "2018/01",
+        "ano": "2018",
+        "curso_id": 20,
+        "creditos_totais": 249.4,
+        "num_semestres": "9"
+    },
+    {
+        "id": 66,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 20,
+        "creditos_totais": 228.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 67,
+        "codigo": "2011/01",
+        "ano": "2011",
+        "curso_id": 21,
+        "creditos_totais": 192.67,
+        "num_semestres": "8"
+    },
+    {
+        "id": 68,
+        "codigo": "2025/01",
+        "ano": "2025",
+        "curso_id": 21,
+        "creditos_totais": 206.67,
+        "num_semestres": "8"
+    },
+    {
+        "id": 69,
+        "codigo": "2012/01",
+        "ano": "2012",
+        "curso_id": 22,
+        "creditos_totais": 222.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 70,
+        "codigo": "2014/01",
+        "ano": "2014",
+        "curso_id": 22,
+        "creditos_totais": 221.0,
+        "num_semestres": "8"
+    },
+    {
+        "id": 71,
+        "codigo": "2018/02",
+        "ano": "2018",
+        "curso_id": 22,
+        "creditos_totais": 232.6,
+        "num_semestres": "8"
+    },
+    {
+        "id": 72,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 22,
+        "creditos_totais": 239.27,
+        "num_semestres": "8"
+    },
+    {
+        "id": 73,
+        "codigo": "2010/02",
+        "ano": "2010",
+        "curso_id": 23,
+        "creditos_totais": 248.2,
+        "num_semestres": "8"
+    },
+    {
+        "id": 74,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 23,
+        "creditos_totais": 255.0,
+        "num_semestres": "8"
+    },
+    {
+        "id": 75,
+        "codigo": "2018/02",
+        "ano": "2018",
+        "curso_id": 23,
+        "creditos_totais": 297.13,
+        "num_semestres": "10"
+    },
+    {
+        "id": 76,
+        "codigo": "2010/02",
+        "ano": "2010",
+        "curso_id": 24,
+        "creditos_totais": 203.2,
+        "num_semestres": "9"
+    },
+    {
+        "id": 77,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 24,
+        "creditos_totais": 206.27,
+        "num_semestres": "9"
+    },
+    {
+        "id": 78,
+        "codigo": "2016/02",
+        "ano": "2016",
+        "curso_id": 24,
+        "creditos_totais": 206.27,
+        "num_semestres": "9"
+    },
+    {
+        "id": 79,
+        "codigo": "2020/02",
+        "ano": "2020",
+        "curso_id": 24,
+        "creditos_totais": 225.53,
+        "num_semestres": "9"
+    },
+    {
+        "id": 80,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 24,
+        "creditos_totais": 225.27,
+        "num_semestres": "9"
+    },
+    {
+        "id": 81,
+        "codigo": "2011/01",
+        "ano": "2011",
+        "curso_id": 25,
+        "creditos_totais": 190.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 82,
+        "codigo": "2017/01",
+        "ano": "2017",
+        "curso_id": 25,
+        "creditos_totais": 212.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 83,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 25,
+        "creditos_totais": 215.6,
+        "num_semestres": "8"
+    },
+    {
+        "id": 84,
+        "codigo": "2012/02",
+        "ano": "2012",
+        "curso_id": 26,
+        "creditos_totais": 265.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 85,
+        "codigo": "2013/01",
+        "ano": "2013",
+        "curso_id": 26,
+        "creditos_totais": 263.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 86,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 26,
+        "creditos_totais": 266.13,
+        "num_semestres": "10"
+    },
+    {
+        "id": 87,
+        "codigo": "2014/02",
+        "ano": "2014",
+        "curso_id": 26,
+        "creditos_totais": 263.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 88,
+        "codigo": "2022/01",
+        "ano": "2022",
+        "curso_id": 26,
+        "creditos_totais": 280.33,
+        "num_semestres": "10"
+    },
+    {
+        "id": 89,
+        "codigo": "2012/01",
+        "ano": "2012",
+        "curso_id": 27,
+        "creditos_totais": 246.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 90,
+        "codigo": "2017/01",
+        "ano": "2017",
+        "curso_id": 27,
+        "creditos_totais": 249.13,
+        "num_semestres": "8"
+    },
+    {
+        "id": 91,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 27,
+        "creditos_totais": 244.4,
+        "num_semestres": "9"
+    },
+    {
+        "id": 92,
+        "codigo": "2012/01",
+        "ano": "2012",
+        "curso_id": 28,
+        "creditos_totais": 227.8,
+        "num_semestres": "8"
+    },
+    {
+        "id": 93,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 28,
+        "creditos_totais": 236.87,
+        "num_semestres": "8"
+    },
+    {
+        "id": 94,
+        "codigo": "2026/01",
+        "ano": "2026",
+        "curso_id": 28,
+        "creditos_totais": 227.47,
+        "num_semestres": "8"
+    },
+    {
+        "id": 95,
+        "codigo": "2012/01",
+        "ano": "2012",
+        "curso_id": 29,
+        "creditos_totais": 226.27,
+        "num_semestres": "8"
+    },
+    {
+        "id": 96,
+        "codigo": "2013/02",
+        "ano": "2013",
+        "curso_id": 29,
+        "creditos_totais": 235.73,
+        "num_semestres": "8"
+    },
+    {
+        "id": 97,
+        "codigo": "2026/01",
+        "ano": "2026",
+        "curso_id": 29,
+        "creditos_totais": 231.67,
+        "num_semestres": "8"
+    },
+    {
+        "id": 98,
+        "codigo": "2014/02",
+        "ano": "2014",
+        "curso_id": 30,
+        "creditos_totais": 307.13,
+        "num_semestres": "10"
+    },
+    {
+        "id": 99,
+        "codigo": "2017/01",
+        "ano": "2017",
+        "curso_id": 30,
+        "creditos_totais": 307.13,
+        "num_semestres": "10"
+    },
+    {
+        "id": 100,
+        "codigo": "2014/02",
+        "ano": "2014",
+        "curso_id": 31,
+        "creditos_totais": 283.33,
+        "num_semestres": "10"
+    },
+    {
+        "id": 101,
+        "codigo": "2017/01",
+        "ano": "2017",
+        "curso_id": 31,
+        "creditos_totais": 289.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 102,
+        "codigo": "2014/02",
+        "ano": "2014",
+        "curso_id": 32,
+        "creditos_totais": 291.27,
+        "num_semestres": "10"
+    },
+    {
+        "id": 103,
+        "codigo": "2017/01",
+        "ano": "2017",
+        "curso_id": 32,
+        "creditos_totais": 291.27,
+        "num_semestres": "10"
+    },
+    {
+        "id": 104,
+        "codigo": "2014/02",
+        "ano": "2014",
+        "curso_id": 33,
+        "creditos_totais": 285.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 105,
+        "codigo": "2017/01",
+        "ano": "2017",
+        "curso_id": 33,
+        "creditos_totais": 285.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 106,
+        "codigo": "2015/01",
+        "ano": "2015",
+        "curso_id": 34,
+        "creditos_totais": 514.47,
+        "num_semestres": "12"
+    },
+    {
+        "id": 107,
+        "codigo": "2015/02",
+        "ano": "2015",
+        "curso_id": 34,
+        "creditos_totais": 514.47,
+        "num_semestres": "12"
+    },
+    {
+        "id": 108,
+        "codigo": "2018/02",
+        "ano": "2018",
+        "curso_id": 34,
+        "creditos_totais": 511.07,
+        "num_semestres": "12"
+    },
+    {
+        "id": 109,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 34,
+        "creditos_totais": 500.07,
+        "num_semestres": "12"
+    },
+    {
+        "id": 110,
+        "codigo": "2015/01",
+        "ano": "2015",
+        "curso_id": 35,
+        "creditos_totais": 253.87,
+        "num_semestres": "9"
+    },
+    {
+        "id": 111,
+        "codigo": "2017/02",
+        "ano": "2017",
+        "curso_id": 35,
+        "creditos_totais": 251.07,
+        "num_semestres": "9"
+    },
+    {
+        "id": 112,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 35,
+        "creditos_totais": 250.0,
+        "num_semestres": "9"
+    },
+    {
+        "id": 113,
+        "codigo": "2024/01",
+        "ano": "2024",
+        "curso_id": 35,
+        "creditos_totais": 229.13,
+        "num_semestres": "9"
+    },
+    {
+        "id": 114,
+        "codigo": "2018/02",
+        "ano": "2018",
+        "curso_id": 36,
+        "creditos_totais": 282.2,
+        "num_semestres": "10"
+    },
+    {
+        "id": 115,
+        "codigo": "2019/02",
+        "ano": "2019",
+        "curso_id": 37,
+        "creditos_totais": 34.0,
+        "num_semestres": "2"
+    },
+    {
+        "id": 116,
+        "codigo": "2025/01",
+        "ano": "2025",
+        "curso_id": 38,
+        "creditos_totais": 289.33,
+        "num_semestres": "10"
+    },
+    {
+        "id": 117,
+        "codigo": "2025/01",
+        "ano": "2025",
+        "curso_id": 39,
+        "creditos_totais": 264.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 118,
+        "codigo": "2021/02",
+        "ano": "2021",
+        "curso_id": 40,
+        "creditos_totais": 227.47,
+        "num_semestres": "8"
+    },
+    {
+        "id": 119,
+        "codigo": "2021/02",
+        "ano": "2021",
+        "curso_id": 41,
+        "creditos_totais": 231.67,
+        "num_semestres": "8"
+    },
+    {
+        "id": 120,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 42,
+        "creditos_totais": 188.33,
+        "num_semestres": "6"
+    },
+    {
+        "id": 121,
+        "codigo": "2025/01",
+        "ano": "2025",
+        "curso_id": 42,
+        "creditos_totais": 188.33,
+        "num_semestres": "6"
+    },
+    {
+        "id": 122,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 43,
+        "creditos_totais": 295.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 123,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 44,
+        "creditos_totais": 267.33,
+        "num_semestres": "10"
+    },
+    {
+        "id": 124,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 45,
+        "creditos_totais": 289.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 125,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 46,
+        "creditos_totais": 279.0,
+        "num_semestres": "10"
+    },
+    {
+        "id": 126,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 47,
+        "creditos_totais": 266.4,
+        "num_semestres": "10"
+    },
+    {
+        "id": 127,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 48,
+        "creditos_totais": 277.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 128,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 49,
+        "creditos_totais": 271.87,
+        "num_semestres": "10"
+    },
+    {
+        "id": 129,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 50,
+        "creditos_totais": 270.93,
+        "num_semestres": "10"
+    },
+    {
+        "id": 130,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 51,
+        "creditos_totais": 249.0,
+        "num_semestres": "8"
+    },
+    {
+        "id": 131,
+        "codigo": "2023/01",
+        "ano": "2023",
+        "curso_id": 52,
+        "creditos_totais": 310.4,
+        "num_semestres": "10"
+    },
+    {
+        "id": 132,
+        "codigo": "2024/01",
+        "ano": "2024",
+        "curso_id": 53,
+        "creditos_totais": 204.2,
+        "num_semestres": "8"
+    },
+    {
+        "id": 133,
+        "codigo": "2026/01",
+        "ano": "2026",
+        "curso_id": 53,
+        "creditos_totais": 220.73,
+        "num_semestres": "8"
+    },
+    {
+        "id": 134,
+        "codigo": "2025/01",
+        "ano": "2025",
+        "curso_id": 54,
+        "creditos_totais": 288.07,
+        "num_semestres": "10"
+    },
+    {
+        "id": 135,
+        "codigo": "2025/01",
+        "ano": "2025",
+        "curso_id": 55,
+        "creditos_totais": 278.07,
+        "num_semestres": "10"
+    },
+    {
+        "id": 136,
+        "codigo": "2025/01",
+        "ano": "2025",
+        "curso_id": 56,
+        "creditos_totais": 276.67,
+        "num_semestres": "10"
+    },
+    {
+        "id": 137,
+        "codigo": "2026/01",
+        "ano": "2026",
+        "curso_id": 57,
+        "creditos_totais": 228.47,
+        "num_semestres": "6"
+    },
+    {
+        "id": 138,
+        "codigo": "2026/02",
+        "ano": "2026",
+        "curso_id": 58,
+        "creditos_totais": 163.2,
+        "num_semestres": "5"
+    },
+    {
+        "id": 139,
+        "codigo": "2026/02",
+        "ano": "2026",
+        "curso_id": 59,
+        "creditos_totais": 163.2,
+        "num_semestres": "5"
+    },
+    {
+        "id": 140,
+        "codigo": "2026/02",
+        "ano": "2026",
+        "curso_id": 60,
+        "creditos_totais": 176.87,
+        "num_semestres": "6"
+    },
+    {
+        "id": 141,
+        "codigo": "2026/01",
+        "ano": "2026",
+        "curso_id": 61,
+        "creditos_totais": 125.6,
+        "num_semestres": "6"
+    },
+    {
+        "id": 142,
+        "codigo": "2026/02",
+        "ano": "2026",
+        "curso_id": 62,
+        "creditos_totais": 264.6,
+        "num_semestres": "10"
+    },
+    {
+        "id": 143,
+        "codigo": "2026/02",
+        "ano": "2026",
+        "curso_id": 63,
+        "creditos_totais": 198.47,
+        "num_semestres": "8"
+    },
+    {
+        "id": 144,
+        "codigo": "2026/02",
+        "ano": "2026",
+        "curso_id": 64,
+        "creditos_totais": 197.13,
+        "num_semestres": "6"
+    },
+    {
+        "id": 145,
+        "codigo": "2026/02",
+        "ano": "2026",
+        "curso_id": 65,
+        "creditos_totais": 172.33,
+        "num_semestres": "5"
+    },
+    {
+        "id": 146,
+        "codigo": "2026/02",
+        "ano": "2026",
+        "curso_id": 66,
+        "creditos_totais": 172.33,
+        "num_semestres": "6"
+    },
+    {
+        "id": 147,
+        "codigo": "2026/02",
+        "ano": "2026",
+        "curso_id": 67,
+        "creditos_totais": 155.93,
+        "num_semestres": "5"
+    },
+    {
+        "id": 148,
+        "codigo": "2026/02",
+        "ano": "2026",
+        "curso_id": 68,
+        "creditos_totais": 227.33,
+        "num_semestres": "9"
+    },
+    {
+        "id": 149,
+        "codigo": "2026/02",
+        "ano": "2026",
+        "curso_id": 69,
+        "creditos_totais": 238.93,
+        "num_semestres": "10"
     }
 ]
