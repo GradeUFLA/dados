@@ -29,6 +29,7 @@ O bot navega pelas páginas públicas e realiza o mapeamento completo de:
 gradeuflascraper/
 ├── main.py                # Pipeline principal (Cursos, Matrizes e Disciplinas)
 ├── main_horario.py        # Pipeline secundário (Turmas e Horários)
+├── gerar_csv_site.py      # Converte os JSONs nos CSVs do site (saida_site/)
 ├── run.sh                 # Script automatizador de execução (Shell Script)
 ├── setup_and_run.sh       # Script para automatizar a configuração e execução do bot
 ├── scraper/               # Módulos principais de extração
@@ -112,4 +113,23 @@ chmod +x setup_and_run.sh
 
 ```bash
 ./run.sh           
+```
+
+---
+
+## Gerar os CSVs do site
+
+O `run.sh` (e portanto o `setup_and_run.sh`) termina gerando a pasta `saida_site/`:
+
+- `courses.csv` e `subjects.csv`: copie para `GradeUFLA/public/data/`;
+- `RESUMO.txt`: números da geração e as variáveis `VITE_*` para atualizar no site.
+
+As turmas saem com professor e, em cada horário, sala e hora exata (`horaInicio`/`horaFim`), além das horas cheias (`inicio`/`fim`) que a grade do site usa.
+
+Para gerar só os CSVs, sem rodar o scraper de novo:
+
+```bash
+python3 gerar_csv_site.py                   # período mais recente do turma.json
+python3 gerar_csv_site.py --periodo 2026/2  # período específico
+PERIODO=2026/2 ./run.sh                     # pipeline completo com período fixo
 ```
