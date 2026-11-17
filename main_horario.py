@@ -161,12 +161,26 @@ def processar_codigo(codigo, periodos):
 
     return codigo, ofertas
 
+#periodos atuais do SIG (o checkpoint só vale para esta mesma lista)
+sessao_init = requests.Session()
+sessao_init.headers.update(HEADERS)
+periodos = carregar_periodos(sessao_init)
+print(f"Períodos letivos: {len(periodos)}")
+if not periodos:
+    raise SystemExit("ERRO: não foi possível carregar os períodos letivos do SIG.")
+textos_periodos = sorted(p["texto"] for p in periodos)
+
 #resumo via checkpoint
 cache_por_codigo = {}
 if os.path.exists(CHECKPOINT_PATH):
     with open(CHECKPOINT_PATH, "r", encoding="utf-8") as f:
-        cache_por_codigo = json.load(f)
-    print(f"Checkpoint encontrado: {len(cache_por_codigo)} códigos já processados.")
+        salvo = json.load(f)
+    # Formato antigo (só o cache) ou períodos diferentes: o SIG mudou, recomeça a coleta.
+    if isinstance(salvo, dict) and salvo.get("periodos") == textos_periodos:
+        cache_por_codigo = salvo.get("cache", {})
+        print(f"Checkpoint encontrado: {len(cache_por_codigo)} códigos já processados.")
+    else:
+        print("Checkpoint de outra lista de períodos: ignorado, coletando tudo de novo.")
 
 codigos_pendentes = [c for c in codigos_unicos if c not in cache_por_codigo]
 
@@ -176,16 +190,11 @@ def salvar_checkpoint():
     os.makedirs(PASTA_DATA, exist_ok=True)
     tmp = CHECKPOINT_PATH + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(cache_por_codigo, f, ensure_ascii=False)
+        json.dump({"periodos": textos_periodos, "cache": cache_por_codigo}, f, ensure_ascii=False)
     os.replace(tmp, CHECKPOINT_PATH)
 
 #execucao paralela
 tempo_inicio = time.time()
-
-sessao_init = requests.Session()
-sessao_init.headers.update(HEADERS)
-periodos = carregar_periodos(sessao_init)
-print(f"Períodos letivos: {len(periodos)}")
 
 processados = 0
 with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
